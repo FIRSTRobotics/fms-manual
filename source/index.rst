@@ -36,6 +36,12 @@ FMS Manual
 
 .. toctree::
    :maxdepth: 2
+   :caption: Greenlight
+
+   greenlight/index
+
+.. toctree::
+   :maxdepth: 2
    :caption: Pit Display
 
    pit-display/configuration/index
