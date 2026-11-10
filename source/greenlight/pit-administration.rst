@@ -44,7 +44,7 @@ Posting announcements
 .. image:: images/announcements.png
    :width: 280
    :align: center
-   :alt: The Announcements page with two scheduled and two posted announcements
+   :alt: The Announcements page with a held announcement ready to announce and two scheduled announcements
 
 1. Select **New announcement** and enter the text.
 2. Choose **Post immediately**, or **Schedule for later** and pick a time.
