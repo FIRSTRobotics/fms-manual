@@ -25,8 +25,7 @@ warning appears. A page that fails to load shows what went wrong and a
 The menu lists the pages for the volunteer's role first, then any **Reports** and **Settings** for the role, then an
 **Event** group with the pages everyone shares. **Settings** is a group when the role can edit more than one settings
 page, a plain link when it can edit one, and absent otherwise.
-The **Language** setting at the bottom of the menu switches between English, Spanish, French, Portuguese,
-Turkish, Simplified and Traditional Chinese, and Hebrew. Role names are not translated.
+The **Language** setting at the bottom of the menu switches between English and other supported languages.
 
 .. image:: images/menu.png
    :width: 280
@@ -57,8 +56,7 @@ Pit map
     Some roles see live status on the map. Lead Queuers and Queuers see the pits of teams that are queueing,
     marked *Queuing Soon*, *Now Queuing*, *On Deck* or *On Field*, with a **Queueing now** list below the map. The
     inspection roles see each pit colored by inspection status, with the same colors, symbols and key as the
-    :ref:`inspection status board <greenlight-inspection-status-board>`. Every status has its own symbol as well as
-    its color. If the live status cannot be loaded, the map is shown without it and says so.
+    :ref:`inspection status board <greenlight-inspection-status-board>`. 
 
 Test Areas
     The queue and current occupants of each test area, with the estimated wait. Test areas are run by the :ref:`Test Area Manager <greenlight-test-area-manager>`.
@@ -81,23 +79,16 @@ picked out. Close it with **Close** or Escape.
 Notifications
 -------------
 
-The bell shows how many notifications are unread. Select it to open the notification list over the page, where you
-can read them, mark one read, or **Mark all read**. Selecting a notification opens the page it is about. The list
-closes when you select the bell again, press Escape, click outside it, or go to another page. Notifications are kept until the day after the event ends.
+The bell shows how many notifications are unread. Select it to open the notification list, where you
+can read them, mark one read, or **Mark all read**. Selecting a notification opens the page it is about.
 
 .. image:: images/notifications.png
    :width: 280
    :align: center
    :alt: The notification list with two unread entries
 
-Each notification is addressed to everyone or to particular roles. A device lists the ones addressed to everyone and
-to the role it is signed in as, so a volunteer who signs in under a different role sees that role's notifications, and
-an Event Admin using **View as** sees those of the role being viewed. A notification is kept for the role, not for one
-device, so a volunteer who signs in after it was sent still finds it. Read marks belong to the volunteer.
-
 While Greenlight is open, the same notification also appears as a notice across the top of the page for everyone it
-is addressed to, and fades after a few seconds. The person who posted an announcement does not get the notice for
-their own post. The bell is the record to check if a notice was missed.
+is addressed to, and fades after a few seconds.
 
 Notices without a bell entry
     A robot inspector who has a team's checklist open is told when that team is queued for a practice match.

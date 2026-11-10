@@ -4,7 +4,7 @@ Queuer
 ======
 
 The Lead Queuer and Queuer roles use the **Queue** page to record which teams are in the queue for each match, and
-the **Alliance Selection** page to check in alliance representatives. Both roles open to the Queue page.
+the **Alliance Selection** page to check in alliance representatives. 
 
 .. list-table::
    :header-rows: 1
@@ -40,11 +40,8 @@ New user
 The Lead Queuer's menu has a **New user** entry, under **Event**. It shows a QR code that signs a new volunteer in as a Queuer. Have
 the volunteer scan it with their phone camera, enter a display name, and they land on the Queue page.
 
-The same code works for everyone and as many times as needed; it is not used up. It is created the first time any
-Lead Queuer opens the page, and every later visit, by any Lead Queuer, shows the same code. It is also printed on the
-Event Manager's **Lead Queuer Greenlight Access** sheet. Under the code are the link as text,
-with a **Copy** button for sending it to someone who is not standing next to you, and the time the code stops
-working, in the device's local time. That time is when access to the event ends.
+The same code works for everyone and as many times as needed; it is not used up. It is also printed on the
+Event Manager's **Lead Queuer Greenlight Access** sheet. 
 
 If the Event Admin revokes the code, or it has run out while access is still open, the next visit to the page creates
 a new one. Once access has closed the page says so and shows no code.
@@ -57,8 +54,7 @@ The Queue page
 --------------
 
 The page title names the tournament level, for example *Queue - Qualification*. Under it are the schedule pace
-(minutes ahead, minutes behind, or **On Time**) and the clock. When Event Manager is running on a simulated clock
-for testing, the page follows it and shows a **Simulated time** tag. Tap the title to scroll back to the next
+(minutes ahead, minutes behind, or **On Time**) and the clock. Tap the title to scroll back to the next
 match.
 
 .. image:: images/queue.png
@@ -66,24 +62,21 @@ match.
    :align: center
    :alt: The Queue page during qualification matches
 
-Each match is a card. The strip across the top of the card says where the match is, in words:
+Each match is a card. The strip across the top of the card shows the scheduled start time, and where the match is:
 
 * Queueing soon
 * Now queueing
 * Prestarted, Running, Waiting for commit
 * Played, or Will be replayed
 
-The strip also shows the estimated start time. The original scheduled time is under the match number. Cards
+Cards
 follow the estimated order, so a replay or a schedule change moves them. Scheduled breaks appear between matches
 with their start time, length or end time, and a **Robots can load** tag when that applies.
-
-The **Pit map** page, under the Event menu, shows where the queueing teams' pits are; see
-:ref:`Shared pages <greenlight-using>`.
 
 Recording teams present
 -----------------------
 
-Each card shows the three blue teams on the left and the three red teams on the right. Tap a team to cycle it
+Each card shows the blue alliance teams on the left and the red alliance teams on the right. Tap a team to cycle it
 through three states:
 
 1. Not present
@@ -114,14 +107,13 @@ with a message naming the team and station. The Lead Queuer
 also has **Add practice match**, which adds an open-period match to the practice schedule. Lineups for the other
 levels are managed in Event Manager.
 
-When the Scorekeeper presses Prestart on a practice match, Event Manager shows its team dialog and takes control of
+When the Scorekeeper prestarts the match, the FMS takes control of
 that match's lineup. The card then shows **Locked: the Scorekeeper is setting up this match**, long-pressing a team
 no longer opens the picker, and a lineup change that was already in progress is refused with the message "The
 Scorekeeper has the lineup open; it can only be changed at the field." Tell the Scorekeeper in person if a team
 needs to change. The lock lifts when the Scorekeeper closes the dialog without prestarting. Once the match has
 prestarted, the lineup stays locked for good. You can still mark teams present, including as human player only,
-while a lineup is locked; Event Manager reads those marks when it prestarts. If Event Manager stops responding,
-the lock lapses by itself after two minutes.
+while a lineup is locked; Event Manager reads those marks when it prestarts. 
 
 Notifications
 -------------
@@ -161,5 +153,5 @@ Alliance Selection
 
 The page lists every team with a **Check in** button. Tap it as each alliance representative arrives; tap again to
 undo. The page opens two hours before the last qualification match was originally scheduled to start, and before
-then it says when it will open. The Lead Queuer also has **Send a representative** once the page is open, which
-requests that the alliance representatives come to the queue.
+then it says when it will open. The Lead Queuer also has **Send a representative** once the page is open, which 
+notifies teams that have not yet checked in for playoffs to send a representative.

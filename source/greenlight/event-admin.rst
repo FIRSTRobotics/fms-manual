@@ -6,9 +6,6 @@ Event Admin
 Event settings
 --------------
 
-The Event Admin, Inspection Manager and LRI see **Event settings** in the menu. For the Event Admin it is a single
-**Settings** entry; the Inspection Manager and LRI find it in a **Settings** group beside **Inspection settings**.
-
 **Unit system** sets the units for robot weights, dimensions and pit maps: imperial (feet and inches) or metric
 (meters and centimeters). The default comes from the event's country. It must be saved before inspections can
 begin, and it cannot be changed once a weight or dimension has been recorded.
@@ -16,8 +13,7 @@ begin, and it cannot be changed once a weight or dimension has been recorded.
 Pit maps
 --------
 
-The Event Admin makes pit maps with **New map** on the Pit map page, and changes one with **Edit**. Everyone else
-can view them.
+The Event Admin makes pit maps with **New map** on the Pit map page, and changes one with **Edit**.
 
 * **Floor** sets the size of the floor and the units. A map's name is fixed once created; use **Copy** to make a
   version with another name.
@@ -42,15 +38,10 @@ can view them.
 If two people edit the same map, the second to save is told that someone else saved first and has to **Reload**,
 losing their unsaved changes.
 
-Test areas
-----------
-
-The Event Admin can run test areas too, from **Manage** on the **Test Areas** page; see
-:ref:`Test Area Manager <greenlight-test-area-manager>`.
 
 View as another role
 --------------------
 
 An Event Admin can test what another volunteer sees: choose a role under **View as** at the bottom of the menu and
-select **Start**. Roles are listed by name, such as *Lead Robot Inspector (LRI)*. The bar turns dark and states **Viewing as** that role. While it is on, the session acts as that
+select **Start**. The bar turns dark and states **Viewing as** that role. While it is on, the session acts as that
 role, so changes are made as that role. **Return to Event Admin** ends it.

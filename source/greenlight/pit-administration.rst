@@ -7,6 +7,8 @@ The Pit Administration role checks teams in at the event from **Team check-in**,
 from the **Announcements** page. Everyone else reads sent announcements on **Posted Announcements**, under the Event
 menu. Announcements for volunteers are posted by the :ref:`Volunteer Coordinator <greenlight-volunteer-coordinator>`.
 
+Pit admin can also enter requests for technical help.
+
 Team check-in
 -------------
 
@@ -14,28 +16,22 @@ The **Team check-in** page lists every team with its pit and a button showing **
 Select the button as each team arrives; select it again to undo. The heading counts how many teams are checked in,
 and **Check in all** checks in every team at once.
 
-A team that is not checked in cannot be marked present in the queue or complete its inspection. The Scorekeeper can
-print the teams still to check in with the **Teams Not Checked In Report** in Event Manager.
+A team that is not checked in cannot be marked present in the queue or complete its inspection. 
 
 Asking for help for a team
 --------------------------
 
-Pit Administration can ask on a team's behalf. Choose **Request** (on the **Teams** page, under the Event menu,
+Pit Administration can ask for help on a team's behalf. Choose **Request** (on the **Teams** page, under the Event menu,
 or a team's page), pick the team, and choose what the team needs:
 
-* **Robot inspector**, when a team asks for an inspector to come to its pit. An **Issue raised** notification
-  goes to the Robot Inspectors, Inspection Manager and LRI, who work it from the Issues page.
-* **CSA**, when a team needs help from a Control System Advisor. An **Issue raised** notification goes to the CSA.
-* **Ask the LRI for help**, for a question only the LRI can answer. An **Issue raised** notification goes to the
-  LRI.
+* **Robot inspector**, when a team asks for an inspector to come to its pit.
+* **CSA**, when a team needs help from a Control System Advisor. 
+* **Ask the LRI for help**, for a question only the LRI can answer. 
 * **Reinspection (robot modified)**, when a team has changed its robot after inspection and needs it inspected
-  again. It is available only once the team has completed its first inspection; until then the menu says so. A
-  **Reinspection requested** notification goes to the LRI and the Robot Inspectors.
+  again. It is available only once the team has completed its first inspection.
 
 The first three need a reason; for a reinspection it is optional. If the team has not been inspected yet, the
-request reminds you that a team that wants to start its inspection should go to the inspection table. The page
-confirms that the request was sent and stays where it is. Pit Administration can ask but cannot look at the
-requests afterwards: it does not see the Issues page or the reinspection list. A team that wants to know where its
+request reminds you that a team that wants to start its inspection should go to the inspection table. A team that wants to know where its
 request stands asks at the inspection table.
 
 Posting announcements
@@ -91,6 +87,6 @@ releasing it early. When its time arrives:
   scheduled time, which opens the Announcements page.
 * After five minutes it is marked **Overdue**, and one more notification, *Still waiting to be announced*, follows.
 
-Nothing is ever released automatically. Once an announcement is due, the hold option can no longer be changed:
+Once an announcement is due, the hold option can no longer be changed:
 release it, move it to a later time, or cancel it. A late release is shown in the posted list, for example
 *Released 7 min late*.

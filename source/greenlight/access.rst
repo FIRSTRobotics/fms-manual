@@ -13,39 +13,39 @@ The **Server address** box holds the address that volunteer devices browse to. I
 server's IP address and is used to build every access link and QR code. If volunteers cannot reach the page,
 check this address first. Click **Save** after changing it; links issued earlier keep the old address.
 
+If you change the server address, access links must be reissued.
+
 Create an access link
 ---------------------
 
-1. Choose the role from the drop-down list. Roles are listed by name, such as *Lead Robot Inspector (LRI)*.
+1. Choose the role from the drop-down list.
 2. Click **Create Link**.
 3. Have the volunteer scan the QR code with their device. **Copy URL** copies the link instead, for sending it by
    message.
 
-Event Admin and Lead Queuer links work once. The first person to open one claims it, so issue these only when
-the person is in front of you. Links for all other roles can be reused, so one QR code can be shown to a whole
-crew of Queuers or Inspectors.
+Event Admin and Lead Queuer links work once. The first person to open one claims it. Links for all other roles can be reused, 
+so one QR code can be shown to a whole crew of Queuers or Inspectors.
 
-The Scorekeeper does not have to bring in every Queuer and Robot Inspector. Once the Lead Queuer and the LRI are
+Once the Lead Queuer, Inspection Manager, and LRI are
 signed in, each can open **New user** in their Greenlight menu, which shows a QR code and link that sign a new
-volunteer in as a Queuer or a Robot Inspector. The Inspection Manager has the same page. See
+volunteer in as a Queuer or a Robot Inspector. See
 :ref:`Queuer <greenlight-queuer>` and :ref:`Inspection <greenlight-inspection>`.
 
 Printed access sheets
 ---------------------
 
-The **Greenlight Reports** group on the Event Manager :ref:`Reports <reports-reports>` screen prints QR sheets to
+The **Greenlight Reports** group on the Event Manager :ref:`Reports <reports-reports>` screen prints QR pages to
 hand to the lead volunteers:
 
 LRI Greenlight Access
-    A code for the LRI, and the event's shared Robot Inspector code for the LRI to show inspectors as they arrive.
+    A single-use code for the LRI, and the event's shared Robot Inspector code for the LRI to show inspectors as they arrive.
     Each run creates a new LRI access link.
 
 Lead Queuer Greenlight Access
-    A single-use code for the Lead Queuer (the first device to open it becomes the Lead Queuer), and the event's
+    A single-use code for the Lead Queuer and the event's
     shared Queuer code for the Lead Queuer to show Queuers as they arrive. Each run creates a new Lead Queuer link.
 
-The shared Robot Inspector and Queuer codes are the same ones the leads see on their **New user** page. Each sheet
-says when its codes stop working, which is when Greenlight access for the event closes. Treat a sheet like a key:
+The shared Robot Inspector and Queuer codes are the same ones the leads see on their **New user** page. Treat a sheet like a key:
 anyone who scans it can sign in in that role, so keep it with the person named on it and do not post or photograph
 it.
 
@@ -81,7 +81,7 @@ and **Not authorized** pages also link to the Test Area Status and
 Active links and sessions
 -------------------------
 
-The Greenlight tab lists **Active access links** (role, whether single-use, and expiry) and **Active sessions**
+The Greenlight tab in Event Manager settings lists **Active access links** (role, whether single-use, and expiry) and **Active sessions**
 (display name, role, and when the device was last seen). Select a row and click **Revoke** to turn off a link or
 to sign a device out. Click **Refresh** to update the lists.
 

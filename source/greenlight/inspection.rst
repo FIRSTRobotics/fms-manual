@@ -4,7 +4,7 @@ Inspection
 ==========
 
 The Robot Inspector, Inspection Manager and LRI (Lead Robot Inspector) roles use the **Inspection** pages to track
-every team's inspection and to complete the checklist. All three open to the Inspection page. The Inspection Manager
+every team's inspection and to complete the robot inspection checklist. The Inspection Manager
 and LRI have additional pages for reviewing the whole event.
 
 .. list-table::
@@ -72,13 +72,7 @@ and LRI have additional pages for reviewing the whole event.
      - No
      - Yes
 
-Menu
-----
 
-The inspection roles' menu starts with **Status** (Inspection Manager and LRI), **Inspection**, **Issues** and,
-for the LRI, **Inspectors**. The Inspection Manager and LRI also have a **Reports** group holding the **Inspection
-log** and, for the LRI, **Inspection durations**, and a **Settings** group holding **Event settings** and
-**Inspection settings**. **New user** is under the **Event** group.
 
 Before inspections can start
 ----------------------------
@@ -96,16 +90,11 @@ The Inspection page has three tabs, each with a count of the work waiting in it:
 **Inspections**
     Every team's first inspection, grouped by state.
 **Reinspections**
-    Every reinspection waiting (see :ref:`Reinspections <greenlight-inspection-reinspections>`).
+    Every reinspection waiting.
 **Pre-playoff**
-    The pre-playoff inspection list (see :ref:`Pre-playoff inspection <greenlight-inspection-preplayoff>`).
+    The pre-playoff inspection list.
 
-Choosing **Inspection** in the menu opens the tab that has work: Inspections while any team is uninspected, then
-Pre-playoff once it has teams to do, then Reinspections. On a phone the tabs read *Inspect*, *Reinspect* and
-*Pre-playoff*.
-
-The Inspections tab shows the number of teams inspected out of the total, above a bar split by state. **Details**
-opens a key naming each state and its count. Teams are listed in groups, in this order:
+ Teams are listed in groups, in this order:
 
 .. list-table::
    :widths: 25 75
@@ -113,8 +102,7 @@ opens a key naming each state and its count. Teams are listed in groups, in this
    * - Ready to resume
      - A paused team that has come back and is ready to continue. Listed in the order the teams came back.
    * - Not started
-     - Checked in and waiting. Teams are listed in the order they became ready, unless the LRI has reordered the list
-       (see :ref:`Reordering the Not started list <greenlight-inspection-reorder>`).
+     - Checked in and waiting. Teams are listed in the order they became ready, unless the LRI has reordered the list.
    * - In progress
      - An inspector is working with the team.
    * - Paused
@@ -126,8 +114,10 @@ opens a key naming each state and its count. Teams are listed in groups, in this
 
 Each row shows how long the team has been in its state, the inspector, and how many checklist items are left and
 waiting for a fix. A team with a reinspection waiting carries a **Reinspect** tag. A banner links to the checklist
-items that are **waiting for a fix**. The Inspection Manager and LRI also see an **LRI items** link, to the
+items that are **waiting for a fix**. The LRI also see an **LRI items** link, to the
 checklist items flagged for the LRI, and a tag on each team that has one.
+
+The LRI can change the order of teams in 'Not started' state.
 
 Pit numbers throughout the inspection pages are links. Selecting one opens the pit map with that team's pit
 picked out, so an inspector can find the robot.
@@ -146,42 +136,31 @@ when.
 
 Check in
     Enter the robot weight, bumper weight and frame perimeter, then select **Check in**. **Total inspected
-    weight** is optional: the weight of the robot with any extra mechanisms it may use. It cannot be less than the
-    robot weight, and is taken to be the robot weight when left blank. Once the team is checked in, the
-    measurements fold into a **Measurements** drawer that shows them in one line; open it to correct one with
-    **Save measurements**. The change is recorded in the history.
+    weight** is optional: the weight of the robot with any extra mechanisms it may use. 
 
 Undo check-in
     A team checked in by mistake can be returned to **Not ready** with **Undo check-in** while it is **Not
-    started**. A reason is required, and is kept in the history.
+    started**. A reason is required.
 
 Starting and pausing
-    A team cannot be started before it is checked in. Once it is, the main button reads **Start inspection**
+    A team cannot be completedbefore it is checked in at the inspection table. Once it is, the main button reads **Start inspection**
     (or **Continue inspection** once work has begun, and **Open checklist** once the checklist is done). Pressing
     it on a team that is Not started, Paused or Ready to resume assigns the inspection to you, moves the team to
     In progress, and opens the checklist. Opening the checklist of a team that is already in progress does not take
     it from its inspector. While the team is in progress, **Pause** beside it stops the inspection to wait for the
     team.
 
-Other changes of state
-    Buttons offer only the changes that make sense for the team's state:
-
-    * In progress: **Return to queue** puts the team back in Not started.
-    * Paused: **Mark ready to resume** when the team is back, usually at the inspection table, or **Return to
-      queue**.
-    * Ready to resume: **Back to paused** if the team leaves again, or **Return to queue**.
-    * Inspected: **Reopen inspection** puts the team back in progress.
-
+Ready to resume
     Marking a team **Ready to resume** tells the inspector who was working it, with a notice and a notification
     reading "Team 254 is ready to resume inspection." that opens the team's page. They are not told if they marked
-    it themselves. An inspector who finds the team in its pit can resume straight from Paused.
+    it themselves. 
 
 Ask the LRI for help
     If a Robot Inspector needs help, choose **Request**, then **Ask the LRI for help**, pick the team and give a reason.
     This raises an issue for the LRI and sends every LRI an **Issue raised** notification naming the team, which
-    opens the issue. It is also posted to the Inspector Slack channel if one is set up. The LRI and Inspection
-    Manager work these issues themselves, so they are not offered **Ask the LRI for help**.
-    They work it from the **Issues** page: **Start** (which assigns the issue to them), **Complete**, or **Dismiss**,
+    opens the issue. 
+    
+    The LRI works these issues themselves, so they are not offered **Ask the LRI for help**. They work it from the **Issues** page: **Start** (which assigns the issue to them), **Complete**, or **Dismiss**,
     each with an optional note, and **Reopen** for a completed issue.
 
 Request reinspection
@@ -189,42 +168,49 @@ Request reinspection
     modified)**, or use **Request reinspection** in the **Reinspection** section of the team's inspection page. A
     reason is optional in both. Reinspection is offered only once the team has completed its first inspection;
     until then the Request menu explains why it is unavailable. Only one such request can be open for a team at a
-    time. Pit Administration can ask too. The FTA and FTAA do not ask for reinspections; they raise a robot
-    inspector issue. Anyone in the inspection roles approves a waiting reinspection with **Approve reinspection** on
-    the team's inspection page when it is done, with an optional note. The team must be checked in.
+    time. Anyone in the inspection roles completes a waiting reinspection with **Approve reinspection** on
+    the team's inspection page when it is done, with an optional note.
 
     A request sends a **Reinspection requested** notification to the LRI and the Robot Inspectors, which opens the
-    team's page. The Inspection Manager does not receive it. **Request pre-playoff reinspection for all teams** does
-    not send notifications.
+    team's page.
 
     The team's page under **Teams** (in the Event menu) lists every reinspection for that team, open or completed,
     with who asked, who approved it and when.
+    
+Pre-playoff reinspections
+    Pre-playoff inspections typically occur as teams exit the field after their final match.   **Request pre-playoff reinspection for all teams** queues a reinspection request
+    for each team, and the requests are shown in match order.  These reinspection requests do not send notifications.
 
-Robot inspector issues
-    Issues from the FTA, FTAA, Pit Administration or another inspector asking for a robot inspector appear on the
+    A team may decline its pre-playoff inspection. Any inspection role records it on the team's behalf with
+    **Decline** on the team's card, giving a reason if there is one. Only the Inspection Manager and LRI can take a decline back
+    with **Undo decline**. The team returns to the state it would otherwise be in: a request the decline cancelled is waiting again, and a team that had not yet been asked
+    is requested the next time the request for all teams is used. The decline and the undo are both in the inspection
+    log with who, when and why.
+
+Issue management
+    Issues from the FTA, FTAA, LRI, or another inspector asking for a robot inspector appear on the
     **Issues** page, which lists them with the notes. Filter by **Group** to see only these. Any robot inspector can
-    work any of them, in the same way as an LRI issue. Each new one sends an **Issue raised** notification to the Robot
-    Inspectors, Inspection Manager and LRI. Calls to the field from the FTA or FTAA appear as notices such
+    work any of them. Calls to the field from the FTA or FTAA appear as notices such
     as "Fran is asking for a robot inspector", followed by the reason when one was given, and in the Inspector Slack
     channel.
 
 Notes
     Robot Inspectors, the Inspection Manager and the LRI can read and write notes about a team, on the **Issues** page
-    and on the team's page. Their notes are shared with the technical roles; only the FTA can mark a note private.
+    and on the team's page. Their notes are shared with the technical roles.
 
-The checklist
-~~~~~~~~~~~~~
+The robot inspection checklist
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 The checklist shows the inspection items in sections, with how many items are left in total and in each section.
-Each item is one of:
+Each item can be in a state of:
 
 * Unchecked
 * Waiting for fix
 * Checked
 * Not applicable
 
-Each state has its own color and mark. Select **Checked** or **Waiting for fix** on an item; **Waiting for fix**
-takes an optional note. **Unchecked** puts a finished item back.
+Select **Checked** or **Waiting for fix** on an item; **Waiting for fix**
+takes an optional note.  Waiting for fixed means that the robot failed that checklist item. **Unchecked** puts a finished item back.
 
 .. image:: images/checklist.png
    :width: 280
@@ -235,8 +221,7 @@ Each item has a log of changes. Choose **Remaining items only** to hide finished
 the LRI** to see just those. A robot without pneumatics can be marked as such, which removes those items.
 
 The weight and frame perimeter items show the value recorded at check-in and take the measurement on the item
-itself. Such an item cannot be checked until it has a value, and the inspection cannot be certified until every
-measurement is recorded. Correcting a value here is the same as correcting it on the team's page, and is recorded
+itself. Correcting a value here is the same as correcting it on the team's page, and is recorded
 in the history.
 
 **Request help** on an item offers:
@@ -247,8 +232,7 @@ in the history.
   the item and its rule.
 
 When every item is done, the checklist offers **Certify and complete inspection**. The Team Captain and Team
-Mentor each enter their initials, and the inspection moves to Inspected. A short celebration covers the screen for
-ten seconds; tap anywhere, or press Escape or Enter, to close it sooner.
+Mentor each enter their initials, and the inspection moves to Inspected. A team must be checked in at pit admin in order for their inspection to be completed.
 
 Notifications
 -------------
@@ -279,46 +263,7 @@ The Inspection Manager does not receive **Reinspection requested** or the notifi
 reinspections and LRI issues still show on the Reinspections tab and the Issues page. See
 :ref:`What each role receives <greenlight-notification-roles>`.
 
-.. _greenlight-inspection-reinspections:
 
-Reinspections
--------------
-
-The Reinspections tab lists every reinspection waiting, in the order asked. The kind of each is named:
-*Pre-playoff* for those from the pre-playoff request, and *Team request* for those asked because a team modified
-its robot. A team request shows who asked and when; a pre-playoff one shows the team's final qualification match,
-its alliance and start time instead. Use the filter to show **All**, **Pre-playoff** or **Team request**; each
-shows how many are waiting. A team can have one of each waiting at the same time. Waiting team requests also show
-on the inspection status board, with a mark on the team's pit. The board shows the team, the pit and the kind, but
-never the reason.
-
-.. _greenlight-inspection-preplayoff:
-
-Pre-playoff inspection
-----------------------
-
-The Pre-playoff tab lists the teams whose pre-playoff reinspection has been requested, ordered by final
-qualification match, then red before blue, then team number. Each shows its final match, alliance and start time.
-Any inspection role can save **Inspector notes** for a team, select **Mark completed**, or **Reopen** a completed
-one.
-
-The Inspection Manager and LRI have **Request pre-playoff reinspection for all teams**, which asks for all of them
-at once and reports how many were newly requested, already requested, skipped because the team has not finished
-its first inspection, or skipped because the team declined.
-
-A team may decline its pre-playoff inspection. Any inspection role records it on the team's behalf with
-**Decline** on the team's card, giving a reason if there is one. The team moves to its own *Declined* list, which
-shows who recorded the decline, when, and why. A declined team counts as done: it is no longer waiting on the
-Reinspections tab, the Inspections tab or the inspection status board, and the request for all teams skips it. A
-team can decline until its reinspection is completed. If a request for the team is waiting, the decline cancels
-it; a reinspection the team asked for because it modified its robot is not affected. A reinspection is approved in
-one step, so it is never partly done: if it is approved just before the decline is recorded, the decline is
-refused and the list reloads.
-
-Only the Inspection Manager and LRI can take a decline back with **Undo decline**. The team returns to the state
-it would otherwise be in: a request the decline cancelled is waiting again, and a team that had not yet been asked
-is requested the next time the request for all teams is used. The decline and the undo are both in the inspection
-log with who, when and why.
 
 Inspection Manager and LRI
 --------------------------
@@ -329,23 +274,16 @@ Inspection log
     Under **Reports**. Every certification, reinspection and status change, filterable by team. It includes the
     history of issues raised to the robot inspectors and the LRI. The LRI can download it with **Export CSV**.
 
-LRI items
-    Checklist items that inspectors have flagged for the LRI. Selecting one opens the team's checklist showing only
-    its flagged items.
-
 Status
     The first entry in the menu. The Inspection Manager gets the full-screen
-    :ref:`inspection status board <greenlight-inspection-status-board>`; the LRI gets the
-    :ref:`phone version <greenlight-inspection-status-phone>`.
+    :ref:`inspection status board <greenlight-inspection-status-board>`, and the LRI gets the mobile board.
 
 New user
     Under **Event**. A QR code that signs a new volunteer in as a Robot Inspector. Have the volunteer scan it with
     their phone camera and enter a display name; they land on the Inspection page.
 
     The Inspection Manager and the LRI see the same code, and it works for everyone and as many times as needed. It
-    is the same code printed on the Event Manager's **LRI Greenlight Access** sheet. It is created the first time
-    either of them opens the page. Under the code are the link as text, with a **Copy** button, and the time the
-    code stops working, in the device's local time. That time is when access to the event ends.
+    is the same code printed on the Event Manager's **LRI Greenlight Access** sheet.
 
     If the Event Admin revokes the code, or it has run out while access is still open, the next visit to the page
     creates a new one. Once access has closed the page says so and shows no code.
@@ -355,7 +293,7 @@ New user
         should join, and ask the Event Admin to revoke it if it ends up somewhere it should not be.
 
 Settings
-    **Event settings** sets the unit system, as the Event Admin can. **Inspection settings** has two Slack channel
+    **Event settings** sets the unit system. **Inspection settings** has two Slack channel
     settings. Enter a channel and save, or empty the field to stop posting. Changes take effect after the next data
     sync.
 
@@ -388,27 +326,11 @@ Inspection durations
 Export all notes (CSV)
     On the **LRI items** page. Downloads every inspection note.
 
-Clearing a flag
-    The LRI can clear a flag on a checklist item once it has been looked at.
-
-.. _greenlight-inspection-reorder:
-
-Reordering the Not started list
-    The LRI decides which waiting team an inspector should take next. On the Inspections tab, each team under **Not
-    started** has three buttons: **Move to the top**, **Move up** and **Move down**. They are ordinary buttons, so
-    they work by keyboard and by touch, and each one names its team for a screen reader. Greenlight announces each
-    change, for example "Team 254 moved to position 1 of 6."
-
-    The Robot Inspectors and the Inspection Manager see the LRI's order, and see it change as soon as the LRI moves a
-    team. They cannot change it. The inspection status board's Not started list shows the same order.
-
-    Teams the LRI has not moved stay in the order they became ready. A team that becomes ready after the LRI has
-    reordered the list goes to the end. A team that starts inspection leaves the list, and the others keep their order.
-    A team returned to **Not started** goes to the end, wherever it stood before. Teams that are **Ready to resume**
-    are listed separately, ahead of this list.
-
-    If another LRI changes the list while you are reordering it, Greenlight shows the latest order and asks you to try
-    again.
+Status map
+The LRI's **Status** entry opens a phone layout of the board: the pit map with the same colors and marks, the two
+progress values, and a **Legend** button that opens the key. Tap a pit to open that team. Below the map, **No
+recent progress** lists inspections that are in progress but have had no checklist progress for 15 minutes, with
+how long each has been idle, so the LRI can check on them.
 
 .. _greenlight-inspection-status-board:
 
@@ -440,12 +362,3 @@ Once every team is inspected, the map is colored by reinspection instead and the
 reinspection requests. The board shows only team numbers, names, pits, statuses and progress, never reasons or
 notes. If the server cannot be reached, it shows **Disconnected** and keeps the last information it received.
 
-.. _greenlight-inspection-status-phone:
-
-Status on a phone (LRI)
-~~~~~~~~~~~~~~~~~~~~~~~
-
-The LRI's **Status** entry opens a phone layout of the board: the pit map with the same colors and marks, the two
-progress values, and a **Legend** button that opens the key. Tap a pit to open that team. Below the map, **No
-recent progress** lists inspections that are in progress but have had no checklist progress for 15 minutes, with
-how long each has been idle, so the LRI can check on them.

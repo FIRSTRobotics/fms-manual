@@ -3,9 +3,9 @@
 Test Area Manager
 =================
 
-A test area is a place where teams wait their turn, such as a practice or testing station. The Test Area Manager
-runs the queue for each area from **Manage Test Areas** in the menu. The Event Admin has the same access, from
-**Manage** on the **Test Areas** page. Every volunteer can see the areas on **Test Areas** under the Event menu.
+A test area is a place where teams wait their turn to verify robot operation with test elements, sometimes in an open layout and sometimes
+on a real field set up for practice.. The Test Area Manager
+runs the queue for each area from **Manage Test Areas** in the menu.  Every volunteer can see test area status on **Test Areas** under the Event menu.
 
 Setting up an area
 ------------------
@@ -24,6 +24,9 @@ Setting up an area
 * **Open queue** and **Close queue** switch the area on and off by hand.
 
 Outside its hours an area shows as *Not open yet*, *Closed for the day* or *No hours today*.
+
+The system makes no effort to prevent teams from joining the queue when it's unlikely there will be time
+for them to test.
 
 Running the queue
 -----------------
