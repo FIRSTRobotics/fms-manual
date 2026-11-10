@@ -25,6 +25,11 @@ Event Admin and Lead Queuer links work once. The first person to open one claims
 the person is in front of you. Links for all other roles can be reused, so one QR code can be shown to a whole
 crew of Queuers or Inspectors.
 
+The Scorekeeper does not have to bring in every Queuer and Robot Inspector. Once the Lead Queuer and the LRI are
+signed in, each can open **New user** in their Greenlight menu, which shows a QR code and link that sign a new
+volunteer in as a Queuer or a Robot Inspector. The Inspection Manager has the same page. See
+:ref:`Queuer <greenlight-queuer>` and :ref:`Inspection <greenlight-inspection>`.
+
 Printed access sheets
 ---------------------
 

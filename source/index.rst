@@ -39,6 +39,21 @@ FMS Manual
    :caption: Greenlight
 
    greenlight/index
+   greenlight/access
+   greenlight/using-greenlight
+   greenlight/event-admin
+   greenlight/queuer
+   greenlight/inspection
+   greenlight/pit-administration
+   greenlight/volunteer-coordinator
+   greenlight/test-area-manager
+   greenlight/fta-ftaa-csa
+
+.. toctree::
+   :maxdepth: 2
+   :caption: Teams
+
+   teams/index
 
 .. toctree::
    :maxdepth: 2

@@ -88,6 +88,8 @@ Other Event Reports:
 * *District Rankings for Event Report* : District rankings of eligible teams playing at the currently selected event. Not representative of overall district ranking, only position at the selected event. Only available when the active event is a District event or District Championship.
 * *Regional Rankings For Event Report* : Regional rankings and points awarded at the currently selected event for every team. Only available when the active event is a Regional.
 * *Lineup Cards* : Lineup submission sheets for use during the playoff tournament
+* *Team Event Page Report* : One page per team for the event packets, with QR codes for signing in to the
+  :ref:`Team Portal <teams-index>` to set up notifications, and for text message signup
 * *Teams Not Checked In Report* : Teams that have not yet checked in at Pit Administration, with their pit address
 
 

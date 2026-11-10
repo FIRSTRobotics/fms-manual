@@ -1,24 +1,11 @@
 .. _greenlight-index:
 
-Greenlight
-==========
+Overview
+========
 
 Greenlight is the web app that event volunteers use on their own phones and tablets. It runs on the FMS server
 and is reached over the field network, so it keeps working when the venue internet does not. Each volunteer
 signs in with a link from the Scorekeeper and sees only the pages for their role.
-
-.. toctree::
-   :maxdepth: 1
-
-   access
-   using-greenlight
-   event-admin
-   queuer
-   inspection
-   pit-administration
-   volunteer-coordinator
-   test-area-manager
-   fta-ftaa-csa
 
 Roles
 -----
@@ -93,5 +80,5 @@ event's data has been archived. Until the playoff schedule exists, links stay va
 event's last day.
 
 .. note::
-    Greenlight is separate from the Team Pit Display and the team setup pages on the FRC Events web site. Those are
-    served from the cloud and are not covered here.
+    Greenlight is separate from the Team Pit Display and the Team Portal on the FRC Events web site, which are served
+    from the cloud. Teams set up their notifications in the :ref:`Team Portal <teams-index>`.

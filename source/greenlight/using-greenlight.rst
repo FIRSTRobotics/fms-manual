@@ -26,7 +26,7 @@ The menu lists the pages for the volunteer's role first, then any **Reports** an
 **Event** group with the pages everyone shares. **Settings** is a group when the role can edit more than one settings
 page, a plain link when it can edit one, and absent otherwise.
 The **Language** setting at the bottom of the menu switches between English, Spanish, French, Portuguese,
-Turkish, and Simplified and Traditional Chinese. Role names are not translated.
+Turkish, Simplified and Traditional Chinese, and Hebrew. Role names are not translated.
 
 .. image:: images/menu.png
    :width: 280
