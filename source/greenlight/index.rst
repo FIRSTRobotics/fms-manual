@@ -47,15 +47,17 @@ sign-in.
      - Checks teams in, works through the inspection checklist, and certifies robots.
      - Inspection
    * - Inspection Manager
-     - Everything an Inspector does, plus the inspection log, pre-playoff reinspections, issues raised to the LRI,
-       event settings, the Inspector and CSA Slack channels, and the **New user** code that brings in Inspectors.
+     - Everything an Inspector does, plus the inspection status board, the inspection log, pre-playoff
+       reinspections, issues raised to the LRI, flagged items, event settings, the Inspector and CSA Slack channels,
+       and the **New user** code that brings in Inspectors.
      - Inspection
-   * - LRI
-     - Everything an Inspector does, plus the inspection log, pre-playoff reinspections, issues raised to the LRI,
-       flagged items, the Inspector and CSA Slack channels, and the **New user** code that brings in Inspectors.
+   * - Lead Robot Inspector (LRI)
+     - Everything the Inspection Manager does, plus ordering the waiting list, the Inspectors page, the inspection
+       durations report, and CSV exports.
      - Inspection
    * - Pit Administration
-     - Posts and schedules announcements to teams, and asks for a robot inspector or a reinspection for a team.
+     - Checks teams in at the event, posts and schedules announcements to teams, and asks for a robot inspector, the
+       LRI, a CSA or a reinspection for a team.
      - Schedule
    * - Volunteer Coordinator
      - Posts announcements to volunteers.
@@ -65,7 +67,7 @@ sign-in.
      - Schedule
    * - FTA, FTAA
      - Records issues and notes on the Current Match page, and asks robot inspectors, the LRI or a CSA for help.
-     - Current Match
+     - Current Match (FTA); Schedule (FTAA)
    * - CSA
      - Records notes, and works the issues raised to the CSA.
      - Issues

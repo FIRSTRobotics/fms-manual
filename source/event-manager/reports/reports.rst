@@ -88,6 +88,18 @@ Other Event Reports:
 * *District Rankings for Event Report* : District rankings of eligible teams playing at the currently selected event. Not representative of overall district ranking, only position at the selected event. Only available when the active event is a District event or District Championship.
 * *Regional Rankings For Event Report* : Regional rankings and points awarded at the currently selected event for every team. Only available when the active event is a Regional.
 * *Lineup Cards* : Lineup submission sheets for use during the playoff tournament
+* *Teams Not Checked In Report* : Teams that have not yet checked in at Pit Administration, with their pit address
+
+
+Greenlight Reports:
+
+Printed QR sheets for Greenlight access. Each sheet is a key to Greenlight: hand it only to the person named on it. See
+:ref:`Issuing Access <greenlight-access>`.
+
+* *LRI Greenlight Access* : QR codes for the Lead Robot Inspector (LRI) and for Robot Inspectors. Creates a new LRI
+  access link each time it is run.
+* *Lead Queuer Greenlight Access* : QR codes for the Lead Queuer and for Queuers. Creates a new single-use Lead Queuer
+  access link each time it is run.
 
 
 Season Reports:

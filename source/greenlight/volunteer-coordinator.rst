@@ -5,7 +5,8 @@ Volunteer Coordinator
 
 The Volunteer Coordinator posts announcements to volunteers from the **Volunteer Announcements** page. It works
 the same way as the Pit Administration's page, with the audience being event volunteers instead of teams. See
-:ref:`Pit Administration <greenlight-pit-administration>` for posting, scheduling, editing and withdrawing.
+:ref:`Pit Administration <greenlight-pit-administration>` for posting, scheduling, editing and withdrawing. Volunteer
+announcements cannot be held for manual release.
 
 Volunteer announcements are listed on **Posted Announcements**, marked as volunteer announcements. They are not shown
 to teams.

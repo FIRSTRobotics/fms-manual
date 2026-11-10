@@ -16,7 +16,7 @@ check this address first. Click **Save** after changing it; links issued earlier
 Create an access link
 ---------------------
 
-1. Choose the role from the drop-down list.
+1. Choose the role from the drop-down list. Roles are listed by name, such as *Lead Robot Inspector (LRI)*.
 2. Click **Create Link**.
 3. Have the volunteer scan the QR code with their device. **Copy URL** copies the link instead, for sending it by
    message.
@@ -24,6 +24,25 @@ Create an access link
 Event Admin and Lead Queuer links work once. The first person to open one claims it, so issue these only when
 the person is in front of you. Links for all other roles can be reused, so one QR code can be shown to a whole
 crew of Queuers or Inspectors.
+
+Printed access sheets
+---------------------
+
+The **Greenlight Reports** group on the Event Manager :ref:`Reports <reports-reports>` screen prints QR sheets to
+hand to the lead volunteers:
+
+LRI Greenlight Access
+    A code for the LRI, and the event's shared Robot Inspector code for the LRI to show inspectors as they arrive.
+    Each run creates a new LRI access link.
+
+Lead Queuer Greenlight Access
+    A single-use code for the Lead Queuer (the first device to open it becomes the Lead Queuer), and the event's
+    shared Queuer code for the Lead Queuer to show Queuers as they arrive. Each run creates a new Lead Queuer link.
+
+The shared Robot Inspector and Queuer codes are the same ones the leads see on their **New user** page. Each sheet
+says when its codes stop working, which is when Greenlight access for the event closes. Treat a sheet like a key:
+anyone who scans it can sign in in that role, so keep it with the person named on it and do not post or photograph
+it.
 
 .. note::
     Each device holds one role at a time. If a volunteer opens a new link on a device that is already signed in,
@@ -50,7 +69,9 @@ If the link cannot be used, the page says why:
 * No event is running yet, in which case the link works once the event starts
 * The event has finished, in which case no new link is needed
 
-A device without a valid session sees **Not authorized** and is directed to the Scorekeeper.
+A device without a valid session sees **Not authorized** and is directed to the Scorekeeper. The **Join the event**
+and **Not authorized** pages also link to the Test Area Status and
+:ref:`Inspection Status <greenlight-inspection-status-board>` boards, which need no sign-in.
 
 Active links and sessions
 -------------------------

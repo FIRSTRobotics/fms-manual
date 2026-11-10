@@ -20,12 +20,14 @@ For each team:
 * **Add issue** records a problem against the team and the match. Pick an issue type (DS issue, radio issue,
   roboRIO issue, robot power issue, other robot issue, no robot, venue issue, electrical issue, mechanical
   issue, volunteer issue, or other).
-* A **comment** is required. Choose a pre-made comment, such as *Radio power cycled* or *Late to the field*, or
-  choose **Other** and write one.
+* A **comment** is required only for the **Other** issue type, and for a note; the label says *(required)* or
+  *(optional)* as the type changes. A pre-made comment, such as *Radio power cycled* or *Late to the field*, fills in
+  the comment, which can then be edited.
 * **Record as** chooses between an **Issue**, which stays open until resolved, and a **Note**, which is information
   only and never counts as an open issue. The type cannot be changed once filed.
 
-**Add match note** and **Add event note** record items that are not about a single team. **Add issue not about this
+**Add match note** and **Add event note** record items that are not about a single team. The CSA does not have
+**Add event note** and does not see event notes. **Add issue not about this
 match** records one against a team without a match.
 
 The page also shows tags that the system raised from the previous match, such as *Power fault*, *Radio fault*,
@@ -129,7 +131,8 @@ Who can see a note
 ------------------
 
 A note is visible to the FTA, FTAA, CSA, Robot Inspectors, Inspection Manager and LRI by default, and any of them can
-add, change, resolve and delete it. Only the FTA is offered **Private note (FTA only)**, which keeps a note from every
+add, change, resolve and delete it. The exception is an event note, one about the event itself rather than a team or
+match, which the CSA does not see. Only the FTA is offered **Private note (FTA only)**, which keeps a note from every
 other role. The FTAA, CSA and inspection roles cannot file private notes. Pit Administration does not see notes.
 
 Notes and the connection

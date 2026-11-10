@@ -37,11 +37,12 @@ A Lead Queuer's access link works once, so it identifies one person. Queuer link
 New user
 --------
 
-The Lead Queuer's menu has a **New user** entry. It shows a QR code that signs a new volunteer in as a Queuer. Have
+The Lead Queuer's menu has a **New user** entry, under **Event**. It shows a QR code that signs a new volunteer in as a Queuer. Have
 the volunteer scan it with their phone camera, enter a display name, and they land on the Queue page.
 
 The same code works for everyone and as many times as needed; it is not used up. It is created the first time any
-Lead Queuer opens the page, and every later visit, by any Lead Queuer, shows the same code. Under the code are the link as text,
+Lead Queuer opens the page, and every later visit, by any Lead Queuer, shows the same code. It is also printed on the
+Event Manager's **Lead Queuer Greenlight Access** sheet. Under the code are the link as text,
 with a **Copy** button for sending it to someone who is not standing next to you, and the time the code stops
 working, in the device's local time. That time is when access to the event ends.
 
@@ -76,6 +77,9 @@ The strip also shows the estimated start time. The original scheduled time is un
 follow the estimated order, so a replay or a schedule change moves them. Scheduled breaks appear between matches
 with their start time, length or end time, and a **Robots can load** tag when that applies.
 
+The **Pit map** page, under the Event menu, shows where the queueing teams' pits are; see
+:ref:`Shared pages <greenlight-using>`.
+
 Recording teams present
 -----------------------
 
@@ -96,7 +100,17 @@ Practice matches
 ----------------
 
 At the practice level, the lineup can be changed while a match is queueing: press and hold a team to open a team
-picker, then choose a team by number. A replay runs the original lineup, so it cannot be edited. The Lead Queuer
+picker, then choose a team by number. A replay runs the original lineup, so it cannot be edited.
+
+The picker shows some teams greyed out with the reason on the tile:
+
+* **Already in** a station, such as *Already in Red 2*: a team can hold only one station in a match. Remove it from
+  that station first.
+* **Not inspected**: a team that has not passed inspection cannot fill in, unless the event allows uninspected
+  robots in practice matches. A team already in the match keeps its place. Send the team to inspection first.
+
+If a change breaks either rule anyway, for example because another Queuer changed the match first, it is refused
+with a message naming the team and station. The Lead Queuer
 also has **Add practice match**, which adds an open-period match to the practice schedule. Lineups for the other
 levels are managed in Event Manager.
 
