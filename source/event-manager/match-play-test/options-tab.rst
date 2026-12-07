@@ -11,7 +11,7 @@ Select *save* after any adjustments for the timing to take effect. Timing can on
 * *Timing Items* - Adjust the corresponding time
 * *Hide/Unhide Scores in Playoffs* - When enabled, the red and blue alliance total scores at the top of the Match Play screen are hidden when a Playoff match ends and shown again when the next match is started, so that a result cannot be read from the FMS screen before it is announced
 * *Hide Scores* - Hide and unhide the red and blue alliance total scores at the top of the Match Play screen on demand. The scores stay hidden until the option is turned off again, or until the next Playoff match is started if the option above is enabled
-* *Practice Field Mode* - Commits matches without scores, for fields where the score does not matter. Requires an HQ password to enable. See :ref:`Practice Field Mode <match-play-practice-field-mode>`.
+* *Practice Field Mode* - Commits matches without scores, for use only on a dedicated practice field. Requires an HQ password to enable. See :ref:`Practice Field Mode <match-play-practice-field-mode>`.
 
 .. note::
    Both Hide Scores options affect only the two alliance totals on the Match Play screen. They do not hide or change anything on the Audience Display.
