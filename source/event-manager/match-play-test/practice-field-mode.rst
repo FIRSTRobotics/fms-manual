@@ -3,9 +3,13 @@
 Practice Field Mode
 ===================
 
-Practice Field Mode is for running matches where the score does not matter, such as a field that is only used for
-practice or a demonstration. It removes the scoring steps that would otherwise slow down the Commit of each match, so
-matches can be cycled quickly without referees or scoring input.
+Practice Field Mode is for a dedicated practice field: a field that is used only for practice and never runs matches
+that count. It removes the scoring steps that would otherwise slow down the Commit of each match, so matches can be
+cycled quickly without referees or scoring input.
+
+.. important::
+   Use Practice Field Mode only on a dedicated practice field. A competition field uses normal Match Play, including
+   while it is running the Practice match schedule.
 
 .. warning::
    Every match committed while Practice Field Mode is enabled is recorded with all score data for both alliances set
@@ -14,9 +18,9 @@ matches can be cycled quickly without referees or scoring input.
 
 .. note::
    Practice Field Mode is not the same thing as a Practice match or the Practice schedule, and it is not required in
-   order to play Practice matches. Practice matches at an event are normally played with Practice Field Mode disabled,
-   as described in the :ref:`Practice step <scorekeeper-practice>` of the Scorekeeper reference. It is also separate
-   from the field type selected in :ref:`Multi-field Setup <settings-multi-field>`.
+   order to play Practice matches. Practice matches on a competition field are played with Practice Field Mode
+   disabled, as described in the :ref:`Practice step <scorekeeper-practice>` of the Scorekeeper reference. It is also
+   separate from the field type selected in :ref:`Multi-field Setup <settings-multi-field>`.
 
 Enabling and Disabling
 ----------------------
@@ -54,8 +58,8 @@ The rest of the match flow is unchanged: the match is still run from Prestart th
 Qualification and Playoff Matches
 ---------------------------------
 
-Practice Field Mode is intended only for Practice matches and Match Test. Because activating a Qualification or
-Playoff schedule disables it, it will not normally be on during those matches.
+Practice Field Mode is intended only for a dedicated practice field. Because activating a Qualification or Playoff
+schedule disables it, it will not normally be on during those matches.
 
 If it has been enabled again after one of those schedules was activated, Prestart of a Qualification or Playoff match
 shows a *Prestart Non-Standard match* confirmation stating that scoring validation is disabled and that all score data
