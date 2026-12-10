@@ -20,7 +20,7 @@ Database Backup
 
 The software does incremental backups stored on the local hard drive and USB drive (if so indicated in Settings >> Backup) throughout the tournament, but it's also important to do a complete backup at the end of each tournament level as well.
 
-Full backups of the event database can be made in the :ref:`settings-backup`
+Full backups of the event database can be made in the :ref:`Backup settings <settings-backup>`.
 
 .. note::
     Backups never hurt- and can be done as often as requested.

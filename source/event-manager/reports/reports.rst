@@ -69,7 +69,7 @@ Head Referee Reports:
 * *Tracking Sheet:* Used by Head Referees for tracking information throughout the event. Head Referee may request a copy from the Scorekeeper.
 * *Qual. Cards Report* : Match schedule showing teams with assigned cards during Qualification matches
 * *Backup Pool Report* : For tracking teams as they accept or decline their position as a backup robot in the playoffs
-* *Playoff Cards Report* : Match schedule showing alliances with assigned cards during playoff matches
+* *Playoff Cards Report* : Match schedule showing alliances with assigned cards during Playoff matches
 * *Playoff Coupons* : Backup robot coupons for the playoffs
 * *Lineup Cards* : Lineup submission sheets for use during the playoffs
 
