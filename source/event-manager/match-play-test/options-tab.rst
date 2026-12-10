@@ -23,6 +23,6 @@ On the right side of the display there are options for some common operations:
 * *Awards Mode* - Change the state of lights and motors on the field into a photogenic mode worthy of the awards ceremony. Not available in the Off-Season version of the software.
 * *Force Event Database Backup* - Force a copy of the event database to be made and written to the USB Drive specified in :doc:`Settings <../settings/backup-config>`
 * *Recalculate Qual/Playoff Rankings* - Runs all teams through the calculator for the given tournament level
-* *Recalculate District Rankings* - Runs all teams through the calculator for the distirct rankings at the selected event. Only enabled at District events and District Championships
+* *Recalculate District Rankings* - Runs all teams through the calculator for the district rankings at the selected event. Only enabled at District events and District Championships
 * *Recalculate Regional Advancement Rankings* - Recalculates the regional points of every team at the event and shows "Recalculation Completed" when it has finished. Only enabled at Regional events. It does not determine or publish which teams advance; that is done on the :ref:`Regional Advancement <event-wizard-regional-advancement>` step of the Event Wizard
 * *Clear Access Point* - Remove the team number programming from the AP (does not change the 2.4 GHz radio). Useful in situations where a team needs to connect to their machine, but the AP is currently programmed to their team number (such as between finals matches)

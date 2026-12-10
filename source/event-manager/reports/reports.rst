@@ -27,8 +27,8 @@ Tournament Reports:
 
 * Practice Matches
 
-   * *Schedule* : Practice tournament match schedule (updated as teams are added or removed from matches)
-   * *Bypass* : Shows which teams have been Bypassed during which matches of the practice tournament
+   * *Schedule* : Practice match schedule (updated as teams are added or removed from matches)
+   * *Bypass* : Shows which teams have been Bypassed during which Practice matches
    * *Cycle Time* : Shows the actual time between match starts
 
 
@@ -37,10 +37,10 @@ Tournament Reports:
    * *Schedule* : Qualification match schedule
    * *Schedule by Team* : Qualification match schedule, sorted by team (lengthy report, not recommended for printing)
    * *Announcer’s Report* : Detailed report of team details for reference by the announcers (one page per match)
-   * *Match Results* : Final scores of all completed matches in the qualification tournament
+   * *Match Results* : Final scores of all completed Qualification matches
    * *Teams Finishing Quals by Match* : Lists each qualification match that is the last scheduled qualification match for one or more teams, with the numbers of the teams that finish in that match. Useful for knowing when each team has played its final qualification match.
    * *Ranking* : Current qualification ranking of all teams at the event (updates as matches are played or re-played)
-   * *Bypass* : Shows which teams have been Bypassed during which matches of the qualification tournament
+   * *Bypass* : Shows which teams have been Bypassed during which Qualification matches
    * *Cycle Time* : Shows the actual time between match starts
 
 
@@ -49,9 +49,9 @@ Tournament Reports:
    * *Schedule* : Playoff match schedule
    * *Bracket* : Tournament bracket
    * *Announcer’s Report* : Detailed report of team details for reference by the announcers (one page per alliance)
-   * *Match Results* : Final scores of all completed matches in the playoff tournament
+   * *Match Results* : Final scores of all completed Playoff matches
    * *Playoff Rankings* : Shows the playoff alliances in rank order within the current playoff level and with their ranking detail
-   * *Bypass* : Shows which teams have been Bypassed during which matches of the playoff tournament
+   * *Bypass* : Shows which teams have been Bypassed during which Playoff matches
    * *Cycle Time* : Shows the actual time between match starts
 
 
@@ -67,11 +67,11 @@ FTA Reports:
 Head Referee Reports:
 
 * *Tracking Sheet:* Used by Head Referees for tracking information throughout the event. Head Referee may request a copy from the Scorekeeper.
-* *Qual. Cards Report* : Match schedule showing teams with assigned cards during the qualification tournament
-* *Backup Pool Report* : For tracking teams as they accept or decline their position as a backup robot in the playoff tournament
+* *Qual. Cards Report* : Match schedule showing teams with assigned cards during Qualification matches
+* *Backup Pool Report* : For tracking teams as they accept or decline their position as a backup robot in the playoffs
 * *Playoff Cards Report* : Match schedule showing alliances with assigned cards during playoff matches
-* *Playoff Coupons* : Backup robot coupons for the playoffs tournment
-* *Lineup Cards* : Lineup submission sheets for use during the playoff tournament
+* *Playoff Coupons* : Backup robot coupons for the playoffs
+* *Lineup Cards* : Lineup submission sheets for use during the playoffs
 
 
 Awards Reports:
