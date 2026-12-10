@@ -17,8 +17,7 @@ If you event has the full official electronics you should not use FMS Off-Season
 At a very basic level the Field Management System consists of a router, switches and a laptop/desktop with the FMS software. In the above diagram, the six driver station computers can be seen connected to 
 switches on either side of the field (shown with red and blue lines). The switches are then connected to the router, which usually resides on the scoring table. 
 In most scenarios, the red drivers should be on the right of the scorekeeper, as that is the way the software is configured to appear visually.
-In the above diagram, an external monitor (such as a projector or TV) is connected to the FMS machine and used to show the Audience Display. The Audience Display could also be run on a separate machine, 
-in which case an additional Desktop/laptop would be included and connected to the router via Ethernet.
+The above diagram shows an external monitor (such as a projector or TV) connected to the FMS machine to show the Audience Display. The Audience Display now runs in a browser on a separate desktop or laptop, so connect the projector or TV to that machine instead, and connect that machine to the router via Ethernet.
 
 Wiring
 ------
@@ -26,7 +25,7 @@ Wiring
 In order to operate an event effectively you will need some basic cabling between the field hardware. The three driver station machines on each end of the field are connected to a switch, 
 which is typically placed under the middle driver station, using CAT6 Ethernet cables. Depending on your venue, the cables may need to be 15-20 feet. Each switch, one for the red alliance and one for the blue alliance, 
 will need a CAT6 Ethernet cable to run along the side of the field to the scoring table. These cables should be at least 50-75 feet in order to reach the full distance. 
-The router will also need a CAT6 Ethernet cable to the machine that is running FMS Off-Season. An additional cable(s) is needed for a remote Audience Display.
+The router will also need a CAT6 Ethernet cable to the machine that is running FMS Off-Season. An additional cable is needed for each Audience Display machine.
 
 While CAT6 cables are recommended, CAT5e also work.
 
