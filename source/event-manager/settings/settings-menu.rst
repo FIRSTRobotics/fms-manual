@@ -6,7 +6,7 @@ Settings Menu
 .. image:: images/settings-menu-0.png
 
 The Settings screen can be accessed from the Settings tab along the top of the window. This screen contains important global settings for network, hardware, backup, and data configurations within the FMS Software.
-Some items within the Settings screen may be used by Scorekeepers and FTAs, such as Backup Configuration, some network settings, spare hardware configuration, and others.
+Some items within the Settings screen may be used by Scorekeepers and FTAs, such as Backup settings, some network settings, spare hardware configuration, and others.
 However, some of the items require :ref:`HQ approval <hq-approval>` each time they are used. These items are deemed "Critical" (as in the case of AP channel
 configuration or changing the Data Sync state) or "Experimental"  (as in the case of purging tournament data). There is no longer a Settings Lock to unlock for the whole screen; FMS asks for
 approval when one of these items is selected. The Off-Season version of the software never asks for approval, though some features (such as hardware configuration or Data Sync) are disabled because they do not apply.

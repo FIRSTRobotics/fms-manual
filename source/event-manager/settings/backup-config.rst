@@ -1,7 +1,7 @@
 .. _settings-backup:
 
-Backup Config
-======================
+Backup
+======
 
 .. image:: images/backup-config-0.png
     :align: center

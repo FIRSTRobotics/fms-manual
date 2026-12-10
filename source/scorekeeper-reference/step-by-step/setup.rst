@@ -72,7 +72,7 @@ Setup Process
 #. Generate Practice Match schedules (be sure to use the Lunch checkbox if applicable) and activate the Practice schedule (the "Practice Team Selection" through "Activate Practice Schedule" steps in the Event Wizard) and print out sufficient copies to distribute to teams (from the “Reports” button at the top of the application). In some venues, the Pit Admin may only need a single copy of the schedule and they’ll go and make copies. Work with the Event Manager and the FTA to ensure that the Practice Match schedule works within the overall timeframe of the practice portion of the event.
 #. Work with the FTA to determine if you need to print the Announcer’s Report for practice matches. Often this is not necessary.
 #. Work with the FTA to ensure that the WPA Kiosk(s) have been set up. The WPA key file can be imported to the kiosk via the FMS network or exported from the “Practice Team Selection” step from the Event Wizard. Most FTAs will prefer to import the key file over the network.
-#. Ensure the Backup Configuration settings have been set.
+#. Ensure the Backup settings have been set.
 
    * Select "Settings", click on the "Backup" tab, and click "Browse" to set a backup location.
    * This MUST be on a thumbdrive or other external storage.

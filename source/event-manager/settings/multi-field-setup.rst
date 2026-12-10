@@ -1,7 +1,7 @@
 .. _settings-multi-field:
 
-Multi-field Setup
-======================
+Multifield Setup
+================
 
 For events that have more than one playing field.
 
