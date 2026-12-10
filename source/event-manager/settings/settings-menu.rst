@@ -39,8 +39,8 @@ selected.
 At official events FMS sends the request to *FIRST* Engineering, and the dialog waits while they approve or deny it.
 Contact your designated event support engineer so they know what is being requested and why. Once the request is
 approved the action continues; if it is denied or the dialog is canceled, nothing is changed. The dialog also has a
-*Use Password* option for a support engineer to enter a password instead. If requests to *FIRST* Engineering have not
-been set up on the server, FMS asks for the password directly.
+*Use Password* option for a support engineer to enter a password instead. Where requests to *FIRST* Engineering are
+not set up, such as in the Off-Season version of the software, FMS asks for the password directly.
 
 Approval covers only the one action that was requested. The next restricted action asks again.
 
