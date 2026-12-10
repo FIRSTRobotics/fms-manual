@@ -3,7 +3,7 @@
 System Requirements
 ===================
 
-The Audience Display controls all audio and graphics intended for audience consumption. It can be run on the same machine as FMS or on a separate machine located on the same network as the FMS installation.
+The Audience Display controls all audio and graphics intended for audience consumption. It runs as a web app, in a browser on a separate machine connected to the field network via Ethernet. Nothing needs to be installed, and it should not be run on *FIRST* Servers.
 
 The machine being used as the Audience Display must meet these minimum requirements:
 

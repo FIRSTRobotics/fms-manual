@@ -19,7 +19,7 @@ Loading the Pit Display
 When on the fieldside network, navigate to the Field Server at http://10.0.100.5 and select the Pit Display option.
 
 When on the internet, go to https://frc-events.firstinspires.org, navigate to the event rankings page, and append "/live" to the URL.
-For example, for the 2026 PAPHI1 event, the URL is https://frc-events.firstinspires.org/2026/PAPHI1/rankings/live
+For example, for the 2026 PAPHI1 event, the URL is ``https://frc-events.firstinspires.org/2026/PAPHI1/rankings/live``
 
 The Pit Display is active during Qualification and Playoffs.  During Qualification rounds, it shows the current team rankings.  During the Playoffs, it shows the current 
 state of the Playoff bracket.

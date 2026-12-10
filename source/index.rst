@@ -71,7 +71,6 @@ FMS Manual
    :caption: Audience Display
 
    audience-display/system-requirements/index
-   audience-display/about/index
    audience-display/about-web/index
    audience-display/configuration/index
    audience-display/displays/index
