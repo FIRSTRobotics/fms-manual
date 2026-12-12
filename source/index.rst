@@ -13,6 +13,15 @@ FMS Manual
    overview-key-terminology/index
 
 .. toctree::
+   :maxdepth: 2
+   :caption: Scorekeeper Reference
+
+   scorekeeper-reference/overview/overview
+   scorekeeper-reference/step-by-step/index
+   scorekeeper-reference/software-updates/index
+   scorekeeper-reference/non-standard-playoffs/index
+
+.. toctree::
    :maxdepth: 3
    :titlesonly:
    :caption: Event Manager (FMS)
@@ -33,28 +42,6 @@ FMS Manual
    :caption: Field Server Website
 
    field-server-web/index
-
-.. toctree::
-   :maxdepth: 2
-   :caption: Greenlight
-
-   greenlight/index
-   greenlight/using-greenlight
-   greenlight/issue-management
-   greenlight/event-admin
-   greenlight/fta-ftaa-csa
-   greenlight/inspection
-   greenlight/queuer
-   greenlight/pit-administration
-   greenlight/test-area-manager
-   greenlight/volunteer-coordinator
-   greenlight/access
-
-.. toctree::
-   :maxdepth: 2
-   :caption: Teams
-
-   teams/index
 
 .. toctree::
    :maxdepth: 2
@@ -100,6 +87,24 @@ FMS Manual
 
 .. toctree::
    :maxdepth: 2
+   :caption: Green Light
+
+   greenlight/index
+   greenlight/using-greenlight
+   greenlight/issue-management
+   greenlight/event-admin
+   greenlight/fta-ftaa-csa
+   greenlight/match-classifier
+   greenlight/inspection
+   greenlight/queuer
+   greenlight/pit-administration
+   greenlight/test-area-manager
+   greenlight/volunteer-coordinator
+   greenlight/access
+   greenlight/multi-division/index
+
+.. toctree::
+   :maxdepth: 2
    :caption: Off-Season FMS
 
    off-season-fms/configuration/index
@@ -110,15 +115,6 @@ FMS Manual
    :caption: Off-Season Events
 
    off-season-events/index
-
-.. toctree::
-   :maxdepth: 2
-   :caption: Scorekeeper Reference
-
-   scorekeeper-reference/overview/overview
-   scorekeeper-reference/step-by-step/index
-   scorekeeper-reference/software-updates/index
-   scorekeeper-reference/non-standard-playoffs/index
 
 .. toctree::
    :maxdepth: 1

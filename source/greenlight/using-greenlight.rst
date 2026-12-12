@@ -1,26 +1,34 @@
 .. _greenlight-using:
 
-Using Greenlight
-================
+Using Green Light
+=================
 
 These pages are common to every role.
 
 The header
 ----------
 
-The bar across the top shows the volunteer's display name and role (on a phone, only the role; tap it for the **Your Access** page, which
-also has **Log out**), a notification bell, and a menu button.
+The bar across the top shows the volunteer's display name and role (on a phone, only the role), a bug icon, a
+notification bell, and a menu button. Select the name and role to open **Your Access**, which shows the display name
+and access level, with **Log out**.
 
-Below it, a row of readouts shows:
+The bug icon opens **Report a bug or request a feature**. Choose **Bug** or **Feature request**, describe it, and
+select **Send**. The form fills in the page you were on. You can add your email, and a screenshot of the page.
 
-* The tournament level in play
-* The next match
-* The match on the field now
+Below the bar, a row of readouts shows:
+
+* The match the field is on, such as Q12, and its state. Across a break it names the next match and reads *Starts*
+  and the time, then **Queueing** once its queue time arrives. During a match the state follows the field:
+  **Prestarting**, **Ready to start**, **Prestarted**, **Running**, **Waiting for commit**.
 * Whether the device is **Connected** to the field server
 
 If the connection drops, the readout changes to **Disconnected** and a **Some information may be out of date**
 warning appears. A page that fails to load shows what went wrong and a
 **Retry** button.
+
+Buttons such as **Save**, **Send** and **Post** stay enabled. If something is missing, selecting one shows what is
+missing and moves to that field. A message that something worked appears in a bar at the bottom of the screen for
+five seconds. An error shows next to what failed.
 
 The menu lists the pages for the volunteer's role first, then any **Reports** and **Settings** for the role, then an
 **Event** group with the pages everyone shares. **Settings** is a group when the role can edit more than one settings
@@ -30,7 +38,7 @@ The **Language** setting at the bottom of the menu switches between English and 
 .. image:: images/menu.png
    :width: 280
    :align: center
-   :alt: The Greenlight header and menu as seen by a Lead Queuer
+   :alt: The Green Light header and menu as seen by a Lead Queuer
 
 Shared pages
 ------------
@@ -44,9 +52,11 @@ Schedule
     now in play.
 
 Teams
-    A searchable list of every team, with pit number, check-in status, and inspection status. Select a team for
-    its location, rookie status, last and next match, and inspection status. The inspection roles also see the
-    team's reinspections there.
+    A searchable list of every team, with pit number and **Checked in** and **Inspected** marks. Select a team for
+    its location, rookie status, last and next match, and inspection status. Roles that work issues also see the
+    team's issues there, and the inspection roles see its reinspections. **Add team issue** (and, for the FTA and
+    FTAA, **Field call**) are at the top of the list and on each team's page. See
+    :ref:`Issues and Notes <greenlight-issue-management>`.
 
 Pit map
     A map of the pit area, when the Event Admin has made one. Each pit shows its team number, with the pit address
@@ -60,6 +70,12 @@ Pit map
 
 Test Areas
     The queue and current occupants of each test area, with the estimated wait. Test areas are run by the :ref:`Test Area Manager <greenlight-test-area-manager>`.
+
+Green Light update
+    For the FTA and Event Admin only. Shows whether a new version of Green Light is waiting and when it installs: as
+    soon as no match is running, at the next break, or overnight. **Install now** installs it as soon as no match is
+    running. **Defer to tonight** holds it until overnight. Everyone gets a **Reload** prompt once Green Light has
+    updated. The FTA and Event Admin are also notified when an update is ready, installed, rolled back or blocked.
 
 Posted Announcements
     Announcements that have been sent to teams and to volunteers.
@@ -87,8 +103,8 @@ can read them, mark one read, or **Mark all read**. Selecting a notification ope
    :align: center
    :alt: The notification list with two unread entries
 
-While Greenlight is open, the same notification also appears as a notice across the top of the page for everyone it
-is addressed to, and fades after a few seconds.
+While Green Light is open, the same notification also appears as a notice across the top of the page for everyone it
+is addressed to, and fades after a few seconds. Notifications sent before a volunteer signed in start out read.
 
 Notices without a bell entry
     A robot inspector who has a team's checklist open is told when that team is queued for a practice match.
@@ -119,7 +135,7 @@ What creates a notification
      - The Volunteer Coordinator posts an announcement to volunteers, or a scheduled one reaches its time.
      - Everyone
    * - Schedule posted
-     - The qualification schedule is posted in Event Manager.
+     - The practice or qualification schedule is posted in Event Manager.
      - Everyone
    * - Schedule updated
      - The schedule is edited in Event Manager. Edits within the same minute make one notification.
@@ -131,35 +147,46 @@ What creates a notification
    * - Backup team
      - The Scorekeeper brings a backup team into a playoff match at prestart.
      - Lead Queuer, Queuer
+   * - Backup robot called in or removed
+     - The Scorekeeper puts a backup robot into a playoff alliance, or takes it back out, in Alliance Selection. It
+       names the team and the alliance.
+     - Lead Queuer, Queuer
    * - All teams queued
      - A Queuer marks the last team of a match present, and the match is due to start within five minutes.
      - Lead Queuer, Queuer
    * - Issue raised
-     - Someone raises an issue about a team for a working group: **Request**, then a **Look at a team** choice or
-       **Ask the LRI for help**, or **Ask a CSA** on a checklist item. Pit Administration, the FTA, FTAA and the
-       inspection roles can raise them. It names the group, the team and the person
-       asking, and opens the issue. The reason is not included.
+     - Someone files an issue about a team for a working group with **Add team issue**, or uses **Ask a CSA** on a
+       checklist item. Pit Administration, the FTA, FTAA and the inspection roles can file them. It names the group,
+       the team and the person filing, and opens the issue. The reason is not included. A reinspection sends
+       **Reinspection requested** instead.
      - The group the issue is for: robot inspector issues go to the Robot Inspectors, Inspection Manager and LRI; LRI
        issues to the LRI; CSA issues to the CSA
    * - Reinspection requested
-     - Someone requests a reinspection because a team modified its robot. Pre-playoff reinspection requests do not
-       create a notification.
+     - Someone files a **Reinspection (robot modified)** issue, or uses **Request reinspection** on the team's
+       inspection page, because a team modified its robot. Pre-playoff reinspection requests do not create a
+       notification.
      - LRI, Robot Inspector
    * - Ready to resume
      - Someone marks a paused team **Ready to resume**. Not sent when the inspector marked it themselves.
      - The one inspector who was working the team, whatever role they are signed in as
    * - Asked to come to the field: robot inspector
-     - The FTA or FTAA chooses **Request**, then **Come to the field**, then **Robot inspector**. The reason, if
-       given, is shown with it.
+     - The FTA or FTAA uses **Field call** and chooses **Robot inspector**. The reason, if given, is shown with it.
      - Robot Inspector, Inspection Manager, LRI
    * - Asked to come to the field: LRI
-     - The FTA or FTAA chooses **Request**, then **Come to the field**, then **LRI**.
+     - The FTA or FTAA uses **Field call** and chooses **LRI**.
      - LRI
    * - Asked to come to the field: CSA
-     - The FTA or FTAA chooses **Request**, then **Come to the field**, then **CSA**.
+     - The FTA or FTAA uses **Field call** and chooses **CSA**.
      - CSA
+   * - Pit map needs updating
+     - Teams join or leave the event, and the event has a pit map. It names them, and any new team left without a
+       free pit, and opens the pit map.
+     - Event Admin, Pit Administration
+   * - Green Light update
+     - An update is ready, installed, rolled back or blocked. It opens the Green Light update page.
+     - FTA, Event Admin
 
-Each issue, reinspection and field request makes its own notification, so asking twice sends two.
+Each issue, reinspection and field call makes its own notification, so sending twice sends two.
 
 .. _greenlight-notification-roles:
 
@@ -176,7 +203,7 @@ Every role receives the three notifications addressed to everyone: **Announcemen
    * - Role
      - Also receives
    * - Lead Queuer, Queuer
-     - Schedule updated, Time to queue a match, Backup team, All teams queued
+     - Schedule updated, Time to queue a match, Backup team, Backup robot called in or removed, All teams queued
    * - Robot Inspector
      - Issue raised (for the robot inspectors), Reinspection requested, Asked to come to the field (robot inspector),
        Ready to resume (for a team they were working)
@@ -189,6 +216,10 @@ Every role receives the three notifications addressed to everyone: **Announcemen
    * - CSA
      - Issue raised (for the CSA), Asked to come to the field (CSA)
    * - Pit Administration
-     - Ready to announce
-   * - FTA, FTAA, Volunteer Coordinator, Test Area Manager, Event Admin
+     - Ready to announce, Pit map needs updating
+   * - Event Admin
+     - Pit map needs updating, Green Light update
+   * - FTA
+     - Green Light update
+   * - FTAA, Volunteer Coordinator, Test Area Manager
      - Nothing beyond the three above

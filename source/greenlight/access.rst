@@ -3,45 +3,88 @@
 Issuing Access (Scorekeeper)
 ============================
 
-The Scorekeeper controls who can use Greenlight. Access is managed on the **Greenlight** tab of the Event Manager
-Settings page. An event must be active before links can be issued.
+The Scorekeeper controls how each event uses Green Light and issues the first access link, on the **Green Light** tab of
+the Event Manager **Settings** page. The Event Admin and FTA issue all other links from Green Light itself. An event
+must be active before links can be issued.
+
+The tab has two parts. **This event** applies to the active event and is set again for each event. **This server**
+applies to every event run on the server.
+
+How this event uses Green Light
+-------------------------------
+
+Choose one under **How this event uses Green Light** and select **Save mode**:
+
+**All volunteer roles**
+    Queuing, inspection, pit administration, test areas, the FTA notepad and the team notifications. This is the
+    default.
+
+**FTA and FTAA only**
+    Only the FTA and FTAA sign in. CSAs hear about their requests in the event's CSA Slack channel, which the FTA
+    sets up in Green Light. There are no team notifications.
+
+**Not used at this event**
+    Nobody signs in to Green Light, and the Event Manager hides its Green Light features, including the Green Light
+    reports.
+
+If the change takes access away from a role, Event Manager asks you to confirm. Those volunteers lose access
+at once, and their links work again if you change the mode back. Green Light follows the change within a few seconds.
+Scheduled announcements that fall due when the event is not on **All volunteer roles** are discarded. Open practice
+is run by Green Light's Queuers, so the event wizard offers it only on **All volunteer roles**.
 
 Server address
 --------------
 
-The **Server address** box holds the address that volunteer devices browse to. It is filled in with the FMS
-server's IP address and is used to build every access link and QR code. If volunteers cannot reach the page,
-check this address first. Click **Save** after changing it; links issued earlier keep the old address.
+The **Server address** box, under **This server**, holds the address that volunteer devices browse to. It is used to
+build every access link and QR code. Leave it blank to use the FMS server's field-network address. If volunteers
+cannot reach the page, check this address first. Click **Save** after changing it; links issued earlier keep the old
+address.
 
 If you change the server address, access links must be reissued.
 
-Create an access link
----------------------
+The first link
+--------------
 
-1. Choose the role from the drop-down list.
-2. Click **Create Link**.
-3. Have the volunteer scan the QR code with their device. **Copy URL** copies the link instead, for sending it by
-   message.
+Under **First Event Admin** (or **First FTA**, when the event is on **FTA and FTAA only**), click **Create Event Admin
+link** (or **Create FTA link**). Have the volunteer scan the QR code with their device. **Copy URL** copies the link
+instead, for sending it by message.
 
-Event Admin and Lead Queuer links work once. The first person to open one claims it. Links for all other roles can be reused, 
-so one QR code can be shown to a whole crew of Queuers or Inspectors.
+An Event Admin link works once. The first person to open one claims it. That person issues every other link. The FTA
+brings in the other FTAs and FTAAs the same way, and sets up the CSA Slack channel.
+
+Access closes at midnight after the event's last day, and no link can be issued after that.
+
+Issue other links
+-----------------
+
+The Event Admin, FTA and FTAA issue the other links from Green Light, under **Settings**, **Volunteer access**. At a
+multi-division event the aggregator's Event Admin issues links for the pooled roles instead.
+
+1. Choose the **Role**.
+2. Select **Issue link**.
+3. Have the volunteer scan the QR code with their device. **Copy** copies the link instead. The link is shown once;
+   **Hide link** removes it.
+
+The FTA and FTAA can issue every role except Event Admin. On **FTA and FTAA only**, they can issue only the FTA and
+FTAA roles. Lead Queuer links work once. Links for all other roles can be reused, so one QR code can be shown to a
+whole crew of Queuers or Inspectors.
 
 Once the Lead Queuer, Inspection Manager, and LRI are
-signed in, each can open **New user** in their Greenlight menu, which shows a QR code and link that sign a new
+signed in, each can open **New user** in their Green Light menu, which shows a QR code and link that sign a new
 volunteer in as a Queuer or a Robot Inspector. See
 :ref:`Queuer <greenlight-queuer>` and :ref:`Inspection <greenlight-inspection>`.
 
 Printed access sheets
 ---------------------
 
-The **Greenlight Reports** group on the Event Manager :ref:`Reports <reports-reports>` screen prints QR pages to
-hand to the lead volunteers:
+The **Green Light Reports** group on the Event Manager :ref:`Reports <reports-reports>` screen prints QR pages to
+hand to the lead volunteers. It appears only when the event uses **All volunteer roles**:
 
-LRI Greenlight Access
+LRI Green Light Access
     A single-use code for the LRI, and the event's shared Robot Inspector code for the LRI to show inspectors as they arrive.
     Each run creates a new LRI access link.
 
-Lead Queuer Greenlight Access
+Lead Queuer Green Light Access
     A single-use code for the Lead Queuer and the event's
     shared Queuer code for the Lead Queuer to show Queuers as they arrive. Each run creates a new Lead Queuer link.
 
@@ -71,19 +114,44 @@ If the link cannot be used, the page says why:
 * Timed out
 * Turned off by the Scorekeeper
 * Not recognized, usually because it was copied or typed incorrectly
+* Not used at this event, because the event's Green Light mode does not include that role
 * No event is running yet, in which case the link works once the event starts
 * The event has finished, in which case no new link is needed
 
-A device without a valid session sees **Not authorized** and is directed to the Scorekeeper. The **Join the event**
+A device without a valid session sees **Not authorized** and is directed to the Scorekeeper. If the event does not
+use Green Light, or only the FTA and FTAA use it, the page says so. The **Join the event**
 and **Not authorized** pages also link to the Test Area Status and
 :ref:`Inspection Status <greenlight-inspection-status-board>` boards, which need no sign-in.
 
 Active links and sessions
 -------------------------
 
-The Greenlight tab in Event Manager settings lists **Active access links** (role, whether single-use, and expiry) and **Active sessions**
-(display name, role, and when the device was last seen). Select a row and click **Revoke** to turn off a link or
-to sign a device out. Click **Refresh** to update the lists.
+The **Volunteer access** page in Green Light lists **Links not yet used** (role, status and expiry) and **Signed-in
+volunteers** (display name, role, and when the device was last seen). Select **Revoke** on a row, then confirm, to
+turn off a link or to sign a device out. The FTA and FTAA cannot revoke an Event Admin.
 
 Revoke a session if a device is lost or a volunteer leaves. Revoke a link if the QR code was shared more widely
 than intended.
+
+Multi-division events
+---------------------
+
+At a :ref:`multi-division event <greenlight-multi-division>`, each division's Scorekeeper pairs the division's event
+with the aggregator once, before issuing links. The aggregator's Event Admin supplies the pairing code. Under
+**Multi-division aggregator** on the Green Light tab, scan or paste the code and select **Pair with aggregator**.
+See :ref:`Pair the divisions <greenlight-md-pair>` for what is checked.
+
+Once the event is paired:
+
+* Links for every role except the FTA and FTAA point at the aggregator's front door instead of the server address.
+  So do the **New user** codes and the printed access sheets. FTA and FTAA links still use the server address,
+  because field staff are on the field network.
+* Links for CSA, Pit Administration, Test Area Manager, Volunteer Coordinator and entrance queuers come from the
+  aggregator's Event Admin, not from the division. The division still issues its own Lead Queuer, Queuer,
+  inspection, FTA, FTAA and Event Admin links.
+* A volunteer who moves to another division needs a link from that division.
+
+**Unpair** cuts off every volunteer who reaches the division through the aggregator. Field staff are not affected.
+
+For the finals event, issue new links for queuing, Pit Administration and inspection from the finals event, after
+the aggregator's Event Admin has added it as a member and you have paired it.

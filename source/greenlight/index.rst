@@ -3,10 +3,32 @@
 Overview
 ========
 
-Greenlight is the web app that event volunteers use to share information at an event. It runs on the FMS server
+Green Light is the web app that event volunteers use to share information at an event. It runs on the FMS server
 and is accessed via the volunteer network, so it keeps working when the venue internet does not. Each volunteer
-signs in with a link from the Scorekeeper and sees only the pages for their role.  Lead Queuers and Lead Robot Inspectors can also 
-access a page that shows QR codes for their respective crews.
+signs in with a link and sees only the pages for their role. The Scorekeeper issues the first link, and the Event
+Admin or FTA issues the rest. Lead Queuers and Lead Robot Inspectors can also access a page that shows QR codes for
+their respective crews.
+
+Green Light is updated separately from FMS. The FTA and Event Admin see when an update is waiting on the **Update**
+page.
+
+.. _greenlight-mode:
+
+How the event uses Green Light
+------------------------------
+
+The Scorekeeper chooses how much of Green Light each event uses, in :ref:`Settings, Green Light <greenlight-access>`:
+
+* **All volunteer roles**: everything in this section.
+* **FTA and FTAA only**: besides the Event Admin, who sets the event up and issues links, only the FTA and FTAA sign
+  in. They have the **Current Match**, **Issues**, **Schedule** and
+  **Volunteer access** pages, and can call a CSA to the field or send an issue to the CSA. CSAs are told through the
+  CSA Slack channel, which the FTA sets up. Queuing, inspection, test areas, announcements and team notifications
+  are not used.
+* **Not used at this event**: nobody signs in.
+
+A volunteer whose role the event's mode does not include sees **Not authorized**, with a line saying Green Light is
+not in use or that only the FTA and FTAA use it.
 
 Roles
 -----
@@ -25,10 +47,12 @@ sign-in.
      - Records notes, and works the issues raised to the CSA.
      - Issues
    * - Event Admin
-     - Event settings, pit maps, test areas, and "view as" any other role. Link is single-use.
+     - Event settings, the pit map, volunteer access links, and "view as" any other role. Link is single-use.
      - Schedule
    * - FTA, FTAA
-     - Records issues and notes on the Current Match page, and asks robot inspectors, the LRI or a CSA for help.
+     - Records issues and notes on the Current Match page, files issues for robot inspectors, the LRI or a CSA, and
+       calls them to the field. They also issue volunteer access links (except Event Admin). The FTA also installs
+       Green Light updates.
      - Current Match (FTA); Schedule (FTAA)
    * - Inspection Manager
      - Everything an Inspector does, plus the inspection status board, the inspection log, pre-playoff
@@ -42,10 +66,10 @@ sign-in.
    * - Lead Robot Inspector (LRI)
      - Everything the Inspection Manager does, plus ordering the waiting list, the Inspectors page, the inspection
        durations report, and CSV exports.
-     - Inspection
+     - Status
    * - Pit Administration
-     - Checks teams in at the event, posts and schedules announcements to teams, and asks for a robot inspector, the
-       LRI, a CSA or a reinspection for a team.
+     - Checks teams in at the event, posts and schedules announcements to teams, and files issues for a team: a robot
+       inspector, the LRI, a CSA or a reinspection.
      - Schedule
    * - Queuer
      - Records which teams are present for each match.
@@ -72,4 +96,4 @@ The guides are organized by role:
 * :ref:`Test Area Manager <greenlight-test-area-manager>`
 * :ref:`Volunteer Coordinator <greenlight-volunteer-coordinator>`
 
-* :ref:`Issue management workflow <greenlight-issue-management>`
+* :ref:`Issues and Notes <greenlight-issue-management>`

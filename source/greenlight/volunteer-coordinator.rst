@@ -17,3 +17,17 @@ notification, and withdrawing does not remove one already sent.
 
 See
 :ref:`What each role receives <greenlight-notification-roles>` to see what notifications the Volunteer Coordinator receives.
+
+Multi-division events
+---------------------
+
+At a :ref:`multi-division event <greenlight-multi-division>`, the Volunteer Coordinator covers the whole event and
+is never assigned to a division. They sign in on the aggregator with a link from the aggregator's Event Admin, and
+open on **Volunteer Announcements**.
+
+Announcements are still made per division. The form adds **Post to these divisions**, and posting saves one copy in
+each division ticked. Editing, cancelling and withdrawing work on every copy at once, the same way as for
+:ref:`Pit Administration <greenlight-pit-administration>` at a multi-division event. A volunteer who covers several
+of those divisions gets one notification, not one per division.
+
+The Volunteer Coordinator has no access to the finals event.

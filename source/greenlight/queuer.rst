@@ -41,7 +41,7 @@ The Lead Queuer's menu has a **New user** entry, under **Event**. It shows a QR 
 the volunteer scan it with their phone camera, enter a display name, and they land on the Queue page.
 
 The same code works for everyone and as many times as needed; it is not used up. It is also printed on the
-Event Manager's **Lead Queuer Greenlight Access** sheet. 
+Event Manager's **Lead Queuer Green Light Access** sheet. 
 
 If the Event Admin revokes the code, or it has run out while access is still open, the next visit to the page creates
 a new one. Once access has closed the page says so and shows no code.
@@ -83,8 +83,9 @@ through three states:
 2. Present (check mark)
 3. **Human player only** (person icon), for a team that has only its human player at the queue
 
-A team that has not checked in at the event has a flag and cannot be marked present. A message under the card
-names it. A team checks in at the event with Pit Administration.
+A team that has not checked in at the event has a flag, and a line under the card says so. By default such a team
+cannot be marked present. If the Event Admin has turned off the check-in requirement, it can, and the flag stays. A
+team checks in at the event with Pit Administration.
 
 Both Lead Queuers and Queuers can record presence. Teams can be marked only while the match is **Queueing soon**
 or **Now queueing**. Before that, and once the match has prestarted, the team buttons are read-only.
@@ -93,7 +94,11 @@ Practice matches
 ----------------
 
 At the practice level, the lineup can be changed while a match is queueing: press and hold a team to open a team
-picker, then choose a team by number. A replay runs the original lineup, so it cannot be edited.
+picker, then type or tap a team number and select the check mark. The picker names the match and station. **Remove
+team** leaves the station empty, which a practice match allows. After a change, a confirmation with **Undo** appears.
+
+A team that takes the place of a scheduled team shows *for* and the scheduled team's number on its station. A team
+put into an open station shows *Filler*.
 
 The picker shows some teams greyed out with the reason on the tile:
 
@@ -102,10 +107,18 @@ The picker shows some teams greyed out with the reason on the tile:
 * **Not inspected**: a team that has not passed inspection cannot fill in, unless the event allows uninspected
   robots in practice matches. A team already in the match keeps its place. Send the team to inspection first.
 
+A team that has not yet been in a practice match is marked *No practice match yet*.
+
+A replay runs the original lineup, so it cannot be edited. A team that was bypassed at the start of the original
+match is marked *Bypass* on the replay, and a line under the match names it, because it must be bypassed again.
+
 If a change breaks either rule anyway, for example because another Queuer changed the match first, it is refused
-with a message naming the team and station. The Lead Queuer
-also has **Add practice match**, which adds an open-period match to the practice schedule. Lineups for the other
-levels are managed in Event Manager.
+with a message naming the team and station. Lineups for the other levels are managed in Event Manager.
+
+The Lead Queuer also has **Add practice match**, above the board, which adds open-period matches to the practice
+schedule. It asks **How many matches** (use **Fewer** and **More**), lists when each **Would start**, and warns when
+any would begin within five minutes of the end of the open period. Select **Add** *n* **matches**, or **Add** *n*
+**matches anyway** after a warning.
 
 When the Scorekeeper prestarts the match, the FMS takes control of
 that match's lineup. The card then shows **Locked: the Scorekeeper is setting up this match**, long-pressing a team
@@ -135,12 +148,15 @@ bell:
    * - Backup team
      - The Scorekeeper brings a backup team into a playoff match at prestart. The notification names the team and the
        match.
+   * - Backup robot called in or removed
+     - The Scorekeeper puts a backup robot into a playoff alliance, or takes it back out, in Alliance Selection. It
+       names the team and the alliance.
    * - All teams queued
      - A Queuer marks the last team of a match present, and the match is due to start within five minutes. Marking
        teams present is the action that creates it.
 
 Selecting **Schedule updated** opens the Schedule page; the others open the Queue page. Queuers also receive the
-notifications addressed to everyone, such as announcements; see
+notifications addressed to everyone, such as announcements and a posted practice or qualification schedule; see
 :ref:`What each role receives <greenlight-notification-roles>`.
 
 Alliance Selection
@@ -153,5 +169,46 @@ Alliance Selection
 
 The page lists every team with a **Check in** button. Tap it as each alliance representative arrives; tap again to
 undo. The page opens two hours before the last qualification match was originally scheduled to start, and before
-then it says when it will open. The Lead Queuer also has **Send a representative** once the page is open, which 
-notifies teams that have not yet checked in for playoffs to send a representative.
+then it says when it will open. **Who can attend?** shows how many students and adults each team may send.
+
+The Lead Queuer also has **Send a representative** once the page is open. It posts a priority team announcement
+asking teams that have not yet checked in for playoffs to send a representative, and the page shows when and by whom
+teams were last called.
+
+Multi-division events
+---------------------
+
+A :ref:`multi-division event <greenlight-multi-division>` queues in one of two ways, and can use both.
+
+A queuing team per field
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+The Lead Queuer and Queuers belong to one division and work as at a single-field event. Their links, and the Lead
+Queuer's **New user** code, point at the aggregator's front door, which passes them through to the division.
+Queue control, practice lineups, **Add practice match** and Alliance Selection stay with each division's Lead Queuer.
+
+Entrance queuers
+~~~~~~~~~~~~~~~~
+
+An **entrance queuer** works an entrance that serves two or more fields. They sign in on the aggregator with a link
+from the aggregator's Event Admin.
+
+1. On first sign-in, choose the fields you are working and select **Save fields**. Nothing shows until at least one
+   field is chosen. **Change fields** at the top of the page changes them when you move.
+2. The **Entrance queue** page combines the chosen fields' queues in queue-time order. Each card names its field in
+   the strip.
+3. Tap a team to mark it present, as on the Queue page. The mark goes to that field's division.
+
+Entrance queuers receive **Time to queue a match**, **Backup team** and **All teams queued** for their chosen fields,
+each labelled with the field. They cannot change lineups, add practice matches or work Alliance Selection.
+
+Queue display
+~~~~~~~~~~~~~
+
+The aggregator also serves a **Queue display** for a wall screen at the entrance. It needs no sign-in. Open
+``/queue-display`` on the aggregator's address, pick the fields the entrance queues (up to four), and select **Show
+display**. The address remembers the choice, so bookmark it or make it the screen's start page. Each field is a column
+showing its next three matches to queue, with each team's check-in state. The screen needs a full-screen 1920x1080 window
+and says so when the window is smaller.
+
+Finals queuers use new links from the finals event.

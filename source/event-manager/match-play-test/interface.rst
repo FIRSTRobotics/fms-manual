@@ -189,7 +189,7 @@ Prestart Dropdown in Match Test/Practice
     :width: 350
 
 For a Practice match, FMS re-reads the match's teams from the event database when this dialog opens, then keeps
-the Greenlight Queuers from changing that match's lineup until the dialog is closed or the match has prestarted.
+the Green Light Queuers from changing that match's lineup until the dialog is closed or the match has prestarted.
 Cancelling the dialog hands control back to the Queuers. If FMS cannot reach the event database to take that
 control, Prestart still goes ahead, but a Queuer could change the lineup while the dialog is open.
 

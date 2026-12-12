@@ -8,78 +8,109 @@ FTA / FTAA / CSA
 The FTA and FTAA roles use two pages to track problems on the field: **Current Match** and :ref:`Issues <greenlight-issue-management>`. The CSA works the issues that are
 raised to the CSA using the issue management workflow.
 
-The FTA and FTAA can also ask for help from other volunteer roles.
+The FTA and FTAA can also call other volunteer roles to the field, and file issues for them.
+
+The FTAA has the same issue and note rights as the FTA. An FTAA can file issues and notes, send
+an issue to the CSA, LRI or robot inspectors, **Record and close** one that is already dealt with, close or add a note
+to an outstanding issue, and resolve, reopen, edit or delete notes. The only difference is that the FTAA can neither
+see nor write a **Private note (FTA only)**.
 
 Current Match
 -------------
 
-FTAs and FTAAs use the Current Match page to log information about the match. 
+FTAs and FTAAs use the Current Match page to log information about the match.
 
-The page opens on the match that has been brought to the field, with the red and blue alliances and each team's
-issues. Use **Previous match**, **Next match** and **Current match** to move around, or **Back to the field** to
-return. A match that was aborted is marked.
+The page opens on the match that is on the field, with the red and blue alliances. Each station shows its team, a
+count of that team's issues, and the first thing noted against it. A robot that was e-stopped in the match is
+marked. Use the arrows to step to the previous or next match, or **Current match** to return. A match that was aborted is
+marked.
 
-For each team:
+The page follows the field to the next match only after 30 seconds without a tap and with nothing open. Until then it
+shows a button reading *{match} is on the field* to jump to it. Notes filed on the page that could not be sent
+show a count of notes waiting to send.
 
-* **Add issue** records a problem against the team and the match. Pick an issue type (DS issue, radio issue,
-  roboRIO issue, robot power issue, other robot issue, no robot, venue issue, electrical issue, mechanical
-  issue, volunteer issue, or other).
-* A **comment** is required only for the **Other** issue type, and for a note; the label says *(required)* or
-  *(optional)* as the type changes. A pre-made comment, such as *Radio power cycled* or *Late to the field*, fills in
-  the comment, which can then be edited.
-* **Record as** chooses between an **Issue**, which stays open until resolved, and a **Note**, which is information
-  only and never counts as an open issue. The type cannot be changed once filed.
+Select a station to open its team over the board. The sheet lists the team's issues and notes, with **Resolve** or **Reopen** for one you track yourself, **Details** for one
+sent to a group, and **Close** where it applies. It has two buttons:
 
-**Add match note** and **Add event note** record items that are not about a single team. The CSA does not have
-**Add event note** and does not see event notes. **Add issue not about this
-match** records one against a team without a match.
+* **Add match issue** files an issue or note for the team against this match.
+* **Add team issue** files one for the team alone.
 
-The page also shows tags that the system raised from the previous match, such as *Power fault*, *Radio fault*,
-*Link loss*, *Intermittent link* and *Bypassed in last match*. The tags are information for the FTA, FTAA and CSAs, and are not
-issues until someone records one.
+Both open the form described in :ref:`Issues and Notes <greenlight-issue-management>`. Notes not about a single team,
+such as an event note, are added on the Issues page. The CSA does not have **Add event note** and does not see event
+notes.
 
-Requesting help
-~~~~~~~~~~~~~~~
+The page also shows badges that the match classifier raised from each team's previous match, such as *Power fault*,
+*Radio fault*, *Intermittent link*, *Bypassed in last match* and *E-stopped in last match*, and a *First match* mark for a
+team's first time on the field. The badges are information for the FTA, FTAA and CSAs,
+and are not issues until someone records one. See :ref:`Match Classifier Tags <greenlight-match-classifier>` for what
+each one means.
 
-The FTA and FTAA use the **Request** button, on Current Match, on the Issues page and on a team's page, to ask for
-help. The choices are in two groups.
+.. _greenlight-field-call:
 
-**Look at a team** asks someone to look at a team. Choose the team, then give a reason; a request about a team cannot
-be sent without one.
+Calling someone to the field
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-.. list-table::
-   :header-rows: 1
-   :widths: 30 70
+The FTA and FTAA use **Field call**, on Current Match, the Issues page, the Teams page and a team's page, to ask a
+person to come to the field.
 
-   * - Request
-     - What happens
-   * - **Robot inspector**
-     - Raises an issue for a team that the robot inspectors work.
-   * - **CSA**
-     - Raises an issue for a team that the CSAs work.
+1. Under **Come to the field**, choose **LRI**, **CSA**, **Robot inspector**, or more than one.
+2. Optionally enter a reason.
+3. Select **Send request**.
 
-**Come to the field** asks one person to come to the field. The reason is optional.
-
-.. list-table::
-   :header-rows: 1
-   :widths: 30 70
-
-   * - Request
-     - What happens
-   * - **Robot inspector**, **LRI**, **CSA**
-     - Asks for one robot inspector, the LRI or a CSA. Everyone signed in as that role sees a notice such as "Fran is
-       asking for a CSA", with the name of the person asking. These are notices only; they do not become issues and
-       have no status.
+Everyone signed in as a role asked for sees a notice such as "Fran is asking for a CSA", with the name of the person
+asking. If one of several fails, only that one stays selected to try again. A field call is a notice, not an issue: it
+has no status and does not appear on the Issues page. To ask a group to look at a team, file an issue instead, with
+**Add team issue**.
 
 Notifications
 ~~~~~~~~~~~~~
 
-Each request sends a notification, and each press sends its own, so pressing a button twice sends two.
+Each field call sends a notification, and each press sends its own, so pressing a button twice sends two.
 
-**Come to the field** reaches everyone signed in as the role asked for: a robot inspector goes to the Robot
+A call reaches everyone signed in as the role asked for: a robot inspector goes to the Robot
 Inspectors, Inspection Manager and LRI; the LRI to the LRI; a CSA to the CSA. It reads, for example, "Fran is asking
 for a robot inspector: Pit 12", where the reason follows the colon and is left out when none was given. If the request
 has no name, it reads "An FTA".
 
 See :ref:`What each role receives <greenlight-notification-roles>` to see which notifications go to which roles.
+
+Other FTA and FTAA pages
+~~~~~~~~~~~~~~~~~~~~~~~~
+
+* **Volunteer access**, under **Settings**, issues access links for every role except Event Admin, and revokes links
+  and sessions. See :ref:`Issuing Access <greenlight-access>`.
+* **CSA Slack channel**, under **Settings**, sets the Slack channel that receives CSA issues and calls to the CSA.
+  Enter a channel and save, or empty the field to stop posting. Changes take effect after the next data sync.
+* **Green Light update**, under **Event**, for the FTA, shows whether an update is waiting. See
+  :ref:`Using Green Light <greenlight-using>`.
+
+Multi-division events
+---------------------
+
+At a :ref:`multi-division event <greenlight-multi-division>`, the FTA and FTAA and the CSA work differently.
+
+FTA and FTAA
+~~~~~~~~~~~~
+
+Each FTA and FTAA is assigned to one field, joins that field's network, and uses that division's
+Green Light directly. A **CSA** request or a **Come to the field** call for a CSA reaches every CSA whose location
+includes the division, labelled with the division. FTAs and FTAAs do not use Green Light during finals.
+
+CSA
+~~~
+
+A CSA signs in on the aggregator with a link from the aggregator's Event Admin, and covers every division. Their
+home page, **Field calls and issues**, combines all the divisions:
+
+* **Field calls** lists each FTA or FTAA waiting for a CSA, with the division it came from. **Mark seen** clears a
+  call from your list only; other CSAs still see it until they mark it too. A call that nobody marks leaves the list
+  after 30 minutes, and an FTA still waiting then calls again.
+* **CSA issues** lists the outstanding issues raised to the CSA in every division. Opening one shows it in its own
+  division, and changes go to that division.
+
+**Location**, at the top of the page, narrows both lists to one pit area, such as the hall you are working in. It
+starts at **All divisions**. Change it when you move to another hall. Notifications follow it: a field call from a
+division outside your location does not alert you.
+
+There are no CSAs at finals.
 

@@ -11,7 +11,7 @@ Setting up an area
 ------------------
 
 * **Add area** creates an area with a name, the number of slots, minutes per turn, and an admission mode: each team
-  on its own clock, or teams admitted as a group.
+  on its own clock, or teams admitted as a group. **Edit** changes an area and **Delete** removes it.
 * **Hours** sets when the area is open on each event day, with **Opens** and **Closes** times. **Add day** adds
   another day.
 * **Add window** adds a second opening window on the same day, such as the afternoon after a lunch break. The
@@ -39,10 +39,30 @@ Running the queue
 Each area shows who is in it with time remaining, and who is waiting with an estimated wait. On a phone the buttons
 on each row wrap onto more lines rather than running off the screen.
 
-Teams that have opted in to test area notices are sent a message once their estimated turn is within 20 minutes.
+Teams that have signed up for test area notifications are notified once their estimated turn is within 20 minutes.
 
 Status page
 -----------
 
 A **Test Area Status** page, which does not require signing in, can be shown on a screen near the area. It lists
-who is up next and shows when the server cannot be reached. It is linked from the Greenlight sign-in pages.
+who is up next and shows when the server cannot be reached. It is linked from the Green Light sign-in pages. It needs a
+full-screen 1920x1080 window and says so when the window is smaller.
+
+Multi-division events
+---------------------
+
+At a :ref:`multi-division event <greenlight-multi-division>`, the divisions in a pit area share one set of test
+areas, so the test areas live on the aggregator rather than on any division. A division has no test areas of its
+own.
+
+* The Test Area Manager signs in on the aggregator with a link from the aggregator's Event Admin, and opens on
+  **Manage Test Areas**. **Test Areas** in the menu shows the board.
+* Each session has a **scope**, one pit area or **All divisions**, set by the Event Admin. You see and run only the
+  areas for your scope.
+* Each area has a **Serves** setting: the location whose divisions share it, or **Every location** for an event
+  with one set of test areas. Only those divisions' teams see the area.
+* Running the queue works as at a single-field event. Teams from every division in the area's location wait in one
+  line.
+* Teams still join from the cloud test-area page. 
+
+There are no test areas at finals.
