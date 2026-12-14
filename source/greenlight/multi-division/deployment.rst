@@ -13,7 +13,7 @@ What you need
   *FIRST* Green Light web host from the same FMS build as the divisions.
 * **A backbone.** A switch that links the aggregator to every division's FMS server, cabled separately from the
   venue network and the field networks.
-* **A way for volunteers to reach the aggregator.** Either a volunteer WLAN that FIRST provides, on which the
+* **A way for volunteers to reach the aggregator.** Either a volunteer WLAN that *FIRST* provides, on which the
   aggregator is the only host, or the *FIRST* Green Light remote-access gateway over the venue internet. An event uses one or
   the other.
 * **A front-door hostname** for the event, such as ``gl.example.org``, with a certificate for it. Every volunteer
@@ -30,15 +30,15 @@ Every truck uses the same field addresses, so the backbone gives each server a s
 * Do not use an address in ``10.x.x.x``, which collides with team subnets, or ``192.168.100.x``, the inter-field
   network.
 
-On each division's FMS server, the firewall on the backbone interface should allow inbound traffic only from the
-aggregator's address, and only to the *FIRST* Green Light port (5010 unless configured otherwise).
+On each division's FMS server, set the firewall on the backbone interface to allow inbound traffic only from the
+aggregator's address. Allow it only to the *FIRST* Green Light port (5010 unless configured otherwise).
 
 Hostname and certificate
 ------------------------
 
 Volunteers' browsers need HTTPS: *FIRST* Green Light's session cookie and its offline support do not work over plain HTTP.
 A public certificate authority will not issue a certificate for a private address, so the front door needs a name.
-Use one name for the whole event, under a domain FIRST controls.
+Use one name for the whole event, under a domain *FIRST* controls.
 
 Where the certificate goes depends on how volunteers reach the aggregator.
 
@@ -76,8 +76,8 @@ Volunteer WLAN
        makes outgoing connections to the divisions.
     4. Have the WLAN's DNS answer the name with the aggregator's WLAN address. Also publish the same record in
        public DNS: phones that use encrypted DNS skip the WLAN's resolver.
-    5. Restart the *FIRST* Green Light service, and browse to the front door from a phone on the WLAN. The browser should
-       show the page as secure, with no certificate warning.
+    5. Restart the *FIRST* Green Light service. Browse to the front door from a phone on the WLAN. The browser shows
+       the page as secure, with no certificate warning.
 
 Set up the aggregator
 ---------------------
@@ -102,11 +102,11 @@ Set up the aggregator
    out when they are the defaults shown. ``ConnectionStrings`` point at the aggregator's own SQL Express.
 3. Give **Green Light Aggregator Setup** (``FMS.GreenLight.AggregatorSetup``) the same two connection strings and
    front door in its own ``appsettings.json``. It refuses to start until they are set.
-4. Run **Green Light Aggregator Setup**. If no event is active, enter the parent event, the District Championship
-   or Championship the divisions belong to: event code, name, city, state or province, country, and start and end
-   dates. Select **Create parent event**.
-5. Select **Create Event Admin link** and scan the QR code. That device is now the aggregator's Event Admin, and
-   everything else is done from *FIRST* Green Light on that device.
+4. Run **Green Light Aggregator Setup**. If no event is active, enter the parent event: the District Championship
+   or Championship the divisions belong to. Enter its event code, name, city, state or province, country, and start
+   and end dates. Select **Create parent event**.
+5. Select **Create Event Admin link** and scan the QR code. That device is now the aggregator's Event Admin.
+   Do everything else from *FIRST* Green Light on that device.
 
 The aggregator's event never syncs to the cloud. Each division syncs its own data, as it does at a single-field
 event.
@@ -124,7 +124,7 @@ member's event and tells the member where the front door is.
 
 On the aggregator's **Members** page:
 
-1. Under **Add a member**, enter a name, choose **Division** or **Finals**, and select **Add member**. Leave
+1. Under **Add a member**, enter a name and choose **Division** or **Finals**. Select **Add member**. Leave
    **Backbone index** blank to take the next free address.
 2. Select **Show pairing code** on the new member. Give the code to that truck's Scorekeeper: show the QR code, or
    copy the code.
@@ -133,7 +133,7 @@ On that division's Event Manager:
 
 1. Activate the division's event.
 2. Open **Settings**, then the **Green Light** tab. Under **Multi-division aggregator**, scan or paste the pairing
-   code (it starts with ``glpair1.``) and select **Pair with aggregator**.
+   code (it starts with ``glpair1.``). Select **Pair with aggregator**.
 
 Event Manager refuses to pair when:
 
@@ -144,7 +144,7 @@ Event Manager refuses to pair when:
 * this server does not have the code's backbone address on any network interface. Check the cabling and the
   address set at truck setup, and that the code is for this truck's slot.
 
-Once paired, the Green Light tab says which backbone address the division uses and the front door volunteers use. The
+After pairing, the Green Light tab says which backbone address the division uses and the front door volunteers use. The
 member appears as **Reachable** on the aggregator's **Members** page within a minute.
 
 Member status
@@ -171,8 +171,8 @@ The same championship
 ~~~~~~~~~~~~~~~~~~~~~
 
 Each championship division reports which championship it belongs to. The first one to report sets the
-championship for the aggregator, shown at the top of the **Members** page, and a member from a different
-championship is refused. This catches a pairing code scanned at a neighboring event or reused from an earlier one.
+championship for the aggregator. The **Members** page shows it at the top. The aggregator refuses a member from a
+different championship. This catches a pairing code scanned at a neighboring event or reused from an earlier one.
 **Reset championship** forgets it, and the next division to answer sets it again.
 
 Define the locations
@@ -190,14 +190,14 @@ Pooled roles
 ~~~~~~~~~~~~
 
 The aggregator's Event Admin issues pooled links on the **Pooled access** page. Choose the role, and for Pit
-Administration and Test Area Manager the starting scope, then select **Issue link**. The link is shown once; scan
-it, or copy it and send it. Like a division's links, pooled links can be reused by a whole crew. The list below the
+Administration and Test Area Manager the starting scope. Then select **Issue link**. The page shows the link once.
+Scan it, or copy it and send it. Like a division's links, pooled links can be reused by a whole crew. The list below the
 form shows each link's scope and when it expires, with **Revoke**.
 
 The roles are CSA, Pit Administration, Test Area Manager, Volunteer Coordinator and **Entrance queuer**.
 
 The **Pooled sessions** page lists everyone signed in through a pooled link. For Pit Administration and Test Area
-Manager, changing the **Scope** moves the session to another location at once, with no rescan. **Revoke** signs a
+Manager, you can change the **Scope** to move the session to another location at once, with no rescan. **Revoke** signs a
 device out.
 
 Division roles
@@ -217,15 +217,15 @@ Teams join from the cloud test-area page as they do at a single-field event.
 Finals
 ------
 
-Add the finals as a member of kind **Finals** and pair it on its field's FMS server, or on the Primary if finals
+Add the finals as a member of kind **Finals**. Pair it on its field's FMS server, or on the Primary if finals
 uses two fields. When the finals run on a truck that already hosted a division, enter that truck's existing
-backbone index under **Backbone index** rather than taking a new one.
+backbone index under **Backbone index**. Do not take a new one.
 
 Upgrading
 ---------
 
 Pooled views need every member on the same build as the aggregator. Upgrade the aggregator and every truck in the
-same window, between event days. The order does not matter, and members rejoin on their own once the builds match.
+same window, between event days. The order does not matter, and members rejoin on their own when the builds match.
 
 When something fails
 --------------------
@@ -238,8 +238,8 @@ When something fails
      - What happens
    * - One division unreachable
      - Pooled pages show that division as stale or offline. Its other volunteers lose access until it is back. Its
-       field staff and the shared test areas carry on, though its teams cannot join a test area from the cloud page
-       until it is back; a Test Area Manager can still add them.
+       field staff and the shared test areas carry on. Its teams cannot join a test area from the cloud page
+       until it is back, but a Test Area Manager can still add them.
    * - Aggregator down
      - Every volunteer except field staff loses access. Matches are not affected. Swap in the spare.
    * - Venue internet down (remote-access gateway only)
@@ -266,5 +266,5 @@ Sessions issued through a division survive the swap. Pooled sessions from before
 volunteers who signed in after it scan again.
 
 If a division's copy of the shared test areas differs from the aggregator's, the **Test-area queues** card lists
-it and waits for a decision: rebuild from the divisions, or **Confirm the aggregator's areas** to replace that
-division's copy.
+it and waits for a decision. Either rebuild from the divisions, or select **Confirm the aggregator's areas** to
+replace that division's copy.

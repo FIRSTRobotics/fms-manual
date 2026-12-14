@@ -3,15 +3,15 @@
 Test Area Manager
 =================
 
-A test area is a place where teams wait their turn to verify robot operation with test elements, sometimes in an open layout and sometimes
-on a real field set up for practice.. The Test Area Manager
+A test area is a place where teams wait their turn to verify robot operation with test elements. It is sometimes
+an open layout and sometimes a real field set up for practice. The Test Area Manager
 runs the queue for each area from **Manage Test Areas** in the menu.  Every volunteer can see test area status on **Test Areas** under the Event menu.
 
 Setting up an area
 ------------------
 
-* **Add area** creates an area with a name, the number of slots, minutes per turn, and an admission mode: each team
-  on its own clock, or teams admitted as a group. **Edit** changes an area and **Delete** removes it.
+* **Add area** creates an area with a name, the number of slots, minutes per turn, and an admission mode. The mode is
+  either each team on its own clock, or teams admitted as a group. **Edit** changes an area and **Delete** removes it.
 * **Hours** sets when the area is open on each event day, with **Opens** and **Closes** times. **Add day** adds
   another day.
 * **Add window** adds a second opening window on the same day, such as the afternoon after a lunch break. The
@@ -39,13 +39,14 @@ Running the queue
 Each area shows who is in it with time remaining, and who is waiting with an estimated wait. On a phone the buttons
 on each row wrap onto more lines rather than running off the screen.
 
-Teams that have signed up for test area notifications are notified once their estimated turn is within 20 minutes.
+Teams that have signed up for test area notifications get a notification when their estimated turn is within 20
+minutes.
 
 Status page
 -----------
 
-A **Test Area Status** page, which does not require signing in, can be shown on a screen near the area. It lists
-who is up next and shows when the server cannot be reached. It is linked from the *FIRST* Green Light sign-in pages. It needs a
+You can show the **Test Area Status** page, which needs no sign-in, on a screen near the area. It lists
+who is up next and shows when the server cannot be reached. The *FIRST* Green Light sign-in pages link to it. It needs a
 full-screen 1920x1080 window and says so when the window is smaller.
 
 Multi-division events

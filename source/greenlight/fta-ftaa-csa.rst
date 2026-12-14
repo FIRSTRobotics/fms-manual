@@ -5,14 +5,21 @@
 FTA / FTAA / CSA
 ================
 
-The FTA and FTAA roles use two pages to track problems on the field: **Current Match** and :ref:`Issues <greenlight-issue-management>`. The CSA works the issues that are
-raised to the CSA using the issue management workflow.
+The FTA and FTAA roles use two pages to track problems on the field: **Current Match** and
+:ref:`Issues <greenlight-issue-management>`. The CSA works the issues that are raised to the CSA with the issue
+management workflow.
 
 The FTA and FTAA can also call other volunteer roles to the field, and file issues for them.
 
-The FTAA has the same issue and note rights as the FTA. An FTAA can file issues and notes, send
-an issue to the CSA, LRI or robot inspectors, **Record and close** one that is already dealt with, close or add a note
-to an outstanding issue, and resolve, reopen, edit or delete notes. The only difference is that the FTAA can neither
+The FTAA has the same issue and note rights as the FTA. An FTAA can:
+
+* File issues and notes.
+* Send an issue to the CSA, LRI or robot inspectors.
+* **Record and close** an issue that is already dealt with.
+* Close an outstanding issue, or add a note to it.
+* Resolve, reopen, edit or delete notes.
+
+The only difference is that the FTAA can neither
 see nor write a **Private note (FTA only)**.
 
 Current Match
@@ -29,8 +36,9 @@ The page follows the field to the next match only after 30 seconds without a tap
 shows a button reading *{match} is on the field* to jump to it. Notes filed on the page that could not be sent
 show a count of notes waiting to send.
 
-Select a station to open its team over the board. The sheet lists the team's issues and notes, with **Resolve** or **Reopen** for one you track yourself, **Details** for one
-sent to a group, and **Close** where it applies. It has two buttons:
+Select a station to open its team over the board. The sheet lists the team's issues and notes, with **Resolve** or
+**Reopen** for one you track yourself, **Details** for one sent to a group, and **Close** where it applies. The
+sheet also has two buttons:
 
 * **Add match issue** files an issue or note for the team against this match.
 * **Add team issue** files one for the team alone.
@@ -40,8 +48,8 @@ such as an event note, are added on the Issues page. The CSA does not have **Add
 notes.
 
 The page also shows badges that the match classifier raised from each team's previous match, such as *Power fault*,
-*Radio fault*, *Intermittent link*, *Bypassed in last match* and *E-stopped in last match*, and a *First match* mark for a
-team's first time on the field. The badges are information for the FTA, FTAA and CSAs,
+*Radio fault*, *Intermittent link*, *Bypassed in last match* and *E-stopped in last match*. A *First match* mark
+shows a team's first time on the field. The badges are information for the FTA, FTAA and CSAs,
 and are not issues until someone records one. See :ref:`Match Classifier Tags <greenlight-match-classifier>` for what
 each one means.
 
@@ -65,14 +73,14 @@ has no status and does not appear on the Issues page. To ask a group to look at 
 Notifications
 ~~~~~~~~~~~~~
 
-Each field call sends a notification, and each press sends its own, so pressing a button twice sends two.
+Each field call sends a notification, and each press sends its own, so if you press a button twice, it sends two.
 
 A call reaches everyone signed in as the role asked for: a robot inspector goes to the Robot
 Inspectors, Inspection Manager and LRI; the LRI to the LRI; a CSA to the CSA. It reads, for example, "Fran is asking
 for a robot inspector: Pit 12", where the reason follows the colon and is left out when none was given. If the request
 has no name, it reads "An FTA".
 
-See :ref:`What each role receives <greenlight-notification-roles>` to see which notifications go to which roles.
+To see which notifications go to which roles, see :ref:`What each role receives <greenlight-notification-roles>`.
 
 Other FTA and FTAA pages
 ~~~~~~~~~~~~~~~~~~~~~~~~
@@ -91,7 +99,8 @@ Multi-division events
 
 .. note::
    This section covers what changes for the FTA, FTAA and CSA at a multi-division event. For how such an event is
-   organized, see :ref:`Multi-Division Events <greenlight-multi-division>`. For what pooled volunteers see, see :ref:`What pooled volunteers see <greenlight-multi-division-pooled>`.
+   organized, see :ref:`Multi-Division Events <greenlight-multi-division>`. For what pooled volunteers see, see
+   :ref:`What pooled volunteers see <greenlight-multi-division-pooled>`.
 
 At a multi-division event, the FTA and FTAA and the CSA work differently.
 
@@ -100,7 +109,7 @@ FTA and FTAA
 
 Each FTA and FTAA is assigned to one field, joins that field's network, and uses that division's
 *FIRST* Green Light directly. A **CSA** request or a **Come to the field** call for a CSA reaches every CSA whose location
-includes the division, labelled with the division. FTAs and FTAAs do not use *FIRST* Green Light during finals.
+includes the division, labeled with the division. FTAs and FTAAs do not use *FIRST* Green Light during finals.
 
 CSA
 ~~~

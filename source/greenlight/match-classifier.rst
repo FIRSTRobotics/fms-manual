@@ -5,7 +5,7 @@ Match Classifier Tags
 
 After each match, when the driver station logs are saved, FMS runs the match classifier over each station's log. The
 classifier tags what it sees, such as a link loss and its likely cause, and stores the tags with the match. The
-**Current Match** page shows a subset of those tags as badges, so the FTA, FTAA and CSA know what happened to a team
+**Current Match** page shows a subset of those tags as badges. This lets the FTA, FTAA and CSA know what happened to a team
 before it plays again.
 
 Tags are information. They are not issues until someone records one with **Add issue**.
@@ -37,7 +37,7 @@ Team tags
    * - Badge
      - What it means
    * - **Power fault**
-     - The robot lost its link for 10 seconds or more, and in the 15 seconds before, the robot browned out or its
+     - The robot lost its link for 10 seconds or more. In the 15 seconds before that, the robot browned out or its
        battery fell below 8 V. Look at the battery, the main breaker and power wiring.
    * - **Radio fault**
      - The robot lost its link for 10 seconds or more with healthy battery voltage (11 V or more) and then came back.

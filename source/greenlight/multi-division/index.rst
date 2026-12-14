@@ -3,7 +3,7 @@
 Multi-Division Events
 =====================
 
-At a District Championship or FIRST Championship, several divisions run under one roof. Each division has its own
+At a District Championship or *FIRST* Championship, several divisions run under one roof. Each division has its own
 truck, FMS server, event and *FIRST* Green Light, as at a single-field event. Some volunteers work across divisions, so a
 separate machine, the **aggregator**, gives the venue a single front door to *FIRST* Green Light.
 
@@ -88,7 +88,7 @@ One that is not shows why:
 * **different version**: the division runs a different FMS build from the aggregator
 * **unpaired**: the division is no longer paired with the aggregator
 
-The menu holds **Home**, the role's own pages, and **Your Access**. Opening a team or an issue shows that
+The menu holds **Home**, the role's own pages, and **Your Access**. A team or an issue that you open shows that
 division's own page, with the division named at the top. Changes made there go to that division.
 
 Notifications from a division are labelled with its name, and a pooled volunteer receives only those for the
@@ -101,7 +101,7 @@ Test areas
 ----------
 
 At a multi-division event, the divisions in a pit area share one set of test
-areas, so the test areas live on the aggregator rather than on any division. A division has no test areas of its
+areas. The test areas live on the aggregator, not on any division. A division has no test areas of its
 own.
 
 * The Test Area Manager signs in on the aggregator with a link from the aggregator's Event Admin, and opens on
@@ -110,7 +110,7 @@ own.
   areas for your scope.
 * Each area has a **Serves** setting: the location whose divisions share it, or **Every location** for an event
   with one set of test areas. Only those divisions' teams see the area.
-* Running the queue works as at a single-field event. Teams from every division in the area's location wait in one
+* The queue runs as at a single-field event. Teams from every division in the area's location wait in one
   line.
 * Teams still join from the cloud test-area page.
 
@@ -119,8 +119,8 @@ There are no test areas at finals.
 Finals
 ------
 
-The division winners play in a finals event, which is a separate FMS event. Pooled roles do not apply there: CSAs work directly
-with teams, the test areas are closed and the Volunteer Coordinator needs no access. Queuers, Pit Administration
+The division winners play in a finals event, which is a separate FMS event. Pooled roles do not apply there.
+CSAs work directly with teams, the test areas are closed and the Volunteer Coordinator needs no access. Queuers, Pit Administration
 and inspection get new links from the finals Scorekeeper, which pass them through to the finals event. The FTA and
 FTAA do not use *FIRST* Green Light during finals.
 

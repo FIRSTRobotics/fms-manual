@@ -3,10 +3,10 @@
 Overview
 ========
 
-*FIRST* Green Light is the web app that event volunteers use to share information at an event. It runs on the FMS server
-and is accessed via the volunteer network, so it keeps working when the venue internet does not. Each volunteer
+*FIRST* Green Light is the web app that event volunteers use to share information at an event. It runs on the FMS server.
+Volunteers reach it through the volunteer network, so it keeps working when the venue internet does not. Each volunteer
 signs in with a link and sees only the pages for their role. The Scorekeeper issues the first link, and the Event
-Admin or FTA issues the rest. Lead Queuers and Lead Robot Inspectors can also access a page that shows QR codes for
+Admin or FTA issues the rest. Lead Queuers and Lead Robot Inspectors can also open a page that shows QR codes for
 their respective crews.
 
 *FIRST* Green Light is updated separately from FMS. The FTA and Event Admin see when an update is waiting on the **Update**
@@ -22,7 +22,7 @@ The Scorekeeper chooses how much of *FIRST* Green Light each event uses, in :ref
 * **All volunteer roles**: everything in this section.
 * **FTA and FTAA only**: besides the Event Admin, who sets the event up and issues links, only the FTA and FTAA sign
   in. They have the **Current Match**, **Issues**, **Schedule** and
-  **Volunteer access** pages, and can call a CSA to the field or send an issue to the CSA. CSAs are told through the
+  **Volunteer access** pages. They can call a CSA to the field or send an issue to the CSA. CSAs are told through the
   CSA Slack channel, which the FTA sets up. Queuing, inspection, test areas, announcements and team notifications
   are not used.
 * **Not used at this event**: nobody signs in.

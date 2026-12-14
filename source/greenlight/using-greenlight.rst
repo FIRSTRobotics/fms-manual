@@ -8,8 +8,8 @@ These pages are common to every role.
 The header
 ----------
 
-The bar across the top shows the volunteer's display name and role (on a phone, only the role), a bug icon, a
-notification bell, and a menu button. Select the name and role to open **Your Access**, which shows the display name
+The bar across the top shows the volunteer's display name and role (on a phone, only the role). It also shows a bug
+icon, a notification bell, and a menu button. Select the name and role to open **Your Access**, which shows the display name
 and access level, with **Log out**.
 
 .. note::
@@ -22,7 +22,7 @@ select **Send**. The form fills in the page you were on. You can add your email,
 Below the bar, a row of readouts shows:
 
 * The match the field is on, such as Q12, and its state. Across a break it names the next match and reads *Starts*
-  and the time, then **Queueing** once its queue time arrives. During a match the state follows the field:
+  and the time, then **Queueing** when its queue time arrives. During a match the state follows the field:
   **Prestarting**, **Ready to start**, **Prestarted**, **Running**, **Waiting for commit**.
 * Whether the device is **Connected** to the field server
 
@@ -30,13 +30,13 @@ If the connection drops, the readout changes to **Disconnected** and a **Some in
 warning appears. A page that fails to load shows what went wrong and a
 **Retry** button.
 
-Buttons such as **Save**, **Send** and **Post** stay enabled. If something is missing, selecting one shows what is
-missing and moves to that field. A message that something worked appears in a bar at the bottom of the screen for
+Buttons such as **Save**, **Send** and **Post** stay available. If something is missing, the button shows what is
+missing and moves to that field when you select it. A message that something worked appears in a bar at the bottom of the screen for
 five seconds. An error shows next to what failed.
 
-The menu lists the pages for the volunteer's role first, then any **Reports** and **Settings** for the role, then an
-**Event** group with the pages everyone shares. **Settings** is a group when the role can edit more than one settings
-page, a plain link when it can edit one, and absent otherwise.
+The menu lists the pages for the volunteer's role first. Next come any **Reports** and **Settings** for the role, then
+an **Event** group with the pages everyone shares. **Settings** is a group when the role can edit more than one
+settings page. It is a plain link when the role can edit one, and absent otherwise.
 The **Language** setting at the bottom of the menu switches between English and other supported languages.
 
 .. image:: images/menu.png
@@ -52,7 +52,7 @@ The **Event** menu contains:
 Schedule
     The match schedule for a tournament level, with the estimated start time, status, and the red and blue
     teams. Enter a team number or name to show only that team's matches. **Robots can load** marks
-    breaks during which robots may be loaded into the field. The **Current level** button returns to the level
+    breaks during which robots can be loaded into the field. The **Current level** button returns to the level
     now in play.
 
 Teams
@@ -65,20 +65,21 @@ Teams
 Pit map
     A map of the pit area, when the Event Admin has made one. Each pit shows its team number, with the pit address
     smaller beneath it. Search by team number, team name or pit to highlight it. **Print** produces a one-page
-    copy; choose Letter or A4 and leave scaling at 100% or Fit to page.
+    copy. Choose Letter or A4, and leave scaling at 100% or Fit to page.
 
     Some roles see live status on the map. Lead Queuers and Queuers see the pits of teams that are queueing,
-    marked *Queuing Soon*, *Now Queuing*, *On Deck* or *On Field*, with a **Queueing now** list below the map. The
+    marked *Queuing Soon*, *Now Queuing*, *On Deck* or *On Field*. They also see a **Queueing now** list below the map. The
     inspection roles see each pit colored by inspection status, with the same colors, symbols and key as the
     :ref:`inspection status board <greenlight-inspection-status-board>`. 
 
 Test Areas
-    The queue and current occupants of each test area, with the estimated wait. Test areas are run by the :ref:`Test Area Manager <greenlight-test-area-manager>`.
+    The queue and current occupants of each test area, with the estimated wait. Test areas are run by the
+    :ref:`Test Area Manager <greenlight-test-area-manager>`.
 
 Green Light update
-    For the FTA and Event Admin only. Shows whether a new version of *FIRST* Green Light is waiting and when it installs: as
+    For the FTA and Event Admin only. Shows whether a new version of *FIRST* Green Light is waiting. It also shows when the version installs: as
     soon as no match is running, at the next break, or overnight. **Install now** installs it as soon as no match is
-    running. **Defer to tonight** holds it until overnight. Everyone gets a **Reload** prompt once *FIRST* Green Light has
+    running. **Defer to tonight** holds it until overnight. Everyone gets a **Reload** prompt after *FIRST* Green Light has
     updated. The FTA and Event Admin are also notified when an update is ready, installed, rolled back or blocked.
 
 Posted Announcements
@@ -88,7 +89,7 @@ New user
     For the Lead Queuer, Inspection Manager and LRI only: a QR code that brings in Queuers or Robot Inspectors. See
     :ref:`Queuer <greenlight-queuer>` and :ref:`Inspection <greenlight-inspection>`.
 
-Wherever a pit number is shown, such as on the Teams page, selecting it opens the pit map with that team's pit
+Wherever a page shows a pit number, such as the Teams page, select it to open the pit map with that team's pit
 picked out. Close it with **Close** or Escape.
 
 .. image:: images/schedule.png
@@ -100,7 +101,7 @@ Notifications
 -------------
 
 The bell shows how many notifications are unread. Select it to open the notification list, where you
-can read them, mark one read, or **Mark all read**. Selecting a notification opens the page it is about.
+can read them, mark one read, or **Mark all read**. Select a notification to open the page it is about.
 
 .. image:: images/notifications.png
    :width: 280
@@ -108,7 +109,7 @@ can read them, mark one read, or **Mark all read**. Selecting a notification ope
    :alt: The notification list with two unread entries
 
 While *FIRST* Green Light is open, the same notification also appears as a notice across the top of the page for everyone it
-is addressed to, and fades after a few seconds. Notifications sent before a volunteer signed in start out read.
+is addressed to. The notice fades after a few seconds. Notifications sent before a volunteer signed in start out read.
 
 Notices without a bell entry
     A robot inspector who has a team's checklist open is told when that team is queued for a practice match.
@@ -120,11 +121,11 @@ Notifications on this device
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 A volunteer can also get notifications on their phone or tablet when *FIRST* Green Light is closed or the screen is
-locked. They are turned on from the **Notifications on this device** card at the top of the Notifications page.
+locked. A volunteer turns them on from the **Notifications on this device** card at the top of the Notifications page.
 While *FIRST* Green Light is on screen, the bell shows the notification instead.
 
-To turn them on, select **Turn on**. The device then asks for permission to show notifications; allow it. The device
-asks only when you select **Turn on**, never on its own. Once they are on, the card has:
+To turn them on, select **Turn on**. The device then asks for permission to show notifications. Allow it. The device
+asks only when you select **Turn on**, never on its own. When they are on, the card has:
 
 * **Notify me about**, a checkbox for each kind of notification your role gets: **Announcements**, **Schedule**,
   **Queue**, **Field calls**, **Issues**, **Inspection**, **Teams and pit map** and **Green Light updates**.
@@ -134,20 +135,20 @@ asks only when you select **Turn on**, never on its own. Once they are on, the c
 These settings belong to the device, so a volunteer with a phone and a tablet sets each one.
 
 Which devices can get them
-    * Android phones and tablets in Chrome, and Fire tablets in Silk, work in the browser. Adding *FIRST* Green Light
-      to the home screen is optional.
-    * An iPhone or iPad needs iOS 16.4 or later, and *FIRST* Green Light added to the Home Screen: in Safari, tap
-      **Share**, then **Add to Home Screen**. Open *FIRST* Green Light from that icon and return to the
+    * Android phones and tablets in Chrome, and Fire tablets in Silk, work in the browser. You do not have to add *FIRST* Green Light
+      to the home screen.
+    * An iPhone or iPad needs iOS 16.4 or later, and *FIRST* Green Light added to the Home Screen. In Safari, tap
+      **Share**, then **Add to Home Screen**. Open *FIRST* Green Light from that icon. Return to the
       Notifications page. The Home Screen app does not share Safari's sign-in, so sign in once more there. In Safari
-      itself, the card explains this instead of offering **Turn on**.
-    * Volunteers signed in through a :ref:`multi-division aggregator <greenlight-multi-division-pooled>`, and devices that cannot receive notifications while
-      the app is closed, see that phone notifications are not available. Their notifications still appear under the
-      bell.
+      itself, the card explains this and does not offer **Turn on**.
+    * Phone notifications are not available to volunteers signed in through a
+      :ref:`multi-division aggregator <greenlight-multi-division-pooled>`, or on devices that cannot receive
+      notifications while the app is closed. Their notifications still appear under the bell.
 
 When they stop
-    * Each volunteer gets notifications on up to five devices. Turning them on for a sixth drops the device used
-      least recently.
-    * Signing out stops them on that device. On a shared tablet, they start off for the next volunteer, who selects
+    * Each volunteer gets notifications on up to five devices. When a volunteer turns them on for a sixth device, the device used
+      least recently loses them.
+    * When a volunteer signs out, they stop on that device. On a shared tablet, they start off for the next volunteer, who selects
       **Turn on** for themselves.
     * They end with the event. Turn them on again at the next event.
     * If the device clears *FIRST* Green Light's data, or the app is removed from the home screen, the card shows
@@ -219,7 +220,7 @@ What creates a notification
    * - Issue raised
      - Someone files an issue about a team for a working group with **Add team issue**, or uses **Ask a CSA** on a
        checklist item. Pit Administration, the FTA, FTAA and the inspection roles can file them. It names the group,
-       the team and the person filing, and opens the issue. The reason is not included. A reinspection sends
+       the team and the person who files it, and opens the issue. The reason is not included. A reinspection sends
        **Reinspection requested** instead.
      - The group the issue is for: robot inspector issues go to the Robot Inspectors, Inspection Manager and LRI; LRI
        issues to the LRI; CSA issues to the CSA
@@ -232,7 +233,7 @@ What creates a notification
      - Someone marks a paused team **Ready to resume**. Not sent when the inspector marked it themselves.
      - The one inspector who was working the team, whatever role they are signed in as
    * - Asked to come to the field: robot inspector
-     - The FTA or FTAA uses **Field call** and chooses **Robot inspector**. The reason, if given, is shown with it.
+     - The FTA or FTAA uses **Field call** and chooses **Robot inspector**. The notification shows the reason, if one is given.
      - Robot Inspector, Inspection Manager, LRI
    * - Asked to come to the field: LRI
      - The FTA or FTAA uses **Field call** and chooses **LRI**.
