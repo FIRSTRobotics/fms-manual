@@ -203,9 +203,9 @@ device out.
 Division Roles
 ~~~~~~~~~~~~~~
 
-Each division's Scorekeeper issues the per-division links on the Green Light tab as usual (see
-:ref:`Issuing Access <greenlight-access>`). On a paired division those links point at the front door, except the
-FTA and FTAA links, which still use the field address.
+Each division's Scorekeeper issues the per-division links on the Green Light tab as usual (see :ref:`Turning On FIRST
+Green Light and Access <greenlight-access>`). On a paired division those links point at the front door, except the FTA
+and FTAA links, which still use the field address.
 
 Shared Test Areas
 -----------------

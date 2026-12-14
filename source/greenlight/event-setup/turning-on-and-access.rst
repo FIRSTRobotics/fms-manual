@@ -1,14 +1,28 @@
 .. _greenlight-access:
 
-Issuing Access (Scorekeeper)
-============================
+Turning On *FIRST* Green Light and Access
+=========================================
 
-The Scorekeeper controls how each event uses *FIRST* Green Light and issues the first access link. Both are on the
-**Green Light** tab of the Event Manager **Settings** page. The Event Admin and FTA issue all other links from
-*FIRST* Green Light itself. An event must be active before links can be issued.
+*FIRST* Green Light is set up for an event in three steps, in this order:
+
+1. **The Scorekeeper turns it on.** In Event Manager, the Scorekeeper chooses how the event uses *FIRST* Green Light.
+   See :ref:`How This Event Uses FIRST Green Light <greenlight-access-mode>`.
+2. **The Scorekeeper gives the Event Admin access.** The Scorekeeper creates the first Event Admin link, and the
+   Event Admin opens it on their phone. See :ref:`The First Link <greenlight-access-first-link>`.
+3. **The Event Admin completes the setup.** The first time the Event Admin signs in, *FIRST* Green Light opens
+   **Event setup**. Until it is finished, other volunteers who sign in wait on a page that says so. See
+   :ref:`Event Setup <greenlight-event-admin-setup>`.
+
+After that, the Event Admin brings in the other volunteers from *FIRST* Green Light itself. At an event that uses
+*FIRST* Green Light for the FTA and FTAA only, the first link is for an FTA instead, and the FTA brings in the others.
+
+The Scorekeeper's part is on the **Green Light** tab of the Event Manager **Settings** page. An event must be active
+before links can be issued.
 
 The tab has two parts. **This event** applies to the active event and is set again for each event. **This server**
 applies to every event run on the server.
+
+.. _greenlight-access-mode:
 
 How This Event Uses *FIRST* Green Light
 ---------------------------------------
@@ -41,6 +55,8 @@ old address.
 
 After you change the server address, reissue the access links.
 
+.. _greenlight-access-first-link:
+
 The First Link
 --------------
 
@@ -65,8 +81,11 @@ multi-division event the aggregator's Event Admin issues links for the pooled ro
    **Hide link** removes it.
 
 The FTA and FTAA can issue every role except Event Admin. On **FTA and FTAA only**, they can issue only the FTA and
-FTAA roles. Lead Queuer links work once. Links for all other roles can be reused, so one QR code can be shown to a
-whole crew of Queuers or Inspectors.
+FTAA roles.
+
+Event Admin, Lead Queuer and LRI links work once: the first person to open one claims it, and anyone who opens it
+after that sees that it has already been used. Issue a new link for each of these roles. Links for all other roles
+can be reused, so one QR code can be shown to a whole crew of Queuers or Inspectors.
 
 After the Lead Queuer, Inspection Manager and LRI have signed in, each can open **New user** in their
 *FIRST* Green Light menu. It shows a QR code and link that sign a new volunteer in as a Queuer or a Robot Inspector.
@@ -101,7 +120,7 @@ The link opens a **Join the event** page that names the role the link grants, so
 QR code notices before they continue. They enter a display name and tap **Continue**. The name appears in the
 activity history of anything they change, such as an inspection or a queue update.
 
-.. image:: images/redeem.png
+.. image:: ../images/redeem.png
    :width: 280
    :align: center
    :alt: The Join the event page, showing the role granted and a display name field

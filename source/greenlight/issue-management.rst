@@ -3,35 +3,33 @@
 Issues and Notes
 ================
 
-The FTA, FTAA, CSA, and inspection roles use the **Issues** page to manage issues and notes. All of them
-can add and change notes. Pit Administration can file issues but cannot read them.
+The FTA, FTAA, CSA, and inspection roles use the **Issues** page to manage issues and notes. Pit Administration can
+file issues but cannot read them.
 
 Issue or Note?
 --------------
 
-Issues and notes are both records about a team, a match or the event, and both are listed on the Issues page and on
+Issues and notes are both about a team, a match or the event, and both are listed on the Issues page and on
 Current Match. The difference is whether something still has to be done.
 
 * An **issue** is a problem to follow up. It has a type, such as **Radio** or **Power**, and a status, and it stays
   outstanding until it is closed. An issue sent to a group (the CSA, the robot inspectors or the LRI) notifies that
   group. It then moves through its workflow: **New**, **Active**, **Completed** or **Dismissed**. An issue sent to nobody
   is **Open** or **Resolved**, and whoever is tracking it resolves it. Outstanding issues are what Current Match shows
-  for each team, so whoever is at the field next sees what is still wrong.
-* A **note** is information only: something worth knowing later, such as a change a team made to its robot or
-  something the field crew saw. It has no status, notifies nobody, and never counts as an open issue. It needs some
-  text. A note about a team can be marked **No robot**, and an FTA can make a note **Private note (FTA only)**.
+  for each team.
+* A **note** is information only: something worth knowing later, such as
+  something the field crew saw. It has no status, notifies nobody, and never counts as an open issue. A note about a team can be marked
+  **No robot**, and an FTA can make a note **Private note (FTA only)**.
 
-File an issue when someone needs to act. Also file an issue when the problem belongs on the team's record even
-though it was dealt with on the spot (**Record and close**). File a note for context that needs no follow-up. Whether a record is an
-issue or a note, and an issue's type, cannot be changed after it is filed.
+File an issue when someone needs to act. Also file an issue when it was dealt with on the spot (**Record and close**). File a note for context
+that needs no follow-up.
 
 Filing an Issue
 ---------------
 
 **Add team issue** is on the Issues, Teams and team pages and on Current Match. It opens a form:
 
-* **Record as** chooses **Issue** or **Note**. A note is information only: it has no status and never counts as an
-  open issue. A role that can file only one of them is not asked.
+* **Record as** chooses **Issue** or **Note**. A note is information only: it has no status.
 * **Team** is chosen from a list, or is already set when the form is opened from a team's page.
 * If the team is in the match on the field, from prestart on, a box reads **About** and the match, checked. It ties
   the issue to that match. Clear it to file against the team alone.
@@ -61,16 +59,13 @@ Filing an Issue
    * - **Other issue**
      - You choose under **Send it to**: the robot inspectors, the LRI, the CSA, or nobody
 
-Select **Add issue**, or **Send to** and the group, to file it. The FTA and FTAA also have **Record and close**, for
-what they already dealt with at the field. It keeps the issue on the team's record and sends it to nobody. It is not
-offered for a reinspection or **Ask the LRI for help**.
+Select **Add issue**, or **Send to** and the group, to file it. **Record and close** is for issues that have already been dealt with.
 
 Who can file which types:
 
 * The FTA and FTAA can file every type except **Reinspection (robot modified)**.
 * Robot Inspectors, the Inspection Manager and the LRI can file every type.
 * Pit Administration can file every type except **No robot**, and cannot send an **Other issue** to nobody.
-* The CSA can file only the types that go to nobody.
 * The Event Admin cannot file issues.
 
 Each issue sent to a group makes a notification for that group. See
@@ -98,7 +93,7 @@ Search
     A team number, team name or text.
 
 **Group by** switches between tournament level and team. A worker of one group, such as the CSA, opens on that group's
-outstanding requests. **Export** downloads the list (FTA and FTAA only).
+outstanding requests.
 
 Working an Issue
 ----------------
@@ -122,8 +117,9 @@ Notes
 -----
 
 **Add event issue** and **Add match issue** on the Issues page record an issue or a note that is not about a single
-team. To record a note, choose **Note** under **Record as**. A note filed while the connection is down shows
-*Not yet sent* and is sent when the connection returns.
+team. To record a note, choose **Note** under **Record as**. A note, or an event or match issue, filed while the
+connection is down shows *Not yet sent* and is sent when the connection returns. A team issue is not kept. See
+:ref:`When the Connection Drops <greenlight-offline>`.
 
 A note is visible to the FTA, FTAA, CSA, Robot Inspectors, Inspection Manager and LRI by default. Any of them can
 add, change, resolve and delete it. Use the pencil on a note to change it where it sits. The exception is an event

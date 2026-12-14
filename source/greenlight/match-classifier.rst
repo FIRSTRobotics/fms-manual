@@ -13,19 +13,8 @@ Tags are information. They are not issues until someone records one with **Add i
 Where Tags Appear
 -----------------
 
-**Team badges.** Each station row on Current Match can carry badges under the team number. The badges come from that
-team's own last match at the event, which is not always the last match on the field. Hover over a badge to see which
-match it came from, for example *From Qualification 12*.
-
-* A badge with a warning triangle points at the robot or driver station.
-* A subdued badge with an info icon (*Field moment*) means the field, not the robot, was the likely cause.
-* A **First match** badge with a star marks a team that has not yet played a match without being bypassed.
-  It is not a classifier tag.
-
-Robot badges are listed first, most serious first. *Field moment* is always last.
-
-**Field-wide notice.** When the classifier tagged the match before this one as a whole, a notice above the alliances
-reads *Field-wide, previous match:* followed by the tags. These point at the field, not at any team.
+Tags appear on Current Match as team badges and a field-wide notice. See :ref:`Match Classifier Badges
+<greenlight-current-match-badges>`.
 
 Team Tags
 ---------
@@ -38,23 +27,19 @@ Team Tags
      - What it means
    * - **Power fault**
      - The robot lost its link for 10 seconds or more. In the 15 seconds before that, the robot browned out or its
-       battery fell below 8 V. Look at the battery, the main breaker and power wiring.
+       battery fell below 8 V.
    * - **Radio fault**
      - The robot lost its link for 10 seconds or more with healthy battery voltage (11 V or more) and then came back.
-       Look at the radio, its power and its ethernet connection.
    * - **Abrupt total loss**
      - The robot lost its link with healthy battery voltage and did not come back for the rest of the match.
    * - **Link loss**
      - The robot lost its link for 10 seconds or more, but the log does not say enough to name a cause.
    * - **Controller-only loss**
-     - The radio stayed linked, but the robot controller stopped responding for 10 seconds or more. This often points
-       at a robot controller reboot, a loose ethernet cable between the radio and robot controller, or robot code.
+     - The radio stayed linked, but the robot controller stopped responding for 10 seconds or more.
    * - **Intermittent link**
-     - The robot had one or more brief dropouts (under 3 seconds) that the rest of the field did not share. This is
-       often an early sign of a radio fault.
+     - The robot had one or more brief dropouts (under 3 seconds) that the rest of the field did not share.
    * - **Repeat power risk**
-     - The team has had at least one *Power fault* earlier at this event. More earlier faults rank it higher. Faults
-       from a match where the field was the cause do not count.
+     - The team has had at least one *Power fault* earlier at this event. More earlier faults rank it higher.
    * - **Repeat radio risk**
      - As *Repeat power risk*, for *Radio fault*.
    * - **Old driver station software**
@@ -65,8 +50,7 @@ Team Tags
      - The robot was emergency stopped during its last match. A stop from the team's own E-Stop button and one from
        the field look the same in the log, so the badge does not say which.
    * - **Field moment**
-     - The station was caught up in a field-wide event (see below). Treat the team's other badges from the same match
-       with that in mind.
+     - The station was caught up in a field-wide event (see below).
 
 .. list-table::
    :header-rows: 1
@@ -102,8 +86,7 @@ Field-Wide Tags
    * - **Synchronized dropout**
      - Three or more stations lost their radio link at the same moment, however briefly.
    * - **FMS link gap**
-     - Four or more driver stations stopped reporting to FMS at the same moment, which points at the field network
-       between the driver stations and FMS.
+     - Four or more driver stations stopped reporting to FMS at the same moment.
    * - **Shared degradation**
      - Five or more stations had worse trip times than their usual at this event, without dropping out.
    * - **Mass no-show**
@@ -112,14 +95,7 @@ Field-Wide Tags
 When There Are No Tags
 ----------------------
 
-A team gets no tags from a match when it was bypassed in that match. It gets *Bypassed in last match* instead.
-
 Most tags also need enough of the match to judge. When the log is too short, for example in a match aborted early,
 only *Old driver station software* and *E-stopped in last match* can apply. When the robot never connected, the
 driver station tags can also apply.
 
-Other Tags
-----------
-
-The classifier also records match context, such as several stations having brief dropouts at different times, or a
-physically intense match with many brownouts. These are stored with the match but are not shown on Current Match.

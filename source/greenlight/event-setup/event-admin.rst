@@ -3,41 +3,42 @@
 Event Admin
 ===========
 
+.. _greenlight-event-admin-setup:
+
 Event Setup
 -----------
 
-When the Event Admin signs in to an event that still needs setup, *FIRST* Green Light opens **Event setup**. It keeps
-them there until every step is answered. The page shows *Step 1 of 3* and so on. Select **Save and continue** to save
-each step. The last step's button is **Save and finish**, which takes you to your usual first page. If you leave part
-way through, setup starts again at the first step that is still unanswered.
+When the Event Admin signs in to an event that still needs setup, *FIRST* Green Light opens **Event setup**.
 
 At an event that uses :ref:`all volunteer roles <greenlight-mode>`, there are three steps:
 
 1. **Unit system**: **Imperial (feet and inches)** or **Metric (meters and centimeters)**. The suggested choice comes
    from the event's country.
-2. **Queueing**: **Yes, queuers use Green Light** or **No, queueing is handled without Green Light**. This decides
-   which match notifications teams get. With *FIRST* Green Light queueing, teams are told when queueing for their match is
-   near and when to report. Without it, teams are told how many minutes until their match starts.
+2. **Queueing**: **Yes, queuers use Green Light** or **No, queueing is handled without Green Light**. Choose whether
+   the event's queuers use *FIRST* Green Light to call teams to matches. See :ref:`Match Notifications for Teams
+   <greenlight-event-admin-match-notifications>`.
 3. **Check-in and inspection**: clear **This event checks teams in through Green Light** or **This event inspects
    robots in *FIRST* Green Light** if the event does that without *FIRST* Green Light. Both are on to begin with. See
    :ref:`Event Settings <greenlight-event-settings>`.
 
 At an event that uses *FIRST* Green Light for the FTA and FTAA only, there is one step: the **CSA notifications** webhook,
 where issues for the CSA and calls for a CSA are posted. It is optional. Select **Skip** if the event has no channel
-yet; you or the CSA can set it later.
+yet.
 
-Until setup is finished, every other volunteer who signs in sees *Green Light opens for volunteers once the Event
-Admin finishes setting up the event*. That page carries on by itself when setup is done. The test area status
-board shows *Event setup in progress*. During setup the Event Admin's menu offers only **Report a bug** and
-**Language**.
+The CSA Slack channel is optional in every mode. At an event that uses all volunteer roles, Event setup does not ask
+for it. The Event Admin, FTA, FTAA or CSA can set or change it at any time, under **Settings**. Without it, CSAs still
+get their issues and calls in *FIRST* Green Light at an event that uses all volunteer roles. At an event that uses
+*FIRST* Green Light for the FTA and FTAA only, CSAs do not sign in, so the Slack channel is the only way they hear
+about issues and calls.
+
+Until setup is finished, other volunteers are asked to wait.
 
 .. _greenlight-event-settings:
 
 Event Settings
 --------------
 
-**Event settings**, under **Settings**, holds the choices made in Event setup, and can be changed at any time. The
-FTA, Inspection Manager and LRI can change them too. After you change a setting, select **Save**.
+**Event settings**, under **Settings**, holds the choices made in Event setup.
 
 **Unit system** sets the units for robot weights, dimensions and pit maps. It must be chosen before inspections can
 begin. It cannot be changed after a weight or dimension has been recorded.
@@ -56,30 +57,61 @@ field (minutes)**, from 0 to 30, 3 to begin with. Teams are called this long plu
 At an event that uses *FIRST* Green Light for the FTA and FTAA only, the page has only the pit to field time, and says that
 *FIRST* Green Light does not check teams in or inspect robots there.
 
+.. _greenlight-event-admin-match-notifications:
+
+Match Notifications for Teams
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Teams that sign up for notifications are told about each of their matches at every event, whether or not the
+event uses *FIRST* Green Light. The notifications are sent from the *FIRST* cloud, at each match's queue time, so
+they do not depend on what the queuers do.
+
+**Max time from pit to field (minutes)** sets how early teams are told. A match's queue time is this many minutes plus
+two match cycles before its estimated start. It moves as the schedule runs early or late. The first two matches after
+a break when robots cannot be loaded, such as opening ceremonies, queue together before the break. That way, the
+first match can be loaded before it starts. Set a longer time when the pits are far from the field. The same queue time
+drives the queue board and the pit display.
+
+What teams are told depends on **Queuers use Green Light to call teams to matches**:
+
+* **On**: teams are told when queuing for their match is near, and when to report, with the queue time.
+* **Off**, or an event that does not use *FIRST* Green Light for all volunteer roles: teams get one notification that
+  says how many minutes until their match starts.
+
 Volunteer Access
 ----------------
 
 **Volunteer access**, under **Settings**, issues the links that bring volunteers in, and revokes links and sessions.
-It is also available to the FTA and FTAA. See :ref:`Issuing Access <greenlight-access>`. The Scorekeeper issues the
-first Event Admin link in FMS, and the Event Admin issues everything else here.
+ See :ref:`Turning On FIRST Green Light and Access <greenlight-access>`. The Scorekeeper issues the
+ first Event Admin link in Event Manager.
 
 Pit Maps
 --------
 
 The Event Admin makes the event's pit map with **New map** on the Pit map page, and changes it with **Edit**. An
-event has one pit map, so **New map** is offered only until one exists. The toolbar has **Undo**, **Redo**, zoom,
-**Add**, **Remove**, **Map** and **Save**.
+event has one pit map, so **New map** is offered only until one exists. A pit map can also be prepared before the event,
+so it is ready when *FIRST* Green Light opens.
+
+The toolbar has **Undo**, **Redo**, zoom, **Add**, **Remove**, **Map** and **Save**.
 
 * **Floor**, under **Map**, sets the size of the floor and the units. The map's name is fixed once created.
   **Print** and **Delete map** are under **Map** too.
 * **Add** places a pit, a label, an area (pit administration, first aid, inspection, practice field, test area),
-  an obstruction, a line or a marker (door, load-in, power). Select the floor to place it. Drag the empty floor to
-  pan. Press and hold a shape, or right-click it, for its menu. The side panel sets address, size, color and
-  rotation, and a shape's name turns with it. The grid is always shown.
-* **Generate pits** lays out rows of pits along aisles from a pit size, aisle width and street lettering. It can
-  add the pit administration, inspection, test and first aid areas too. A preview beside the settings (above them
-  on a narrow screen) shows the block over a copy of the map as you change the settings. The preview gives the pit
-  count, rows, first and last address, and how much floor the block covers. It also lists problems: settings that cannot be used, fewer pits
+  an obstruction (such as bleachers), a line or a marker (door, load-in, power). Select the floor to place it. Drag the empty floor to
+  pan. Press and hold a shape, or right-click it, for its menu. The side panel sets address, size and color. The grid
+  is always shown.
+* Only areas, obstructions and labels can turn. Pits and markers always stay square to the floor, and a line goes
+  wherever you drag its ends. A shape turns in 15° steps, by its turn handle, the **Rotation** list, or **Turn left
+  45°** and **Turn right 45°**.
+* A pit's address is a street letter and a number, such as C07. Along a street, one row of pits usually has odd
+  numbers and the row facing it has even numbers. When you add a pit, or drag one next to a row its address does not
+  fit, the editor offers a new address, for example *Renumber C07 as C12 to match the row beside it?* **Renumber**
+  gives the pit the next odd or even number in that street, to match its row. **Keep as is** leaves the address alone.
+  Renumbering is its own **Undo** step, so you can undo it and keep the move. To move a pit to another street, choose
+  it under **Street** in the side panel. When the pit stands beside a different street from the one in its address,
+  **Use street C, beside it** does this in one step. You can also type any address.
+* **Generate pits** lays out rows of pits along aisles from a pit size, aisle width and street lettering. It also lists problems: settings
+  that cannot be used, fewer pits
   than registered teams, and overlaps with what is already on the map, outlined in red. **Add to map** adds the
   block that was previewed, and is unavailable while there are errors. **Cancel** or Escape discards it.
 * **Assign teams to pits**, under **Add** on a saved map, places the teams into pits in order. Choose the **Order**,
@@ -88,8 +120,7 @@ event has one pit map, so **New map** is offered only until one exists. The tool
   map before you assign teams. A change to the map drops the assignment.
 * A team you add to or remove from a pit is saved immediately. **Save** is for changes to the map itself.
 * The **Problems** list under the map shows errors and warnings found in the map. Select one to find it on the map. A
-  pit with no team is a warning, not an error. The list gives how many and the first twelve addresses, and the
-  map can still be saved. The editor also warns when a team has no pit on the map. It names the pits when the
+  pit with no team, or a team with no pit, is a warning, not an error. It names the pits when the
   inspection status board would draw a team number too small to read.
 
 Pit assignments follow the team list. A team that leaves the event frees its pit, and a team that joins takes a free

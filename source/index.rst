@@ -92,7 +92,6 @@ FMS Manual
    greenlight/index
    greenlight/using-greenlight
    greenlight/issue-management
-   greenlight/event-admin
    greenlight/fta-ftaa-csa
    greenlight/match-classifier
    greenlight/inspection
@@ -100,7 +99,7 @@ FMS Manual
    greenlight/pit-administration
    greenlight/test-area-manager
    greenlight/volunteer-coordinator
-   greenlight/access
+   greenlight/event-setup/index
    greenlight/multi-division/index
 
 .. toctree::
@@ -128,4 +127,4 @@ FMS Manual
 
    wpa-kiosk/setup/index
    wpa-kiosk/operation/index
-   
+

@@ -78,12 +78,8 @@ Before Inspections Can Start
 ----------------------------
 
 Weights and dimensions are recorded in the event's **unit system** (imperial or metric). The Event Admin chooses it
-in :ref:`Event Setup <greenlight-event-admin>`. Event setup is finished before any other volunteer can use
-*FIRST* Green Light, so inspectors find it already set. Until the first weight or dimension is recorded, it can be
+in :ref:`Event Setup <greenlight-event-admin>`. Until the first weight or dimension is recorded, it can be
 changed under :ref:`Event Settings <greenlight-event-settings>`.
-
-When the event :ref:`checks teams in through *FIRST* Green Light <greenlight-event-settings>`, a team has to be checked in
-before its inspection can be completed.
 
 The Inspection Page
 -------------------
@@ -117,14 +113,11 @@ Teams are listed in groups, in this order:
      - The team has not yet been checked in for inspection.
 
 Each row shows how long the team has been in its state, the inspector, and how many checklist items are left and
-waiting for a fix. A team with a reinspection waiting carries a **Reinspect** tag. A banner links to the checklist
+waiting for a fix. A banner links to the checklist
 items that are **waiting for a fix**. The Inspection Manager and LRI also see an **LRI items** link, to the
-checklist items flagged for the LRI, and a **Flagged for LRI** tag on each team that has one.
+checklist items flagged for the LRI.
 
 The LRI can change the order of teams in 'Not started' state.
-
-Pit numbers throughout the inspection pages are links. Selecting one opens the pit map with that team's pit
-picked out, so an inspector can find the robot.
 
 .. image:: images/inspection.png
    :width: 280
@@ -148,50 +141,44 @@ Undo check-in
     them in a line.
 
 Upcoming match
-    If the team's first inspection is not finished, a warning on the team's page says so in two cases. In one, the
-    team is due in a practice or qualification match soon. In the other, the match was due and has not been played.
+    If a team's inspection is not finished, a warning appears on the team's page if they are due to play a match soon.
 
 Starting and pausing
-    Check the team in before you start. After the team is checked in, the main button reads **Start inspection**. It
-    reads **Continue inspection** after work has begun, and **Open checklist** after the checklist is done. When you
-    press it on a team that is Not started, Paused or Ready to resume, it assigns the inspection to you, moves the
-    team to In progress, and opens the checklist. If you open the checklist of a team that is already in progress,
-    you do not take it from its inspector. While the team is in progress, **Pause** beside it stops the inspection to wait for the
-    team.
+    Check the team in before you start. Then tap **Start inspection** to assign the inspection to you, move the
+    team to In progress, and open the checklist. While the team is in progress, **Pause** stops the inspection.
 
 Ready to resume
     When someone marks a team **Ready to resume**, the inspector who was working it gets a notice and a notification
-    reading "Team 254 is ready to resume inspection." that opens the team's page. The inspector is not told if they
-    marked it themselves.
+    reading "Team 254 is ready to resume inspection."
 
 Ask the LRI for help
     If an inspector needs help, choose **Add team issue**. Then choose the type **Ask the LRI for help**, pick the
     team and give a reason. This raises an issue for the LRI and sends every LRI an **Issue raised** notification naming the
-    team, which opens the issue.
+    team.
 
     The Inspection Manager and LRI work these issues from the **Issues** page. They use **Start** (which assigns the issue to
     them), **Complete** or **Dismiss**, each with an optional note, and **Reopen** for a completed issue.
 
 Request reinspection
-    When a team has modified its robot and needs it inspected again, request a reinspection in either of two ways.
+    When a team has modified its robot and needs it inspected again, a reinspection recorded in either of two ways.
     Choose **Add team issue**, then the type **Reinspection (robot modified)**. Or use **Request reinspection** in the
-    **Reinspection** section of the team's inspection page. A reason is optional in both.
+    **Reinspection** section of the team's inspection page.
 
     Reinspection is offered only after the team has completed its first inspection. Until then, the form explains why
     it is unavailable. Only one such request can be open for a team at a time. A reinspection also appears on the
     **Issues** page as an issue for the robot inspectors.
 
     After the reinspection is done, anyone in the inspection roles completes it with **Approve reinspection** on the
-    team's inspection page. A note is optional. A team that has not checked in at the event cannot be approved.
+    team's inspection page.
 
-    A request sends a **Reinspection requested** notification to the LRI and the Robot Inspectors, which opens the
-    team's page.
+    A request sends a **Reinspection requested** notification to the LRI and the Robot Inspectors.
 
     The team's page under **Teams** (in the Event menu) lists every reinspection for that team, open or completed,
     with who asked, who approved it and when.
 
 Pre-playoff reinspections
-    Pre-playoff inspections typically occur as teams exit the field after their final match. **Request pre-playoff reinspection for all teams** queues a reinspection request
+    Pre-playoff inspections typically occur as teams exit the field after their final match.
+    **Request pre-playoff reinspection for all teams** queues a reinspection request
     for each team, and the requests are shown in match order. These reinspection requests do not send notifications.
 
     The Scorekeeper's **Pre-Playoff Inspection** report in Event Manager lists every team with its pre-playoff status,
@@ -205,7 +192,7 @@ Pre-playoff reinspections
 
 Issue management
     Issues from the FTA, FTAA, Pit Administration, the LRI, or another inspector for the robot inspectors appear on
-    the **Issues** page, which lists them with the notes. Filter by **Group** to see only these. Any robot inspector can
+    the **Issues** page, which lists them with the notes. Any robot inspector can
     work any of them. Field calls from the FTA or FTAA appear as notices such
     as "Fran is asking for a robot inspector", followed by the reason when one was given. They also appear in the
     Inspector Slack channel.
@@ -248,7 +235,8 @@ in the history.
   the item and its rule.
 
 When every item is done, the checklist offers **Certify and complete inspection**. The Team Captain and Team
-Mentor each enter their initials, and the inspection moves to Inspected. A team must be checked in at pit admin before its inspection can be completed.
+Mentor each enter their initials, and the inspection moves to Inspected. A team must be checked in at Pit Administration before its
+inspection can be completed.
 
 Notifications
 -------------
@@ -277,7 +265,7 @@ Besides the notifications addressed to everyone, the inspection roles receive:
 
 The Inspection Manager does not receive **Reinspection requested** or the notifications meant only for the LRI. New
 reinspections and LRI issues still show on the Reinspections tab and the Issues page. See
-:ref:`What Each Role Receives <greenlight-notification-roles>`.
+:ref:`What Creates a Notification <greenlight-notification-events>`.
 
 
 
@@ -288,21 +276,16 @@ These two roles also have:
 
 Inspection log
     Under **Reports**. Every certification, reinspection and status change, filterable by team. It includes the
-    history of issues raised to the robot inspectors and the LRI, including who took one over or released it. The LRI can download it with **Export CSV**.
+    history of issues raised to the robot inspectors and the LRI, including who took one over or released it.
+    The LRI can download it with **Export CSV**.
 
 Status
-    The first entry in the menu. The Inspection Manager gets the full-screen
+    The Inspection Manager gets the full-screen
     :ref:`inspection status board <greenlight-inspection-status-board>`, and the LRI gets the mobile board.
 
 New user
     Under **Event**. A QR code that signs a new volunteer in as a Robot Inspector. Have the volunteer scan it with
-    their phone camera and enter a display name. The volunteer then lands on the Inspection page.
-
-    The Inspection Manager and the LRI see the same code, and it works for everyone and as many times as needed. It
-    is the same code printed on the Event Manager's **LRI Green Light Access** sheet.
-
-    If the Event Admin revokes the code, or it has run out while access is still open, the next visit to the page
-    creates a new one. After access has closed, the page says so and shows no code.
+    their phone camera and enter a display name.
 
     .. warning::
         Show the code only to the people who must join. Anyone who sees it can join as a Robot Inspector until access
@@ -319,9 +302,6 @@ Settings
 
     CSA Slack channel
         Receives CSA issues and calls to the CSA.
-
-    Posting is a courtesy on top of the notice in *FIRST* Green Light. If the venue has no internet the request is still
-    made and the notice still appears; only the Slack post is missed.
 
 LRI Only
 --------
@@ -342,11 +322,9 @@ Inspection durations
 Export all notes (CSV)
     On the **LRI items** page. Downloads every inspection note.
 
-Status map
-    The LRI's **Status** entry opens a phone layout of the board: the pit map with the same colors and marks, the two
-    progress values, and a **Legend** button that opens the key. Tap a pit to open that team. Below the map, **No
-    recent progress** lists inspections that are in progress but have had no checklist progress for 15 minutes. It
-    gives how long each has been idle, so the LRI can check on them.
+Event export
+    The LRI can also use **Export**, under **Event**, to download the issues and notes the LRI can read, and the
+    schedules. See :ref:`Export <greenlight-export>`.
 
 .. _greenlight-inspection-status-board:
 
@@ -355,7 +333,7 @@ Inspection Status Board
 
 The inspection status board is a page for a wall display or monitor in the inspection area. It does not require
 a sign-in. Open ``/inspection-status`` on the *FIRST* Green Light address, or follow the **Inspection Status** link on the
-*FIRST* Green Light sign-in pages. Add ``?map=`` followed by a pit map's id to choose which pit map it shows.
+*FIRST* Green Light sign-in pages.
 
 The board shows:
 
@@ -375,8 +353,7 @@ The board shows:
 * **Reinspection requests** that teams asked for, while any are waiting.
 
 After every team is inspected, the map is colored by reinspection instead and the first three lists give way to the
-reinspection requests. The board shows only team numbers, names, pits, statuses and progress, never reasons or
-notes. If the server cannot be reached, it shows **Disconnected** and keeps the last information it received.
+reinspection requests.
 
 .. _greenlight-inspection-multi-division:
 

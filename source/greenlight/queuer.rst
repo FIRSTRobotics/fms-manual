@@ -4,7 +4,7 @@ Queuer
 ======
 
 The Lead Queuer and Queuer roles use the **Queue** page to record which teams are in the queue for each match, and
-the **Alliance Selection** page to check in alliance representatives. 
+the **Alliance Selection** page to check in alliance representatives.
 
 .. list-table::
    :header-rows: 1
@@ -38,14 +38,7 @@ New User
 --------
 
 The Lead Queuer's menu has a **New user** entry, under **Event**. It shows a QR code that signs a new volunteer in as a Queuer.
-Have the volunteer scan it with their phone camera and enter a display name. The volunteer then lands on the
-Queue page.
-
-The same code works for everyone and as many times as needed; it is not used up. It is also printed on the
-Event Manager's **Lead Queuer Green Light Access** sheet. 
-
-If the Event Admin revokes the code, or it has run out while access is still open, the next visit to the page creates
-a new one. After access has closed, the page says so and shows no code.
+Have the volunteer scan it with their phone camera and enter a display name.
 
 .. warning::
     Show the code only to the people who should join. Anyone who sees it can join as a Queuer until access ends. If
@@ -83,7 +76,7 @@ through three states:
 2. Present (check mark)
 3. **Human player only** (person icon), for a team that has only its human player at the queue
 
-A team that has not checked in at the event has a flag, and a line under the card says so. By default such a team
+A team that has not checked in at the event has a flag. By default such a team
 cannot be marked present. If the Event Admin has turned off the check-in requirement, it can, and the flag stays. A
 team checks in at the event with Pit Administration.
 
@@ -109,12 +102,6 @@ The picker shows some teams greyed out with the reason on the tile:
 
 A team that has not yet been in a practice match is marked *No practice match yet*.
 
-A replay runs the original lineup, so it cannot be edited. A team that was bypassed at the start of the original
-match is marked *Bypass* on the replay. A line under the match names it, because it must be bypassed again.
-
-*FIRST* Green Light refuses a change that breaks either rule anyway, for example because another Queuer changed the match
-first. The message names the team and station. Lineups for the other levels are managed in Event Manager.
-
 The Lead Queuer also has **Add practice match**, above the board, which adds open-period matches to the practice
 schedule. It asks **How many matches** (use **Fewer** and **More**) and lists when each **Would start**. It warns when
 any would begin within five minutes of the end of the open period. Select **Add** *n* **matches**, or **Add** *n*
@@ -127,7 +114,12 @@ Scorekeeper has the lineup open; it can only be changed at the field."
 
 Tell the Scorekeeper in person if a team needs to change. The lock lifts when the Scorekeeper closes the dialog
 without prestarting. After the match has prestarted, the lineup stays locked for good. You can still mark teams present, including as human player only,
-while a lineup is locked; Event Manager reads those marks when it prestarts. 
+while a lineup is locked; Event Manager reads those marks when it prestarts.
+
+Playoffs
+--------
+
+Lineups during playoffs are managed by the Scorekeeper.
 
 Notifications
 -------------
@@ -142,10 +134,9 @@ bell:
    * - Notification
      - When
    * - Time to queue a match
-     - A match reaches its queue time and is not already queueing. It is sent automatically, once for each match. The
-       queue time follows the Lead Queuer's override when one is set.
+     - A match reaches its queue time and is not already queueing. It is sent automatically, once for each match.
    * - Schedule updated
-     - The Scorekeeper edits the schedule in Event Manager. Edits within the same minute make one notification.
+     - The Scorekeeper edits the schedule in Event Manager.
    * - Backup team
      - The Scorekeeper brings a backup team into a playoff match at prestart. The notification names the team and the
        match.
@@ -155,10 +146,6 @@ bell:
    * - All teams queued
      - A Queuer marks the last team of a match present, and the match is due to start within five minutes. Marking
        teams present is the action that creates it.
-
-**Schedule updated** opens the Schedule page; the others open the Queue page. Queuers also receive the
-notifications addressed to everyone, such as announcements and a posted practice or qualification schedule; see
-:ref:`What Each Role Receives <greenlight-notification-roles>`.
 
 Alliance Selection
 ------------------
@@ -177,6 +164,7 @@ that asks teams that have not yet checked in for playoffs to send a representati
 teams were last called.
 
 .. _greenlight-queuer-multi-division:
+
 
 Multi-Division Events
 ---------------------
@@ -218,7 +206,6 @@ The aggregator also serves a **Queue display** for a wall screen at the entrance
 display**. The address remembers the choice, so bookmark it or make it the screen's start page.
 
 Each field is a column
-showing its next three matches to queue, with each team's check-in state. The screen needs a full-screen 1920x1080 window
-and says so when the window is smaller.
+showing its next three matches to queue, with each team's check-in state. The screen needs a full-screen 1920x1080 window.
 
 Finals queuers use new links from the finals event.

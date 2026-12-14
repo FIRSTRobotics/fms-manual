@@ -15,7 +15,7 @@ Posting creates a **Volunteer announcement** notification for every volunteer, w
 announcement creates it when it is released, not when it is saved. Editing, cancelling and withdrawing do not create a
 notification, and withdrawing does not remove one already sent.
 
-See :ref:`What Each Role Receives <greenlight-notification-roles>` for the notifications the Volunteer Coordinator
+See :ref:`What Creates a Notification <greenlight-notification-events>` for the notifications the Volunteer Coordinator
 receives.
 
 .. _greenlight-volunteer-coordinator-multi-division:

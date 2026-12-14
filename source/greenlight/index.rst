@@ -27,14 +27,11 @@ The Scorekeeper chooses how much of *FIRST* Green Light each event uses, in :ref
   are not used.
 * **Not used at this event**: nobody signs in.
 
-A volunteer whose role the event's mode does not include sees **Not authorized**, with a line saying *FIRST* Green Light is
-not in use or that only the FTA and FTAA use it.
 
 Roles
 -----
 
-Each access link grants one role. The role decides which pages appear in the menu and which page opens after
-sign-in.
+Each user has one role.
 
 .. list-table::
    :header-rows: 1
@@ -47,35 +44,34 @@ sign-in.
      - Records notes, and works the issues raised to the CSA.
      - Issues
    * - Event Admin
-     - Event settings, the pit map, volunteer access links, and "view as" any other role. Link is single-use.
+     - Event settings, the pit map, volunteer access links, and "view as" any other role.
      - Schedule
    * - FTA, FTAA
-     - Records issues and notes on the Current Match page, files issues for robot inspectors, the LRI or a CSA, and
-       calls them to the field. They also issue volunteer access links (except Event Admin). The FTA also installs
+     - Records issues and notes on the Current Match page, and files issues for robot inspectors, the LRI or a CSA.
+       Issues volunteer access links (except Event Admin). Installs
        *FIRST* Green Light updates.
      - Current Match (FTA); Schedule (FTAA)
    * - Inspection Manager
      - Everything an Inspector does, plus the inspection status board, the inspection log, pre-playoff
        reinspections, issues raised to the LRI, flagged items, event settings, the Inspector and CSA Slack channels,
-       and the **New user** code that brings in Inspectors.
+       and granting access to Inspectors.
      - Inspection
    * - Lead Queuer
-     - Everything a Queuer does, plus adding practice matches, calling alliance representatives, and showing the
-       **New user** code that brings in Queuers. Link is single-use.
+     - Everything a Queuer does, plus adding practice matches, calling alliance representatives, and granting access
+       to queuers.
      - Queue
    * - Lead Robot Inspector (LRI)
-     - Everything the Inspection Manager does, plus ordering the waiting list, the Inspectors page, the inspection
-       durations report, and CSV exports.
+     - Everything the Inspection Manager does, plus ordering the inspection waiting list, reporting, and CSV exports.
      - Status
    * - Pit Administration
      - Checks teams in at the event, posts and schedules announcements to teams, and files issues for a team: a robot
        inspector, the LRI, a CSA or a reinspection.
      - Schedule
    * - Queuer
-     - Records which teams are present for each match.
+     - Records which teams are notified or present for each match. Sets lineups during practice matches.
      - Queue
    * - Robot Inspector
-     - Checks teams in, works through the inspection checklist, and certifies robots.
+     - Checks teams in, works through the inspection checklist, and certifies robots. Performs reinspections.
      - Inspection
    * - Test Area Manager
      - Runs the queue for each test area.
@@ -83,8 +79,6 @@ sign-in.
    * - Volunteer Coordinator
      - Posts announcements to volunteers.
      - Schedule
-
-A person who holds several roles opens to the first page in this order: FTA, inspection, queue, CSA.
 
 The guides are organized by role:
 

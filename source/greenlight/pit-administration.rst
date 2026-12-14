@@ -4,10 +4,9 @@ Pit Administration
 ==================
 
 The Pit Administration role checks teams in at the event from **Team check-in**, and posts announcements to teams
-from the **Announcements** page. Everyone else reads sent announcements on **Posted Announcements**, under the Event
-menu. Announcements for volunteers are posted by the :ref:`Volunteer Coordinator <greenlight-volunteer-coordinator>`.
+from the **Announcements** page. Announcements for volunteers are posted by the :ref:`Volunteer Coordinator <greenlight-volunteer-coordinator>`.
 
-Pit admin can also file issues for a team that needs technical help.
+Pit Administration can file issues for a team that needs technical help.
 
 Team Check-In
 -------------
@@ -20,7 +19,7 @@ A team that is not checked in cannot complete its inspection, and by default can
 The Event Admin can turn off the queue requirement in :ref:`Event Settings <greenlight-event-admin>`.
 
 When teams join or leave the event, Pit Administration gets a notification with the teams' numbers, and any new team left
-without a free pit. The notification opens the pit map.
+without a free pit. The notification opens the pit map so that it can be updated.
 
 Filing an Issue for a Team
 --------------------------
@@ -38,8 +37,7 @@ the issue. The form shows who on the **Goes to:** line:
   again. It is available only after the team has completed its first inspection.
 * **Other issue**, which lets you choose **Send it to** the robot inspectors, the LRI or the CSA.
 
-Every type needs a reason except a reinspection. If the team has not been inspected yet, the form reminds you to send a
-team that wants to start its inspection to the inspection table. Pit Administration cannot read the
+Every type needs a reason except a reinspection. Pit Administration cannot read the
 issues it files. A team that wants to know where its request stands asks at the inspection table. See
 :ref:`Issues and Notes <greenlight-issue-management>`.
 
@@ -73,7 +71,7 @@ Scheduled announcements are listed with their time. Edit one, or select **Cancel
 before it goes out. Posted announcements are listed with who posted them and when. After an announcement is sent, you cannot
 edit it, but **Withdraw** removes it.
 
-A scheduled announcement is held until its time and then posts by itself. Until then it is listed as **Needs
+A scheduled announcement posts automatically. Until then it is listed as **Needs
 announcing**, and the next one due is highlighted.
 
 Posted team announcements are shown on the event Pit Display and sent to teams that have signed up for
@@ -84,7 +82,7 @@ Holding an Announcement for Manual Release
 
 Hold an announcement that someone reads over the PA, so it does not reach teams before it is read. If you tick
 **hold it for manual release** on a scheduled team announcement, it does not post by itself. Nobody sees it until it is
-released, and it then goes out as if it had been posted at that moment. Immediate announcements and volunteer
+released. Immediate announcements and volunteer
 announcements cannot be held.
 
 A held announcement is tagged **Held for manual release** in the scheduled list, with a **Release now** button to
@@ -140,5 +138,3 @@ several divisions, one copy is saved in each, so each division's teams receive i
   copies differ. It also shows a button to finish each one, such as **Withdraw in Curie**.
 
 Announcements already posted stay where they were sent when a desk's scope changes.
-
-Finals Pit Administration uses new links from the finals event and works as at a single-field event.

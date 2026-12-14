@@ -3,40 +3,67 @@
 Using *FIRST* Green Light
 =========================
 
-These pages are common to every role.
+These features are common to every role.
+
+.. _greenlight-install:
+
+Install *FIRST* Green Light
+---------------------------
+
+While you can use *FIRST* Green Light in a browser, installing it on your phone or tablet is the best way to use it at
+an event:
+
+* It opens from its own icon, like any other app.
+* It can send you :ref:`notifications <greenlight-phone-notifications>` when it is closed or the screen is
+  locked. On an iPhone or iPad, notifications work only after you install it.
+
+You sign in with a link that you get at the event. Queuers get it from the Lead Queuer, and Robot Inspectors from the
+LRI or Inspection Manager. Other volunteers get it from the Event Admin. See :ref:`Turning On FIRST Green Light and
+Access <greenlight-access>`.
+
+After you sign in, a card at the top of the page offers the install. Follow it:
+
+iPhone or iPad
+    Update to iOS 26 or iPadOS 26, or later. In Safari, tap **Share**, then **Add to Home Screen**. Leave **Open
+    as Web App** on, and tap **Add**. Open *FIRST* Green Light from the new icon. The Home Screen app does not share
+    Safari's sign-in, so sign in once more there.
+
+Android phone or tablet, or Fire tablet
+    Tap **Install**. If the card has no **Install** button, open the browser menu, then tap **Install app** or
+    **Add to Home screen**.
+
+**Remind me later** hides the card for an hour. **Don't show again** hides it on that device for good. You can
+still install from the browser menu, or from **Share** on an iPhone or iPad.
+
+The card does not appear when *FIRST* Green Light is already installed, on a computer, or when the server does not
+use a secure (HTTPS) address.
+
+*FIRST* Green Light works only for the event you installed it at. After the event, delete it from your device like
+any other app. At your next event, install it again from that event's link.
 
 The Header
 ----------
 
-The bar across the top shows the volunteer's display name and role (on a phone, only the role). It also shows a bug
-icon, a notification bell, and a menu button. Select the name and role to open **Your Access**, which shows the display name
+The bar across the top shows the volunteer's display name and role (on a phone, only the role). It also shows a notification bell
+and a menu button. Select the name and role to open **Your Access**, which shows the display name
 and access level, with **Log out**.
 
 .. note::
    At a multi-division event, a volunteer who signs in on the aggregator has a different header, showing their
    scope and each division in it. See :ref:`What Pooled Volunteers See <greenlight-multi-division-pooled>`.
 
-The bug icon opens **Report a bug or request a feature**. Choose **Bug** or **Feature request**, describe it, and
-select **Send**. The form fills in the page you were on. You can add your email, and a screenshot of the page.
-
 Below the bar, a row of readouts shows:
 
-* The match the field is on, such as Q12, and its state. Across a break it names the next match and reads *Starts*
-  and the time, then **Queueing** when its queue time arrives. During a match the state follows the field:
-  **Prestarting**, **Ready to start**, **Prestarted**, **Running**, **Waiting for commit**.
+* The match the field is on, such as Q12, and its state.
 * Whether the device is **Connected** to the field server
 
 If the connection drops, the readout changes to **Disconnected** and a **Some information may be out of date**
 warning appears. A page that fails to load shows what went wrong and a
 **Retry** button.
 
-Buttons such as **Save**, **Send** and **Post** stay available. If something is missing, the button shows what is
-missing and moves to that field when you select it. A message that something worked appears in a bar at the bottom of the screen for
-five seconds. An error shows next to what failed.
-
 The menu lists the pages for the volunteer's role first. Next come any **Reports** and **Settings** for the role, then
-an **Event** group with the pages everyone shares. **Settings** is a group when the role can edit more than one
-settings page. It is a plain link when the role can edit one, and absent otherwise.
+an **Event** group with the pages everyone shares. **Settings** is not available for roles that cannot make settings changes.
+**Report a bug** is the last item in the menu. See :ref:`Report a Bug <greenlight-report-bug>`.
 The **Language** setting at the bottom of the menu switches between English and other supported languages.
 
 .. image:: images/menu.png
@@ -50,31 +77,46 @@ Shared Pages
 The **Event** menu contains:
 
 Schedule
-    The match schedule for a tournament level, with the estimated start time, status, and the red and blue
-    teams. Enter a team number or name to show only that team's matches. **Robots can load** marks
+    The match schedule, with the estimated start time, status, and teams.
+    Enter a team number or name to show only that team's matches. **Robots can load** marks
     breaks during which robots can be loaded into the field. The **Current level** button returns to the level
     now in play.
 
 Teams
     A searchable list of every team, with pit number and **Checked in** and **Inspected** marks. Select a team for
     its location, rookie status, last and next match, and inspection status. Roles that work issues also see the
-    team's issues there, and the inspection roles see its reinspections. **Add team issue** (and, for the FTA and
-    FTAA, **Field call**) are at the top of the list and on each team's page. See
+    team's issues there, and the inspection roles see its reinspections. See
     :ref:`Issues and Notes <greenlight-issue-management>`.
 
 Pit map
-    A map of the pit area, when the Event Admin has made one. Each pit shows its team number, with the pit address
+    A map of the pit area, when one has been created for the event. Each pit shows its team number, with the pit address
     smaller beneath it. Search by team number, team name or pit to highlight it. **Print** produces a one-page
     copy. Choose Letter or A4, and leave scaling at 100% or Fit to page.
 
     Some roles see live status on the map. Lead Queuers and Queuers see the pits of teams that are queueing,
     marked *Queuing Soon*, *Now Queuing*, *On Deck* or *On Field*. They also see a **Queueing now** list below the map. The
     inspection roles see each pit colored by inspection status, with the same colors, symbols and key as the
-    :ref:`inspection status board <greenlight-inspection-status-board>`. 
+    :ref:`inspection status board <greenlight-inspection-status-board>`.
 
 Test Areas
     The queue and current occupants of each test area, with the estimated wait. Test areas are run by the
     :ref:`Test Area Manager <greenlight-test-area-manager>`.
+
+.. _greenlight-export:
+
+Export
+    For the FTA, FTAA and LRI only. Downloads a zip file of the event's records, for a report or a review after the
+    event. Under **Include**, choose one or more parts, then select **Download**:
+
+    * **Issues and notes**: the issues and notes you can read on the Issues and Notes page, in three CSV files for
+      notes about the event, about a match, and about a team. Issues and notes that your role cannot read are left
+      out.
+    * **Match schedule**: every match and replay, with its teams, status, and estimated and actual times.
+    * **Event schedule**: each day and break, with its planned, estimated and actual times, and the cycle time.
+
+    The zip file also has a ``README.txt`` that says who exported it, how far the event has got, and what was left
+    out. A JSON file holds the same data for use by programs. The **Export** button on the Issues and Notes page
+    opens this page.
 
 Green Light update
     For the FTA and Event Admin only. Shows whether a new version of *FIRST* Green Light is waiting. It also shows when the version installs: as
@@ -90,17 +132,58 @@ New user
     :ref:`Queuer <greenlight-queuer>` and :ref:`Inspection <greenlight-inspection>`.
 
 Wherever a page shows a pit number, such as the Teams page, select it to open the pit map with that team's pit
-picked out. Close it with **Close** or Escape.
+picked out.
 
 .. image:: images/schedule.png
    :width: 280
    :align: center
    :alt: The Schedule page for the Qualification level
 
-Notifications
--------------
+.. _greenlight-offline:
 
-The bell shows how many notifications are unread. Select it to open the notification list, where you
+When the Connection Drops
+-------------------------
+
+*FIRST* Green Light works only while your device can reach the FMS server. When it cannot, pages that are loading
+show *Can't reach the field server. Check your connection.* Check that you are on the right Wi-Fi network, then
+try again.
+
+Some changes are kept on your device and sent when the connection returns:
+
+* A note, from any page.
+* An event or match issue that goes to nobody, from **Add event issue** or **Add match issue** on the Issues page, or
+  from Current Match.
+* Changes to those notes and issues: edits, **Resolve**, delete and replies.
+
+Each one shows *Not yet sent* until it is sent. Current Match shows how many are waiting, for example *2 notes
+waiting to send*. They are kept even if you close *FIRST* Green Light or reload the page, and they are sent only to
+the event where you made them. If someone else changed the same note or issue first, it is not sent over theirs.
+Instead, it waits for you to decide. If many are waiting, *FIRST* Green Light asks you to check the connection to FMS.
+
+Everything else needs the connection at the moment you send it. This includes a team issue from **Add team issue**,
+a field call, working an issue, inspection, check-in and queuing. If it cannot be sent, the form says so and keeps
+what you entered. Send it again when the connection returns.
+
+.. _greenlight-report-bug:
+
+Report a Bug
+------------
+
+**Report a bug** in the menu opens **Report a bug or request a feature**.
+The menu shows it only when the server is set up to send reports.
+
+1. Under **This is a**, choose **Bug** or **Feature request**.
+2. Check **Page it happened on**. *FIRST* Green Light fills it in with the page you were on.
+3. Describe the problem or the feature.
+4. Optionally, enter your email, so that someone can ask you about it.
+5. Optionally, select **Attach a screenshot of the page I was on**. The screenshot shows what was on the screen,
+   so attach it only if that is acceptable.
+6. Select **Send**.
+
+In-app Notifications
+--------------------
+
+The bell in the header shows how many notifications are unread. Select it to open the notification list, where you
 can read them, mark one read, or **Mark all read**. Select a notification to open the page it is about.
 
 .. image:: images/notifications.png
@@ -109,7 +192,7 @@ can read them, mark one read, or **Mark all read**. Select a notification to ope
    :alt: The notification list with two unread entries
 
 While *FIRST* Green Light is open, the same notification also appears as a notice across the top of the page for everyone it
-is addressed to. The notice fades after a few seconds. Notifications sent before a volunteer signed in start out read.
+is addressed to. The notice fades after a few seconds.
 
 Notices without a bell entry
     A robot inspector who has a team's checklist open is told when that team is queued for a practice match.
@@ -132,27 +215,25 @@ asks only when you select **Turn on**, never on its own. When they are on, the c
 * **No sound or vibration**, to show notifications quietly.
 * **Turn off**.
 
-These settings belong to the device, so a volunteer with a phone and a tablet sets each one.
-
-Which devices can get them
+Which devices can get notifications
     * Android phones and tablets in Chrome, and Fire tablets in Silk, work in the browser. You do not have to add *FIRST* Green Light
       to the home screen.
-    * An iPhone or iPad needs iOS 16.4 or later, and *FIRST* Green Light added to the Home Screen. In Safari, tap
-      **Share**, then **Add to Home Screen**. Open *FIRST* Green Light from that icon. Return to the
-      Notifications page. The Home Screen app does not share Safari's sign-in, so sign in once more there. In Safari
-      itself, the card explains this and does not offer **Turn on**.
+    * An iPhone or iPad needs iOS 26 or iPadOS 26, or later, and *FIRST* Green Light
+      :ref:`installed <greenlight-install>`.
+      Open it from its Home Screen icon and return to the Notifications page. In Safari itself, the card explains
+      this and does not offer **Turn on**.
     * Phone notifications are not available to volunteers signed in through a
       :ref:`multi-division aggregator <greenlight-multi-division-pooled>`, or on devices that cannot receive
       notifications while the app is closed. Their notifications still appear under the bell.
 
 When they stop
-    * Each volunteer gets notifications on up to five devices. When a volunteer turns them on for a sixth device, the device used
-      least recently loses them.
     * When a volunteer signs out, they stop on that device. On a shared tablet, they start off for the next volunteer, who selects
       **Turn on** for themselves.
-    * They end with the event. Turn them on again at the next event.
+    * They end with the event.
     * If the device clears *FIRST* Green Light's data, or the app is removed from the home screen, the card shows
       **Off** the next time *FIRST* Green Light opens. Select **Turn on** again.
+    * Each volunteer gets notifications on up to five devices. When a volunteer turns them on for a sixth device, the device used
+      least recently loses them.
 
 If notifications are blocked
     If permission was refused, the card says notifications are blocked, and *FIRST* Green Light cannot ask again.
@@ -170,10 +251,10 @@ If notifications are blocked
 If notifications do not arrive
     * Focus and Do Not Disturb hide them.
     * Battery saver on Android can delay them.
-    * The event's *FIRST* Green Light server sends them over the internet, so they need the venue network to reach the
-      internet. Without it, notifications still appear under the bell.
+    * Check internet connectivity from the FMS. Without it, notifications still appear under the bell.
 
 .. _greenlight-notification-events:
+.. _greenlight-notification-roles:
 
 What Creates a Notification
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -186,8 +267,7 @@ What Creates a Notification
      - Created when
      - Sent to
    * - Announcement
-     - Pit Administration posts an announcement to teams, or a scheduled one is released. Saving a scheduled
-       announcement, editing, cancelling or withdrawing one does not create a notification.
+     - Pit Administration posts an announcement to teams, or a scheduled one is released.
      - Everyone
    * - Ready to announce
      - An announcement held for manual release reaches its scheduled time. It names the announcement and its time,
@@ -201,7 +281,7 @@ What Creates a Notification
      - The practice or qualification schedule is posted in Event Manager.
      - Everyone
    * - Schedule updated
-     - The schedule is edited in Event Manager. Edits within the same minute make one notification.
+     - The schedule is edited in Event Manager.
      - Lead Queuer, Queuer
    * - Time to queue a match
      - A match reaches its queue time and is not already queueing. This is automatic, once for each match, at the
@@ -218,9 +298,8 @@ What Creates a Notification
      - A Queuer marks the last team of a match present, and the match is due to start within five minutes.
      - Lead Queuer, Queuer
    * - Issue raised
-     - Someone files an issue about a team for a working group with **Add team issue**, or uses **Ask a CSA** on a
-       checklist item. Pit Administration, the FTA, FTAA and the inspection roles can file them. It names the group,
-       the team and the person who files it, and opens the issue. The reason is not included. A reinspection sends
+     - Someone files an issue for a team with **Add team issue**, or uses **Ask a CSA** on a
+       checklist item. Pit Administration, the FTA, FTAA and the inspection roles can file them. A reinspection request sends
        **Reinspection requested** instead.
      - The group the issue is for: robot inspector issues go to the Robot Inspectors, Inspection Manager and LRI; LRI
        issues to the LRI; CSA issues to the CSA
@@ -241,6 +320,12 @@ What Creates a Notification
    * - Asked to come to the field: CSA
      - The FTA or FTAA uses **Field call** and chooses **CSA**.
      - CSA
+   * - Asked to come to the field: FTAA
+     - The FTA or FTAA uses **Field call** and chooses **FTAA**.
+     - FTAA, except the one who made the call
+   * - Coming for your field call
+     - Someone selects **I'm coming** on a field call. It names who is coming.
+     - The FTA or FTAA who made the call
    * - Pit map needs updating
      - Teams join or leave the event, and the event has a pit map. It names them, and any new team left without a
        free pit, and opens the pit map.
@@ -251,38 +336,3 @@ What Creates a Notification
 
 Each issue, reinspection and field call makes its own notification, so sending twice sends two.
 
-.. _greenlight-notification-roles:
-
-What Each Role Receives
-~~~~~~~~~~~~~~~~~~~~~~~
-
-Every role receives the three notifications addressed to everyone: **Announcement**, **Volunteer announcement** and
-**Schedule posted**. The roles below receive more.
-
-.. list-table::
-   :header-rows: 1
-   :widths: 28 72
-
-   * - Role
-     - Also receives
-   * - Lead Queuer, Queuer
-     - Schedule updated, Time to queue a match, Backup team, Backup robot called in or removed, All teams queued
-   * - Robot Inspector
-     - Issue raised (for the robot inspectors), Reinspection requested, Asked to come to the field (robot inspector),
-       Ready to resume (for a team they were working)
-   * - Inspection Manager
-     - Issue raised (for the robot inspectors), Asked to come to the field (robot inspector), Ready to resume (for a
-       team they were working). Not Reinspection requested.
-   * - LRI
-     - Issue raised (for the robot inspectors or the LRI), Reinspection requested, Asked to come to the field (robot
-       inspector or LRI), Ready to resume (for a team they were working)
-   * - CSA
-     - Issue raised (for the CSA), Asked to come to the field (CSA)
-   * - Pit Administration
-     - Ready to announce, Pit map needs updating
-   * - Event Admin
-     - Pit map needs updating, Green Light update
-   * - FTA
-     - Green Light update
-   * - FTAA, Volunteer Coordinator, Test Area Manager
-     - Nothing beyond the three above
