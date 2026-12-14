@@ -110,6 +110,64 @@ Notices without a bell entry
     A robot inspector who has a team's checklist open is told when that team is queued for a practice match.
     A save that failed also shows a notice.
 
+.. _greenlight-phone-notifications:
+
+Notifications on this device
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+A volunteer can also get notifications on their phone or tablet when *FIRST* Green Light is closed or the screen is
+locked. They are turned on from the **Notifications on this device** card at the top of the Notifications page.
+While *FIRST* Green Light is on screen, the bell shows the notification instead.
+
+To turn them on, select **Turn on**. The device then asks for permission to show notifications; allow it. The device
+asks only when you select **Turn on**, never on its own. Once they are on, the card has:
+
+* **Notify me about**, a checkbox for each kind of notification your role gets: **Announcements**, **Schedule**,
+  **Queue**, **Field calls**, **Issues**, **Inspection**, **Teams and pit map** and **Green Light updates**.
+* **No sound or vibration**, to show notifications quietly.
+* **Turn off**.
+
+These settings belong to the device, so a volunteer with a phone and a tablet sets each one.
+
+Which devices can get them
+    * Android phones and tablets in Chrome, and Fire tablets in Silk, work in the browser. Adding *FIRST* Green Light
+      to the home screen is optional.
+    * An iPhone or iPad needs iOS 16.4 or later, and *FIRST* Green Light added to the Home Screen: in Safari, tap
+      **Share**, then **Add to Home Screen**. Open *FIRST* Green Light from that icon and return to the
+      Notifications page. The Home Screen app does not share Safari's sign-in, so sign in once more there. In Safari
+      itself, the card explains this instead of offering **Turn on**.
+    * Volunteers signed in through a multi-division aggregator, and devices that cannot receive notifications while
+      the app is closed, see that phone notifications are not available. Their notifications still appear under the
+      bell.
+
+When they stop
+    * Each volunteer gets notifications on up to five devices. Turning them on for a sixth drops the device used
+      least recently.
+    * Signing out stops them on that device. On a shared tablet, they start off for the next volunteer, who selects
+      **Turn on** for themselves.
+    * They end with the event. Turn them on again at the next event.
+    * If the device clears *FIRST* Green Light's data, or the app is removed from the home screen, the card shows
+      **Off** the next time *FIRST* Green Light opens. Select **Turn on** again.
+
+If notifications are blocked
+    If permission was refused, the card says notifications are blocked, and *FIRST* Green Light cannot ask again.
+    Change the setting on the device, reopen *FIRST* Green Light, and select **Turn on**:
+
+    * **Android, in Chrome**: tap the icon to the left of the address, then **Permissions**, **Notifications**,
+      **Allow**. For *FIRST* Green Light added to the home screen, long-press its icon, then **App info**,
+      **Notifications**.
+    * **iPhone or iPad**: open **Settings**, **Notifications**, **Green Light**, and turn on **Allow
+      Notifications**. If *FIRST* Green Light is not listed, delete its Home Screen icon, add it again, and select
+      **Turn on**.
+    * **Fire tablet, in Silk**: open the Silk menu, then **Settings**, and allow notifications for the
+      *FIRST* Green Light site under its site permissions.
+
+If notifications do not arrive
+    * Focus and Do Not Disturb hide them.
+    * Battery saver on Android can delay them.
+    * The event's *FIRST* Green Light server sends them over the internet, so they need the venue network to reach the
+      internet. Without it, notifications still appear under the bell.
+
 .. _greenlight-notification-events:
 
 What creates a notification
