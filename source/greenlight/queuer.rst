@@ -175,10 +175,16 @@ The Lead Queuer also has **Send a representative** once the page is open. It pos
 asking teams that have not yet checked in for playoffs to send a representative, and the page shows when and by whom
 teams were last called.
 
+.. _greenlight-queuer-multi-division:
+
 Multi-division events
 ---------------------
 
-A :ref:`multi-division event <greenlight-multi-division>` queues in one of two ways, and can use both.
+.. note::
+   This section covers what changes for queuing at a multi-division event. For how such an event is
+   organized, see :ref:`Multi-Division Events <greenlight-multi-division>`. For what pooled volunteers see, see :ref:`What pooled volunteers see <greenlight-multi-division-pooled>`.
+
+A multi-division event queues in one of two ways, and can use both.
 
 A queuing team per field
 ~~~~~~~~~~~~~~~~~~~~~~~~

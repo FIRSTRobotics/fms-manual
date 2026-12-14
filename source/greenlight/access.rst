@@ -133,10 +133,16 @@ turn off a link or to sign a device out. The FTA and FTAA cannot revoke an Event
 Revoke a session if a device is lost or a volunteer leaves. Revoke a link if the QR code was shared more widely
 than intended.
 
+.. _greenlight-access-multi-division:
+
 Multi-division events
 ---------------------
 
-At a :ref:`multi-division event <greenlight-multi-division>`, each division's Scorekeeper pairs the division's event
+.. note::
+   This section covers what changes for issuing access at a multi-division event. For how such an event is
+   organized, see :ref:`Multi-Division Events <greenlight-multi-division>`.
+
+At a multi-division event, each division's Scorekeeper pairs the division's event
 with the aggregator once, before issuing links. The aggregator's Event Admin supplies the pairing code. Under
 **Multi-division aggregator** on the Green Light tab, scan or paste the code and select **Pair with aggregator**.
 See :ref:`Pair the divisions <greenlight-md-pair>` for what is checked.

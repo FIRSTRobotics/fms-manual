@@ -100,10 +100,16 @@ Once an announcement is due, the hold option can no longer be changed:
 release it, move it to a later time, or cancel it. A late release is shown in the posted list, for example
 *Released 7 min late*.
 
+.. _greenlight-pit-administration-multi-division:
+
 Multi-division events
 ---------------------
 
-At a :ref:`multi-division event <greenlight-multi-division>`, Pit Administration signs in on the aggregator with a
+.. note::
+   This section covers what changes for Pit Administration at a multi-division event. For how such an event is
+   organized, see :ref:`Multi-Division Events <greenlight-multi-division>`. For what pooled volunteers see, see :ref:`What pooled volunteers see <greenlight-multi-division-pooled>`.
+
+At a multi-division event, Pit Administration signs in on the aggregator with a
 link from the aggregator's Event Admin. Each session has a **scope**: one pit area, such as *Hall A*, or **All
 divisions**. The scope is shown at the top of the page and is set by the Event Admin, not on the device.
 

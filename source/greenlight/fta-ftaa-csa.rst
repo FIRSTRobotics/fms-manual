@@ -84,10 +84,16 @@ Other FTA and FTAA pages
 * **Green Light update**, under **Event**, for the FTA, shows whether an update is waiting. See
   :ref:`Using *FIRST* Green Light <greenlight-using>`.
 
+.. _greenlight-fta-ftaa-csa-multi-division:
+
 Multi-division events
 ---------------------
 
-At a :ref:`multi-division event <greenlight-multi-division>`, the FTA and FTAA and the CSA work differently.
+.. note::
+   This section covers what changes for the FTA, FTAA and CSA at a multi-division event. For how such an event is
+   organized, see :ref:`Multi-Division Events <greenlight-multi-division>`. For what pooled volunteers see, see :ref:`What pooled volunteers see <greenlight-multi-division-pooled>`.
+
+At a multi-division event, the FTA and FTAA and the CSA work differently.
 
 FTA and FTAA
 ~~~~~~~~~~~~

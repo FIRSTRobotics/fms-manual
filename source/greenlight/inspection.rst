@@ -375,10 +375,16 @@ Once every team is inspected, the map is colored by reinspection instead and the
 reinspection requests. The board shows only team numbers, names, pits, statuses and progress, never reasons or
 notes. If the server cannot be reached, it shows **Disconnected** and keeps the last information it received.
 
+.. _greenlight-inspection-multi-division:
+
 Multi-division events
 ---------------------
 
-At a :ref:`multi-division event <greenlight-multi-division>`, inspection is per division and works as at a
+.. note::
+   This section covers what changes for inspection at a multi-division event. For how such an event is
+   organized, see :ref:`Multi-Division Events <greenlight-multi-division>`.
+
+At a multi-division event, inspection is per division and works as at a
 single-field event. The only change is the address: the division's links, and the **New user** code, point at the
 aggregator's front door, which passes the device through to the division.
 

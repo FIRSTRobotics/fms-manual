@@ -55,8 +55,17 @@ How each role works
      - Field network
      - Their own field
 
-The role guides each end with a **Multi-division events** section that describes what changes for that role. Test
-areas are described below.
+Each role guide ends with a **Multi-division events** section that describes what changes for that role:
+
+* :ref:`Issuing access <greenlight-access-multi-division>`
+* :ref:`Event Admin <greenlight-event-admin-multi-division>`
+* :ref:`FTA, FTAA and CSA <greenlight-fta-ftaa-csa-multi-division>`
+* :ref:`Inspection <greenlight-inspection-multi-division>`
+* :ref:`Pit Administration <greenlight-pit-administration-multi-division>`
+* :ref:`Queuer <greenlight-queuer-multi-division>`
+* :ref:`Volunteer Coordinator <greenlight-volunteer-coordinator-multi-division>`
+
+Test areas are described :ref:`below <greenlight-multi-division-test-areas>`.
 
 Locations
 ---------
@@ -64,6 +73,8 @@ Locations
 A **location** is a pit area: a named group of divisions, such as *Hall A* with four divisions in it. The
 aggregator's Event Admin defines locations. They decide which divisions a CSA, Pit Administration desk or Test
 Area Manager works with. A queuing entrance is not a location; an entrance queuer picks fields instead.
+
+.. _greenlight-multi-division-pooled:
 
 What pooled volunteers see
 --------------------------

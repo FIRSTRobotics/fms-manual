@@ -12,6 +12,10 @@ The bar across the top shows the volunteer's display name and role (on a phone, 
 notification bell, and a menu button. Select the name and role to open **Your Access**, which shows the display name
 and access level, with **Log out**.
 
+.. note::
+   At a multi-division event, a volunteer who signs in on the aggregator has a different header, showing their
+   scope and each division in it. See :ref:`What pooled volunteers see <greenlight-multi-division-pooled>`.
+
 The bug icon opens **Report a bug or request a feature**. Choose **Bug** or **Feature request**, describe it, and
 select **Send**. The form fills in the page you were on. You can add your email, and a screenshot of the page.
 
@@ -136,7 +140,7 @@ Which devices can get them
       **Share**, then **Add to Home Screen**. Open *FIRST* Green Light from that icon and return to the
       Notifications page. The Home Screen app does not share Safari's sign-in, so sign in once more there. In Safari
       itself, the card explains this instead of offering **Turn on**.
-    * Volunteers signed in through a multi-division aggregator, and devices that cannot receive notifications while
+    * Volunteers signed in through a :ref:`multi-division aggregator <greenlight-multi-division-pooled>`, and devices that cannot receive notifications while
       the app is closed, see that phone notifications are not available. Their notifications still appear under the
       bell.
 

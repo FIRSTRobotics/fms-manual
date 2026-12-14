@@ -108,10 +108,16 @@ select **Start**. The bar turns dark and states **Viewing as** that role. While 
 role, so changes are made as that role. Select the name in the bar to open **Your Access**, where **Return to Event
 Admin** ends it.
 
+.. _greenlight-event-admin-multi-division:
+
 Multi-division events
 ---------------------
 
-A :ref:`multi-division event <greenlight-multi-division>` has two kinds of Event Admin.
+.. note::
+   This section covers what changes for the Event Admin at a multi-division event. For how such an event is
+   organized, see :ref:`Multi-Division Events <greenlight-multi-division>`.
+
+A multi-division event has two kinds of Event Admin.
 
 **A division's Event Admin** works as at a single-field event, for that division only, with two differences:
 

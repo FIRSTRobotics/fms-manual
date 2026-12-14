@@ -18,10 +18,16 @@ notification, and withdrawing does not remove one already sent.
 See
 :ref:`What each role receives <greenlight-notification-roles>` to see what notifications the Volunteer Coordinator receives.
 
+.. _greenlight-volunteer-coordinator-multi-division:
+
 Multi-division events
 ---------------------
 
-At a :ref:`multi-division event <greenlight-multi-division>`, the Volunteer Coordinator covers the whole event and
+.. note::
+   This section covers what changes for the Volunteer Coordinator at a multi-division event. For how such an event is
+   organized, see :ref:`Multi-Division Events <greenlight-multi-division>`. For what pooled volunteers see, see :ref:`What pooled volunteers see <greenlight-multi-division-pooled>`.
+
+At a multi-division event, the Volunteer Coordinator covers the whole event and
 is never assigned to a division. They sign in on the aggregator with a link from the aggregator's Event Admin, and
 open on **Volunteer Announcements**.
 

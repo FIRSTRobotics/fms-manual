@@ -130,3 +130,12 @@ add, change, resolve and delete it. Use the pencil on a note to change it where 
 note, one about the event itself rather than a team or match, which the CSA does not see.
 
 FTAs can record private notes using the **Private note (FTA only)**.
+
+Multi-division events
+---------------------
+
+.. note::
+   At a multi-division event, issues and notes belong to each division, and the Issues page shows only that
+   division's. The CSA covers every division from the aggregator. See :ref:`Multi-division events
+   <greenlight-fta-ftaa-csa-multi-division>` for the FTA, FTAA and CSA, and :ref:`What pooled volunteers see
+   <greenlight-multi-division-pooled>`.
