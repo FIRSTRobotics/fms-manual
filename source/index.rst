@@ -87,7 +87,7 @@ FMS Manual
 
 .. toctree::
    :maxdepth: 2
-   :caption: Green Light
+   :caption: FIRST Green Light
 
    greenlight/index
    greenlight/using-greenlight

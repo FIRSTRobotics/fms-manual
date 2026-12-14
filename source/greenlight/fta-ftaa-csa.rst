@@ -82,7 +82,7 @@ Other FTA and FTAA pages
 * **CSA Slack channel**, under **Settings**, sets the Slack channel that receives CSA issues and calls to the CSA.
   Enter a channel and save, or empty the field to stop posting. Changes take effect after the next data sync.
 * **Green Light update**, under **Event**, for the FTA, shows whether an update is waiting. See
-  :ref:`Using Green Light <greenlight-using>`.
+  :ref:`Using *FIRST* Green Light <greenlight-using>`.
 
 Multi-division events
 ---------------------
@@ -93,8 +93,8 @@ FTA and FTAA
 ~~~~~~~~~~~~
 
 Each FTA and FTAA is assigned to one field, joins that field's network, and uses that division's
-Green Light directly. A **CSA** request or a **Come to the field** call for a CSA reaches every CSA whose location
-includes the division, labelled with the division. FTAs and FTAAs do not use Green Light during finals.
+*FIRST* Green Light directly. A **CSA** request or a **Come to the field** call for a CSA reaches every CSA whose location
+includes the division, labelled with the division. FTAs and FTAAs do not use *FIRST* Green Light during finals.
 
 CSA
 ~~~

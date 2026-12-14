@@ -45,7 +45,7 @@ Status page
 -----------
 
 A **Test Area Status** page, which does not require signing in, can be shown on a screen near the area. It lists
-who is up next and shows when the server cannot be reached. It is linked from the Green Light sign-in pages. It needs a
+who is up next and shows when the server cannot be reached. It is linked from the *FIRST* Green Light sign-in pages. It needs a
 full-screen 1920x1080 window and says so when the window is smaller.
 
 Multi-division events

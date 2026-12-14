@@ -6,7 +6,7 @@ Event Admin
 Event setup
 -----------
 
-When the Event Admin signs in to an event that still needs setting up, Green Light opens **Event setup** and keeps them
+When the Event Admin signs in to an event that still needs setting up, *FIRST* Green Light opens **Event setup** and keeps them
 there until every step is answered. The page shows *Step 1 of 3* and so on. Each step is saved when you select **Save
 and continue**, and the last step's button is **Save and finish**, which takes you to your usual first page. If you
 leave part way through, setup starts again at the first step that is still unanswered.
@@ -16,17 +16,17 @@ At an event that uses :ref:`all volunteer roles <greenlight-mode>`, there are th
 1. **Unit system**: **Imperial (feet and inches)** or **Metric (meters and centimeters)**. The suggested choice comes
    from the event's country.
 2. **Queueing**: **Yes, queuers use Green Light** or **No, queueing is handled without Green Light**. This decides
-   which match notifications teams get. With Green Light queueing, teams are told when queueing for their match is
+   which match notifications teams get. With *FIRST* Green Light queueing, teams are told when queueing for their match is
    near and when to report. Without it, teams are told how many minutes until their match starts.
 3. **Check-in and inspection**: clear **This event checks teams in through Green Light** or **This event inspects
-   robots in Green Light** if the event does that without Green Light. Both are on to begin with. See
+   robots in *FIRST* Green Light** if the event does that without *FIRST* Green Light. Both are on to begin with. See
    :ref:`Event settings <greenlight-event-settings>`.
 
-At an event that uses Green Light for the FTA and FTAA only, there is one step: the **CSA notifications** webhook,
+At an event that uses *FIRST* Green Light for the FTA and FTAA only, there is one step: the **CSA notifications** webhook,
 where issues for the CSA and calls for a CSA are posted. It is optional. Select **Skip** if the event has no channel
 yet; you or the CSA can set it later.
 
-Until setup is finished, every other volunteer who signs in sees *Green Light opens for volunteers once the Event
+Until setup is finished, every other volunteer who signs in sees **FIRST* Green Light opens for volunteers once the Event
 Admin finishes setting up the event*, and that page carries on by itself when setup is done. The test area status
 board shows *Event setup in progress*. During setup the Event Admin's menu offers only **Report a bug** and
 **Language**.
@@ -42,8 +42,8 @@ FTA, Inspection Manager and LRI can change them too. Select **Save** after chang
 **Unit system** sets the units for robot weights, dimensions and pit maps. It must be chosen before inspections can
 begin, and cannot be changed once a weight or dimension has been recorded.
 
-**Check-in and inspection** has two settings. Turn one off if the event handles it without Green Light. Its pages
-still work; Green Light just stops keeping teams out of matches over it.
+**Check-in and inspection** has two settings. Turn one off if the event handles it without *FIRST* Green Light. Its pages
+still work; *FIRST* Green Light just stops keeping teams out of matches over it.
 
 * **This event checks teams in through Green Light**: a team must check in before it can be queued for a match or
   finish its inspection.
@@ -53,8 +53,8 @@ still work; Green Light just stops keeping teams out of matches over it.
 **Queueing** has **Queuers use Green Light to call teams to matches**, as in Event setup, and **Max time from pit to
 field (minutes)**, from 0 to 30, 3 to begin with. Teams are called this long plus two match cycles before their match.
 
-At an event that uses Green Light for the FTA and FTAA only, the page has only the pit to field time, and says that
-Green Light does not check teams in or inspect robots there.
+At an event that uses *FIRST* Green Light for the FTA and FTAA only, the page has only the pit to field time, and says that
+*FIRST* Green Light does not check teams in or inspect robots there.
 
 Volunteer access
 ----------------

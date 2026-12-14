@@ -10,11 +10,11 @@ What you need
 -------------
 
 * **An aggregator machine.** It must not be one of the divisions' FMS servers. It runs SQL Express and the
-  Green Light web host from the same FMS build as the divisions.
+  *FIRST* Green Light web host from the same FMS build as the divisions.
 * **A backbone.** A switch that links the aggregator to every division's FMS server, cabled separately from the
   venue network and the field networks.
 * **A way for volunteers to reach the aggregator.** Either a volunteer WLAN that FIRST provides, on which the
-  aggregator is the only host, or the Green Light remote-access gateway over the venue internet. An event uses one or
+  aggregator is the only host, or the *FIRST* Green Light remote-access gateway over the venue internet. An event uses one or
   the other.
 * **A front-door hostname** for the event, such as ``gl.example.org``, with a certificate for it. Every volunteer
   link and QR code is built from it, so it must not change during the event.
@@ -31,12 +31,12 @@ Every truck uses the same field addresses, so the backbone gives each server a s
   network.
 
 On each division's FMS server, the firewall on the backbone interface should allow inbound traffic only from the
-aggregator's address, and only to the Green Light port (5010 unless configured otherwise).
+aggregator's address, and only to the *FIRST* Green Light port (5010 unless configured otherwise).
 
 Hostname and certificate
 ------------------------
 
-Volunteers' browsers need HTTPS: Green Light's session cookie and its offline support do not work over plain HTTP.
+Volunteers' browsers need HTTPS: *FIRST* Green Light's session cookie and its offline support do not work over plain HTTP.
 A public certificate authority will not issue a certificate for a private address, so the front door needs a name.
 Use one name for the whole event, under a domain FIRST controls.
 
@@ -52,7 +52,7 @@ Volunteer WLAN
        authority. With Let's Encrypt, use DNS-01 validation, which needs no inbound connection. The certificate
        must be valid until the event ends.
     2. Import it, with its private key, into the aggregator's **Local Computer > Personal** certificate store. The
-       account the Green Light service runs as needs read access to the private key.
+       account the *FIRST* Green Light service runs as needs read access to the private key.
     3. In the web host's ``appsettings.json``, have it serve HTTPS with that certificate:
 
        .. code-block:: json
@@ -76,19 +76,19 @@ Volunteer WLAN
        makes outgoing connections to the divisions.
     4. Have the WLAN's DNS answer the name with the aggregator's WLAN address. Also publish the same record in
        public DNS: phones that use encrypted DNS skip the WLAN's resolver.
-    5. Restart the Green Light service, and browse to the front door from a phone on the WLAN. The browser should
+    5. Restart the *FIRST* Green Light service, and browse to the front door from a phone on the WLAN. The browser should
        show the page as secure, with no certificate warning.
 
 Set up the aggregator
 ---------------------
 
-1. Install SQL Express and the Green Light web host on the aggregator, from the same build as the divisions.
+1. Install SQL Express and the *FIRST* Green Light web host on the aggregator, from the same build as the divisions.
 2. In the web host's ``appsettings.json``, turn on aggregator mode and set the front door:
 
    .. code-block:: json
 
       {
-        "Green Light": {
+        "*FIRST* Green Light": {
           "Aggregator": {
             "Enabled": true,
             "FrontDoorUrl": "https://gl.example.org/",
@@ -106,12 +106,12 @@ Set up the aggregator
    or Championship the divisions belong to: event code, name, city, state or province, country, and start and end
    dates. Select **Create parent event**.
 5. Select **Create Event Admin link** and scan the QR code. That device is now the aggregator's Event Admin, and
-   everything else is done from Green Light on that device.
+   everything else is done from *FIRST* Green Light on that device.
 
 The aggregator's event never syncs to the cloud. Each division syncs its own data, as it does at a single-field
 event.
 
-The aggregator's Event Admin finds the pages below under **Settings** in the Green Light menu: **Members**,
+The aggregator's Event Admin finds the pages below under **Settings**: **Members**,
 **Locations**, **Pooled access** and **Pooled sessions**.
 
 .. _greenlight-md-pair:
@@ -241,7 +241,7 @@ When something fails
        field staff and the shared test areas carry on, though its teams cannot join a test area from the cloud page
        until it is back; a Test Area Manager can still add them.
    * - Aggregator down
-     - Every volunteer except field staff loses Green Light. Matches are not affected. Swap in the spare.
+     - Every volunteer except field staff loses access. Matches are not affected. Swap in the spare.
    * - Venue internet down (remote-access gateway only)
      - Every remote volunteer loses access. Field staff, divisions and the aggregator keep running.
    * - A member on a different build

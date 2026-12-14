@@ -3,15 +3,15 @@
 Issuing Access (Scorekeeper)
 ============================
 
-The Scorekeeper controls how each event uses Green Light and issues the first access link, on the **Green Light** tab of
-the Event Manager **Settings** page. The Event Admin and FTA issue all other links from Green Light itself. An event
+The Scorekeeper controls how each event uses *FIRST* Green Light and issues the first access link, on the **Green Light** tab of
+the Event Manager **Settings** page. The Event Admin and FTA issue all other links from *FIRST* Green Light itself. An event
 must be active before links can be issued.
 
 The tab has two parts. **This event** applies to the active event and is set again for each event. **This server**
 applies to every event run on the server.
 
-How this event uses Green Light
--------------------------------
+How this event uses *FIRST* Green Light
+---------------------------------------
 
 Choose one under **How this event uses Green Light** and select **Save mode**:
 
@@ -21,16 +21,16 @@ Choose one under **How this event uses Green Light** and select **Save mode**:
 
 **FTA and FTAA only**
     Only the FTA and FTAA sign in. CSAs hear about their requests in the event's CSA Slack channel, which the FTA
-    sets up in Green Light. There are no team notifications.
+    sets up in *FIRST* Green Light. There are no team notifications.
 
 **Not used at this event**
-    Nobody signs in to Green Light, and the Event Manager hides its Green Light features, including the Green Light
+    Nobody signs in to *FIRST* Green Light, and the Event Manager hides its *FIRST* Green Light features, including the *FIRST* Green Light
     reports.
 
 If the change takes access away from a role, Event Manager asks you to confirm. Those volunteers lose access
-at once, and their links work again if you change the mode back. Green Light follows the change within a few seconds.
+at once, and their links work again if you change the mode back. *FIRST* Green Light follows the change within a few seconds.
 Scheduled announcements that fall due when the event is not on **All volunteer roles** are discarded. Open practice
-is run by Green Light's Queuers, so the event wizard offers it only on **All volunteer roles**.
+is run by *FIRST* Green Light's Queuers, so the event wizard offers it only on **All volunteer roles**.
 
 Server address
 --------------
@@ -57,7 +57,7 @@ Access closes at midnight after the event's last day, and no link can be issued 
 Issue other links
 -----------------
 
-The Event Admin, FTA and FTAA issue the other links from Green Light, under **Settings**, **Volunteer access**. At a
+The Event Admin, FTA and FTAA issue the other links from *FIRST* Green Light, under **Settings**, **Volunteer access**. At a
 multi-division event the aggregator's Event Admin issues links for the pooled roles instead.
 
 1. Choose the **Role**.
@@ -70,7 +70,7 @@ FTAA roles. Lead Queuer links work once. Links for all other roles can be reused
 whole crew of Queuers or Inspectors.
 
 Once the Lead Queuer, Inspection Manager, and LRI are
-signed in, each can open **New user** in their Green Light menu, which shows a QR code and link that sign a new
+signed in, each can open **New user** in their *FIRST* Green Light menu, which shows a QR code and link that sign a new
 volunteer in as a Queuer or a Robot Inspector. See
 :ref:`Queuer <greenlight-queuer>` and :ref:`Inspection <greenlight-inspection>`.
 
@@ -114,19 +114,19 @@ If the link cannot be used, the page says why:
 * Timed out
 * Turned off by the Scorekeeper
 * Not recognized, usually because it was copied or typed incorrectly
-* Not used at this event, because the event's Green Light mode does not include that role
+* Not used at this event, because the event's *FIRST* Green Light mode does not include that role
 * No event is running yet, in which case the link works once the event starts
 * The event has finished, in which case no new link is needed
 
 A device without a valid session sees **Not authorized** and is directed to the Scorekeeper. If the event does not
-use Green Light, or only the FTA and FTAA use it, the page says so. The **Join the event**
+use *FIRST* Green Light, or only the FTA and FTAA use it, the page says so. The **Join the event**
 and **Not authorized** pages also link to the Test Area Status and
 :ref:`Inspection Status <greenlight-inspection-status-board>` boards, which need no sign-in.
 
 Active links and sessions
 -------------------------
 
-The **Volunteer access** page in Green Light lists **Links not yet used** (role, status and expiry) and **Signed-in
+The **Volunteer access** page in *FIRST* Green Light lists **Links not yet used** (role, status and expiry) and **Signed-in
 volunteers** (display name, role, and when the device was last seen). Select **Revoke** on a row, then confirm, to
 turn off a link or to sign a device out. The FTA and FTAA cannot revoke an Event Admin.
 

@@ -1,7 +1,7 @@
 .. _greenlight-using:
 
-Using Green Light
-=================
+Using *FIRST* Green Light
+=========================
 
 These pages are common to every role.
 
@@ -38,7 +38,7 @@ The **Language** setting at the bottom of the menu switches between English and 
 .. image:: images/menu.png
    :width: 280
    :align: center
-   :alt: The Green Light header and menu as seen by a Lead Queuer
+   :alt: The *FIRST* Green Light header and menu as seen by a Lead Queuer
 
 Shared pages
 ------------
@@ -72,9 +72,9 @@ Test Areas
     The queue and current occupants of each test area, with the estimated wait. Test areas are run by the :ref:`Test Area Manager <greenlight-test-area-manager>`.
 
 Green Light update
-    For the FTA and Event Admin only. Shows whether a new version of Green Light is waiting and when it installs: as
+    For the FTA and Event Admin only. Shows whether a new version of *FIRST* Green Light is waiting and when it installs: as
     soon as no match is running, at the next break, or overnight. **Install now** installs it as soon as no match is
-    running. **Defer to tonight** holds it until overnight. Everyone gets a **Reload** prompt once Green Light has
+    running. **Defer to tonight** holds it until overnight. Everyone gets a **Reload** prompt once *FIRST* Green Light has
     updated. The FTA and Event Admin are also notified when an update is ready, installed, rolled back or blocked.
 
 Posted Announcements
@@ -103,7 +103,7 @@ can read them, mark one read, or **Mark all read**. Selecting a notification ope
    :align: center
    :alt: The notification list with two unread entries
 
-While Green Light is open, the same notification also appears as a notice across the top of the page for everyone it
+While *FIRST* Green Light is open, the same notification also appears as a notice across the top of the page for everyone it
 is addressed to, and fades after a few seconds. Notifications sent before a volunteer signed in start out read.
 
 Notices without a bell entry

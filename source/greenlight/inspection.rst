@@ -78,11 +78,11 @@ Before inspections can start
 ----------------------------
 
 Weights and dimensions are recorded in the event's **unit system** (imperial or metric). The Event Admin chooses it
-in :ref:`Event setup <greenlight-event-admin>`, which is finished before any other volunteer can use Green Light, so
+in :ref:`Event setup <greenlight-event-admin>`, which is finished before any other volunteer can use *FIRST* Green Light, so
 inspectors find it already set. It can be changed under :ref:`Event settings <greenlight-event-settings>` until the
 first weight or dimension is recorded.
 
-When the event :ref:`checks teams in through Green Light <greenlight-event-settings>`, a team has to be checked in
+When the event :ref:`checks teams in through *FIRST* Green Light <greenlight-event-settings>`, a team has to be checked in
 before its inspection can be completed.
 
 The Inspection page
@@ -312,12 +312,12 @@ Settings
 
     Inspector Slack channel
         Receives requests for robot inspectors and the LRI: issues, calls to the field, and reinspection requests.
-        It is how the LRI hears when Green Light is not open.
+        It is how the LRI hears when *FIRST* Green Light is not open.
 
     CSA Slack channel
         Receives CSA issues and calls to the CSA.
 
-    Posting is a courtesy on top of the notice in Green Light. If the venue has no internet the request is still
+    Posting is a courtesy on top of the notice in *FIRST* Green Light. If the venue has no internet the request is still
     made and the notice still appears; only the Slack post is missed.
 
 LRI only
@@ -351,8 +351,8 @@ Inspection status board
 -----------------------
 
 The inspection status board is a page for a wall display or monitor in the inspection area. It does not require
-signing in. Open ``/inspection-status`` on the Green Light address, or follow the **Inspection Status** link on the
-Green Light sign-in pages. Add ``?map=`` followed by a pit map's id to choose which pit map it shows.
+signing in. Open ``/inspection-status`` on the *FIRST* Green Light address, or follow the **Inspection Status** link on the
+*FIRST* Green Light sign-in pages. Add ``?map=`` followed by a pit map's id to choose which pit map it shows.
 
 The board shows:
 

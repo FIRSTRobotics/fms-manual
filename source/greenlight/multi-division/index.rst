@@ -4,14 +4,14 @@ Multi-Division Events
 =====================
 
 At a District Championship or FIRST Championship, several divisions run under one roof. Each division has its own
-truck, FMS server, event and Green Light, as at a single-field event. Some volunteers work across divisions, so a
-separate machine, the **aggregator**, gives the venue a single front door to Green Light.
+truck, FMS server, event and *FIRST* Green Light, as at a single-field event. Some volunteers work across divisions, so a
+separate machine, the **aggregator**, gives the venue a single front door to *FIRST* Green Light.
 
 * Volunteers who work across divisions sign in once on the aggregator and see a combined view. These are the
   **pooled** roles.
 * Every other volunteer, except field staff, still belongs to one division. Their link points at the aggregator,
-  which passes them through to their division's own Green Light unchanged.
-* The FTA and FTAA join their own field's network and use their division's Green Light directly, as at a
+  which passes them through to their division's own *FIRST* Green Light unchanged.
+* The FTA and FTAA join their own field's network and use their division's *FIRST* Green Light directly, as at a
   single-field event.
 
 Each division keeps its own data: inspections, issues and notes, check-in, queuing and announcements. The one
@@ -25,7 +25,7 @@ How each role works
    :widths: 28 22 50
 
    * - Role
-     - Reaches Green Light
+     - Reaches *FIRST* Green Light
      - Covers
    * - CSA
      - Pooled
@@ -89,7 +89,7 @@ Finals
 The division winners play in a finals event, which is a separate FMS event. Pooled roles do not apply there: CSAs work directly
 with teams, the test areas are closed and the Volunteer Coordinator needs no access. Queuers, Pit Administration
 and inspection get new links from the finals Scorekeeper, which pass them through to the finals event. The FTA and
-FTAA do not use Green Light during finals.
+FTAA do not use *FIRST* Green Light during finals.
 
 .. toctree::
    :maxdepth: 1
