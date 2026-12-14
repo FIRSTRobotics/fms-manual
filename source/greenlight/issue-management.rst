@@ -27,46 +27,56 @@ that needs no follow-up.
 Filing an Issue
 ---------------
 
-**Add team issue** is on the Issues, Teams and team pages and on Current Match. It opens a form:
+**Add team issue** is in the **+** menu on the Issues page, and in the heading of a team's page. On Current Match, a
+station's sheet has **Add issue**, which opens the same form for that team and match. The form has:
 
 * **Record as** chooses **Issue** or **Note**. A note is information only: it has no status.
 * **Team** is chosen from a list, or is already set when the form is opened from a team's page.
-* If the team is in the match on the field, from prestart on, a box reads **About** and the match, checked. It ties
-  the issue to that match. Clear it to file against the team alone.
+* **Match** appears when you file from a team's page. Choose **No match**, the team's last match, marked *(last)*, or
+  **Earlier match**, which lists the team's other matches. From a station on Current Match, the form is always about
+  that match, and says *About* and the match.
 * **Type of issue** is one of: **DS**, **Radio**, **Robot controller**, **Bypassed**, **Power**, **Mechanical**,
-  **Other**, **Reinspection (robot modified)**, **Ask the LRI for help**, **No robot** or **Other issue**. The type
-  decides who gets it, and the form says so on the **Goes to:** line.
+  **Reinspection (robot modified)**, **Ask the LRI for help** or **Other**. The form offers only the types your
+  role can file.
+* **Send it to** chooses the group that gets the issue: **Robot inspectors**, **LRI** or **CSA**. The form chooses
+  the type's usual group. Choose another group to replace it. **Other** has no usual group, so you must choose one.
+  **Reinspection (robot modified)** and **Ask the LRI for help** always go to their own group, so the form shows a
+  **Goes to:** line instead.
 * **Comment** offers pre-made comments for the type, such as *Radio power cycled* or *Battery dead*. Tap one
-  to fill in the reason, which can then be edited. A few comments send the issue to a different group than the type
-  does, for example *Lost power* on a **Power** issue goes to the CSA. The **Goes to:** line changes to match.
-* **Reason** is required for an **Other issue**, and for an issue sent to a group. A reinspection, or an issue
-  about a checklist item, does not need one. The label says *(required)* or *(optional)*.
+  to fill in the reason, which can then be edited. A few comments name a different group than the type does, for
+  example *Lost power* on a **Power** issue names the CSA. The form chooses that group, unless you already chose one.
+* **Reason** is required, except for a reinspection or an issue about a checklist item. The label says *(optional)*
+  when it is not required.
 
 .. list-table::
    :header-rows: 1
    :widths: 50 50
 
    * - Type
-     - Goes to
+     - Usual group
    * - **DS**, **Radio**, **Robot controller**, **Bypassed**
      - The CSA
-   * - **Power**, **Mechanical**, **Other**, **Reinspection (robot modified)**
+   * - **Power**, **Mechanical**
      - The robot inspectors
+   * - **Reinspection (robot modified)**
+     - The robot inspectors, always
    * - **Ask the LRI for help**
-     - The LRI
-   * - **No robot**
-     - Nobody: you track it
-   * - **Other issue**
-     - You choose under **Send it to**: the robot inspectors, the LRI, the CSA, or nobody
+     - The LRI, always
+   * - **Other**
+     - None: you choose under **Send it to**
 
-Select **Add issue**, or **Send to** and the group, to file it. **Record and close** is for issues that have already been dealt with.
+Select **Send to** and the group, such as **Send to CSA**, to file it. The FTA and FTAA also have **Record and
+close**, for an issue that has already been dealt with. It needs a reason only for **Other**.
 
 Who can file which types:
 
 * The FTA and FTAA can file every type except **Reinspection (robot modified)**.
-* Robot Inspectors, the Inspection Manager and the LRI can file every type.
-* Pit Administration can file every type except **No robot**, and cannot send an **Other issue** to nobody.
+* The CSA and the Scorekeeper can file every type except **Reinspection (robot modified)**.
+* Robot Inspectors, the Inspection Manager, the LRI and Pit Administration can file every type.
 * The Event Admin cannot file issues.
+
+Every role that can file can send an issue to any group, so a CSA can send an issue to the robot inspectors. At an
+event that uses *FIRST* Green Light for the FTA and FTAA only, issues can go only to the CSA.
 
 Each issue sent to a group makes a notification for that group. See
 :ref:`What Creates a Notification <greenlight-notification-events>`. The FTA and FTAA can also
@@ -104,13 +114,16 @@ The people who work that group's issues can add an optional note and then:
 * **Start**, which assigns the issue to them
 * **Complete**, or **Dismiss** a new issue
 * **Reopen** a completed issue
+* **Restore to New** a dismissed issue
 * **Take over** an active issue someone else started, or **Release** it, which puts it back to **New**
+* **Add note**, which adds the note to the issue's history without changing its state
 
 Robot Inspectors, the Inspection Manager and the LRI work the robot inspector group. The LRI and Inspection Manager
 work the LRI group. The CSA works the CSA group. The history records each hand-off.
 
 On Current Match, the FTA and FTAA also see **Close** on an outstanding issue sent to the robot inspectors or the CSA.
-It completes the issue without anyone working it, for a problem they fixed or saw fixed. A just-resolved
+The FTA sees it on an LRI issue too, and the FTAA does not. **Close** completes the issue without anyone working it,
+for a problem they fixed or saw fixed. A just-resolved
 issue can be undone from the bar at the foot of the screen.
 
 Notes
@@ -121,11 +134,22 @@ team. To record a note, choose **Note** under **Record as**. A note, or an event
 connection is down shows *Not yet sent* and is sent when the connection returns. A team issue is not kept. See
 :ref:`When the Connection Drops <greenlight-offline>`.
 
-A note is visible to the FTA, FTAA, CSA, Robot Inspectors, Inspection Manager and LRI by default. Any of them can
-add, change, resolve and delete it. Use the pencil on a note to change it where it sits. The exception is an event
-note, one about the event itself rather than a team or match, which the CSA does not see.
+A note is visible to the FTA, FTAA, CSA, Robot Inspectors, Inspection Manager and LRI by default. The exception is an
+event note, one about the event itself rather than a team or match, which the CSA does not see.
+
+Any of them can add a note, and can resolve or reopen it. Only the person who wrote a note, the FTA and the Event
+Admin can change or delete it. Use the pencil on a note to change it where it sits.
 
 FTAs can record private notes with the **Private note (FTA only)**.
+
+Replies
+~~~~~~~
+
+Anyone who can add notes can answer a note with a reply, so the original stays as written. Each note shows its **Replies**, oldest
+first. Enter the text under **Your reply**, then select **Send**. The person who wrote a reply can use **Edit reply**
+or **Delete reply**, but only while it is the last reply. The FTA and the Event Admin can change any reply. A routed
+issue has its own history and takes no replies. A reply made while the connection is down is sent when the
+connection returns. See :ref:`When the Connection Drops <greenlight-offline>`.
 
 Multi-Division Events
 ---------------------

@@ -63,7 +63,7 @@ and LRI have additional pages to review the whole event.
      - No
      - Yes
      - Yes
-   * - Event settings (unit system), the Inspector and CSA Slack channels, and the **New user** code
+   * - Event settings (unit system), the **Inspector notifications** webhook, and the **New user** code
      - No
      - Yes
      - Yes
@@ -169,7 +169,7 @@ Request reinspection
     **Issues** page as an issue for the robot inspectors.
 
     After the reinspection is done, anyone in the inspection roles completes it with **Approve reinspection** on the
-    team's inspection page.
+    team's inspection page. If the team has not checked in at the event, *FIRST* Green Light asks you to confirm first.
 
     A request sends a **Reinspection requested** notification to the LRI and the Robot Inspectors.
 
@@ -191,11 +191,11 @@ Pre-playoff reinspections
     log with who, when and why.
 
 Issue management
-    Issues from the FTA, FTAA, Pit Administration, the LRI, or another inspector for the robot inspectors appear on
-    the **Issues** page, which lists them with the notes. Any robot inspector can
+    Issues for the robot inspectors appear on the **Issues** page, which lists them with the notes. The FTA, FTAA,
+    CSA, Scorekeeper, Pit Administration and the inspection roles can raise them. Any robot inspector can
     work any of them. Field calls from the FTA or FTAA appear as notices such
-    as "Fran is asking for a robot inspector", followed by the reason when one was given. They also appear in the
-    Inspector Slack channel.
+    as "Fran is asking for a robot inspector", followed by the reason when one was given. A webhook can also post
+    them to a chat channel. See :ref:`Chat Notifications (Webhooks) <greenlight-webhooks>`.
 
 Notes
     Robot Inspectors, the Inspection Manager and the LRI can read and write notes about a team, on the **Issues** page
@@ -235,8 +235,8 @@ in the history.
   the item and its rule.
 
 When every item is done, the checklist offers **Certify and complete inspection**. The Team Captain and Team
-Mentor each enter their initials, and the inspection moves to Inspected. A team must be checked in at Pit Administration before its
-inspection can be completed.
+Mentor each enter their initials, and the inspection moves to Inspected. If the team has not checked in at the event
+with Pit Administration, *FIRST* Green Light first asks you to confirm. Select **Continue anyway** or **Cancel**.
 
 Notifications
 -------------
@@ -254,7 +254,7 @@ Besides the notifications addressed to everyone, the inspection roles receive:
      - Robot Inspector, LRI
      - A reinspection is requested because a team modified its robot.
    * - Issue raised
-     - Robot Inspector, Inspection Manager and LRI for robot inspector issues; LRI only for LRI issues
+     - Robot Inspector and LRI for robot inspector issues; LRI only for LRI issues
      - Someone raises an issue for the robot inspectors or the LRI.
    * - Asked to come to the field
      - Robot Inspector, Inspection Manager and LRI when a robot inspector is asked; LRI only when the LRI is asked
@@ -263,8 +263,8 @@ Besides the notifications addressed to everyone, the inspection roles receive:
      - The inspector who was working the team
      - Someone else marks a paused team **Ready to resume**.
 
-The Inspection Manager does not receive **Reinspection requested** or the notifications meant only for the LRI. New
-reinspections and LRI issues still show on the Reinspections tab and the Issues page. See
+The Inspection Manager does not receive **Reinspection requested**, **Issue raised**, or the notifications meant only
+for the LRI. New reinspections and issues still show on the Reinspections tab and the Issues page. See
 :ref:`What Creates a Notification <greenlight-notification-events>`.
 
 
@@ -292,16 +292,9 @@ New user
         ends. If it ends up somewhere it does not belong, ask the Event Admin to revoke it.
 
 Settings
-    **Event settings** sets the unit system. **Inspection settings** has two Slack channel
-    settings. Enter a channel and save, or empty the field to stop posting. Changes take effect after the next data
-    sync.
-
-    Inspector Slack channel
-        Receives requests for robot inspectors and the LRI: issues, calls to the field, and reinspection requests.
-        It is how the LRI hears when *FIRST* Green Light is not open.
-
-    CSA Slack channel
-        Receives CSA issues and calls to the CSA.
+    **Event settings** sets the unit system. **Notifications** sets the **Inspector notifications** webhook, which
+    posts requests for robot inspectors and the LRI to a chat channel. It is how the LRI hears when *FIRST* Green
+    Light is not open. See :ref:`Chat Notifications (Webhooks) <greenlight-webhooks>`.
 
 LRI Only
 --------

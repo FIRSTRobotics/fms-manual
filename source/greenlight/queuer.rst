@@ -69,19 +69,37 @@ with their start time, length or end time, and a **Robots can load** tag when th
 Recording Teams Present
 -----------------------
 
-Each card shows the blue alliance teams on the left and the red alliance teams on the right. Tap a team to cycle it
-through three states:
+Each card shows the blue alliance teams on the left and the red alliance teams on the right. **Tapping a team**, above
+the cards, sets what a tap does: **Check in** or **Remind**. The device remembers your choice.
+
+In **Check in** mode, tap a team to cycle it through three states:
 
 1. Not present
 2. Present (check mark)
 3. **Human player only** (person icon), for a team that has only its human player at the queue
 
-A team that has not checked in at the event has a flag. By default such a team
-cannot be marked present. If the Event Admin has turned off the check-in requirement, it can, and the flag stays. A
-team checks in at the event with Pit Administration.
+A team that has not checked in at the event has a flag. When you mark such a team present, *FIRST* Green Light asks
+*This team has not checked in at the event. Queue it anyway?* Select **Continue anyway** to mark it, or **Cancel**. If
+the Event Admin has turned off the check-in requirement, it does not ask, and the flag stays. A team checks in at the
+event with Pit Administration.
 
-Both Lead Queuers and Queuers can record presence. Teams can be marked only while the match is **Queueing soon**
-or **Now queueing**. Before that, and after the match has prestarted, the team buttons are read-only.
+Both Lead Queuers and Queuers can record presence. In **Check in** mode, teams can be marked only while the match is
+**Queueing soon** or **Now queueing**. Before that, and after the match has prestarted, the team buttons are
+read-only.
+
+In **Remind** mode, a queuer who walks the pits taps a team once it has been reminded. It is not a check-in. Tap the
+team again to clear it. A team can be reminded before the match is queueing, until the match starts or the team is
+marked present.
+
+Each team box shows one state:
+
+* Empty: not present and not reminded.
+* Bell: reminded.
+* Check mark: present.
+* Person icon: **Human player only**.
+
+Other queuers see the bell too. Under the lineup, a line such as *Reminded: 254 (Pat, 10:42 AM)* shows who reminded
+each team, and when.
 
 Practice Matches
 ----------------
@@ -93,12 +111,13 @@ team** leaves the station empty, which a practice match allows. After a change, 
 A team that takes the place of a scheduled team shows *for* and the scheduled team's number on its station. A team
 put into an open station shows *Filler*.
 
-The picker shows some teams greyed out with the reason on the tile:
+The picker marks some teams with the reason on the tile:
 
-* **Already in** a station, such as *Already in Red 2*: a team can hold only one station in a match. Remove it from
-  that station first.
-* **Not inspected**: a team that has not passed inspection cannot fill in, unless the event allows uninspected
-  robots in practice matches. A team already in the match keeps its place. Send the team to inspection first.
+* **Already in** a station, such as *Already in Red 2*: a team can hold only one station in a match. The tile is
+  greyed out. Remove the team from that station first.
+* **Not inspected**: a team that has not passed inspection. If you pick it, *FIRST* Green Light asks you to confirm.
+  Select **Continue anyway** to add it, or **Cancel**. It does not ask when the event allows uninspected robots in
+  practice matches. A team already in the match keeps its place. Send the team to inspection first.
 
 A team that has not yet been in a practice match is marked *No practice match yet*.
 

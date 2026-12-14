@@ -11,16 +11,19 @@ management workflow.
 
 The FTA and FTAA can also call other volunteer roles to the field, and file issues for them.
 
-The FTAA has the same issue and note rights as the FTA. An FTAA can:
+The FTAA has nearly the same issue and note rights as the FTA. An FTAA can:
 
 * File issues and notes.
 * Send an issue to the CSA, LRI or robot inspectors.
 * **Record and close** an issue that is already dealt with.
-* Close an outstanding issue, or add a note to it.
-* Resolve, reopen, edit or delete notes.
+* Close an outstanding issue sent to the robot inspectors or the CSA, or add a note to it.
+* Resolve or reopen notes, and edit or delete the notes the FTAA wrote.
 
-The only difference is that the FTAA can neither
-see nor write a **Private note (FTA only)**.
+The FTAA differs from the FTA in three ways:
+
+* The FTAA can neither see nor write a **Private note (FTA only)**.
+* The FTAA cannot read, close or add a note to LRI issues. The FTA can.
+* The FTAA cannot edit or delete notes and replies written by others. The FTA can.
 
 Current Match
 -------------
@@ -33,12 +36,8 @@ marked. Use the arrows to step to the previous or next match, or **Current match
 
 Select a station to open its team. The sheet lists the team's issues and notes, with **Resolve** or
 **Reopen** for one you track yourself, **Details** for one sent to a group, and **Close** where it applies. The
-sheet also has two buttons:
-
-* **Add match issue** files an issue or note for the team against this match.
-* **Add team issue** files one for the team alone.
-
-Both open the form described in :ref:`Issues and Notes <greenlight-issue-management>`.
+sheet also has **Add issue**, which files an issue or note for the team against this match. It opens the form
+described in :ref:`Issues and Notes <greenlight-issue-management>`.
 
 **Add match issue**, at the top of the page, files an issue or note about the whole match rather than one team. These
 are listed under **Match issues**. An issue or note about the event itself cannot be added on Current Match. Use **Add
@@ -94,7 +93,7 @@ the last update.
 Calling Someone to the Field
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
-The FTA and FTAA use **Field call**, on Current Match, the Issues page, the Teams page and a team's page, to ask a
+The FTA and FTAA use **Field call**, at the top of Current Match or in the **+** menu on the Issues page, to ask a
 person to come to the field.
 
 1. Under **Come to the field**, choose **LRI**, **CSA**, **Robot inspector**, **FTAA**, or more than one. At an
@@ -128,8 +127,8 @@ Other FTA and FTAA Pages
 
 * **Volunteer access**, under **Settings**, issues access links for every role except Event Admin, and revokes links
   and sessions. See :ref:`Turning On FIRST Green Light and Access <greenlight-access>`.
-* **CSA Slack channel**, under **Settings**, sets the Slack channel that receives CSA issues and calls to the CSA.
-  Enter a channel and save, or empty the field to stop posting. Changes take effect after the next data sync.
+* **Notifications**, under **Settings**, sets the webhook that posts CSA issues and calls for the CSA and FTAA to a
+  chat channel. See :ref:`Chat Notifications (Webhooks) <greenlight-webhooks>`.
 * **Export**, under **Event**, downloads the issues, notes and schedules. See
   :ref:`Export <greenlight-export>`.
 * **Green Light update**, under **Event**, for the FTA, shows whether an update is waiting. See

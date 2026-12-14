@@ -34,8 +34,9 @@ Under **How this event uses Green Light**, choose one and select **Save mode**:
     default.
 
 **FTA and FTAA only**
-    Only the FTA and FTAA sign in. CSAs hear about their requests in the event's CSA Slack channel, which the FTA
-    sets up in *FIRST* Green Light. There are no team notifications.
+    Only the FTA and FTAA sign in. CSAs hear about their requests through a chat webhook, which the FTA sets up in
+    *FIRST* Green Light. See :ref:`Chat Notifications (Webhooks) <greenlight-webhooks>`. There are no team
+    notifications.
 
 **Not used at this event**
     Nobody signs in to *FIRST* Green Light, and the Event Manager hides its features and reports.
@@ -65,7 +66,8 @@ Admin link** (or **Create FTA link**). Have the volunteer scan the QR code with 
 link instead, to send it by message.
 
 An Event Admin link works once. The first person to open one claims it. That person issues every other link. The FTA
-brings in the other FTAs and FTAAs the same way, and sets up the CSA Slack channel.
+brings in the other FTAs and FTAAs the same way, and sets up the CSA and FTAA chat webhook. See
+:ref:`Chat Notifications (Webhooks) <greenlight-webhooks>`.
 
 Access closes at midnight after the event's last day, and no link can be issued after that.
 

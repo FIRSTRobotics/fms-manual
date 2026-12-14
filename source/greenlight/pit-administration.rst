@@ -15,8 +15,9 @@ The **Team check-in** page lists every team with its pit and a button showing **
 Select the button as each team arrives. Select it again to undo. The heading counts how many teams are checked in,
 and **Check in all** checks in every team at once.
 
-A team that is not checked in cannot complete its inspection, and by default cannot be marked present in the queue.
-The Event Admin can turn off the queue requirement in :ref:`Event Settings <greenlight-event-admin>`.
+When a volunteer completes the inspection of a team that is not checked in, or marks it present in the queue,
+*FIRST* Green Light asks the volunteer to confirm. The Event Admin can turn this off in
+:ref:`Event Settings <greenlight-event-settings>`.
 
 When teams join or leave the event, Pit Administration gets a notification with the teams' numbers, and any new team left
 without a free pit. The notification opens the pit map so that it can be updated.
@@ -24,18 +25,20 @@ without a free pit. The notification opens the pit map so that it can be updated
 Filing an Issue for a Team
 --------------------------
 
-Pit Administration can file an issue for a team that asks for help. Select **Add team issue** (on the **Teams** page,
-under the Event menu, or a team's page). Pick the team, and choose the type of issue. The type decides who gets
-the issue. The form shows who on the **Goes to:** line:
+Pit Administration can file an issue for a team that asks for help. Select **Add team issue** on the team's page, which
+you reach from the **Teams** page under the Event menu. Choose the type of issue. Each type has a usual group, and the
+form chooses it under **Send it to**. Choose another group to replace it. The form shows the group on the
+**Goes to:** line when the type has no choice:
 
-* **Power**, **Mechanical** or **Other**, when a team asks for a robot inspector to come to its pit. These go to the
-  robot inspectors.
+* **Power** or **Mechanical**, when a team asks for a robot inspector to come to its pit. These go to the robot
+  inspectors.
 * **DS**, **Radio**, **Robot controller** or **Bypassed**, when a team needs help from a Control System Advisor.
   These go to the CSA.
-* **Ask the LRI for help**, for a question only the LRI can answer.
+* **Ask the LRI for help**, for a question only the LRI can answer. It always goes to the LRI.
 * **Reinspection (robot modified)**, when a team has changed its robot after inspection and needs it inspected
-  again. It is available only after the team has completed its first inspection.
-* **Other issue**, which lets you choose **Send it to** the robot inspectors, the LRI or the CSA.
+  again. It always goes to the robot inspectors. It is available only after the team has completed its first
+  inspection.
+* **Other**, which has no usual group. You must choose **Send it to** the robot inspectors, the LRI or the CSA.
 
 Every type needs a reason except a reinspection. Pit Administration cannot read the
 issues it files. A team that wants to know where its request stands asks at the inspection table. See

@@ -21,15 +21,15 @@ At an event that uses :ref:`all volunteer roles <greenlight-mode>`, there are th
    robots in *FIRST* Green Light** if the event does that without *FIRST* Green Light. Both are on to begin with. See
    :ref:`Event Settings <greenlight-event-settings>`.
 
-At an event that uses *FIRST* Green Light for the FTA and FTAA only, there is one step: the **CSA notifications** webhook,
-where issues for the CSA and calls for a CSA are posted. It is optional. Select **Skip** if the event has no channel
-yet.
+At an event that uses *FIRST* Green Light for the FTA and FTAA only, there is one step: **CSA and FTAA notifications**.
+It sets the webhook that posts issues for the CSA, and calls for a CSA or the FTAA, to a chat channel. It is optional.
+Select **Skip** if the event has no channel yet.
 
-The CSA Slack channel is optional in every mode. At an event that uses all volunteer roles, Event setup does not ask
-for it. The Event Admin, FTA, FTAA or CSA can set or change it at any time, under **Settings**. Without it, CSAs still
-get their issues and calls in *FIRST* Green Light at an event that uses all volunteer roles. At an event that uses
-*FIRST* Green Light for the FTA and FTAA only, CSAs do not sign in, so the Slack channel is the only way they hear
-about issues and calls.
+The webhook is optional in every mode. At an event that uses all volunteer roles, Event setup does not ask for it. The
+Event Admin, FTA, FTAA or CSA can set or change it at any time. Without it, CSAs still get their issues and calls in
+*FIRST* Green Light at an event that uses all volunteer roles. At an event that uses *FIRST* Green Light for the FTA
+and FTAA only, CSAs do not sign in, so the webhook is the only way they hear about issues and calls. See
+:ref:`Chat Notifications (Webhooks) <greenlight-webhooks>`.
 
 Until setup is finished, other volunteers are asked to wait.
 
@@ -44,12 +44,14 @@ Event Settings
 begin. It cannot be changed after a weight or dimension has been recorded.
 
 **Check-in and inspection** has two settings. Turn one off if the event handles it without *FIRST* Green Light. Its pages
-still work, but *FIRST* Green Light stops keeping teams out of matches over it.
+still work, but *FIRST* Green Light stops asking volunteers to confirm over it.
 
-* **This event checks teams in through Green Light**: a team must check in before it can be queued for a match or
-  finish its inspection.
-* **This event inspects robots in Green Light**: a team that has not passed inspection cannot be added to a practice
-  match as a substitute, and the Event Manager flags it in the lineup.
+* **This event checks teams in through Green Light**: *FIRST* Green Light asks a volunteer to confirm before it marks
+  a team that has not checked in as present in the queue, or completes its inspection. The volunteer selects
+  **Continue anyway** or **Cancel**.
+* **This event inspects robots in Green Light**: *FIRST* Green Light asks a volunteer to confirm before it adds a team
+  that has not passed inspection to a practice match as a substitute. The Event Manager flags the team in the
+  lineup.
 
 **Queueing** has **Queuers use Green Light to call teams to matches**, as in Event setup, and **Max time from pit to
 field (minutes)**, from 0 to 30, 3 to begin with. Teams are called this long plus two match cycles before their match.
@@ -85,6 +87,76 @@ Volunteer Access
  See :ref:`Turning On FIRST Green Light and Access <greenlight-access>`. The Scorekeeper issues the
  first Event Admin link in Event Manager.
 
+.. _greenlight-webhooks:
+
+Chat Notifications (Webhooks)
+-----------------------------
+
+*FIRST* Green Light can post some notices to a Slack, Discord or Teams channel through a webhook. These posts are
+separate from the :ref:`notifications on a phone <greenlight-phone-notifications>`, which go to a person's device.
+
+Set the webhooks on the **Notifications** page, under **Settings**. The page has up to two cards. Each role sees only
+the cards it can set.
+
+.. list-table::
+   :header-rows: 1
+   :widths: 30 45 25
+
+   * - Card
+     - Posts
+     - Set by
+   * - **CSA and FTAA notifications**
+     - Issues for the CSA, and calls for a CSA or the FTAA
+     - CSA, FTA, FTAA, Event Admin
+   * - **Inspector notifications**
+     - Issues for the robot inspectors and the LRI, reinspection requests, flagged checklist items, and calls for the
+       LRI or a robot inspector
+     - Inspection Manager, LRI, Event Admin
+
+To start posting, enter the webhook URL under **Slack, Discord or Teams webhook URL** and select **Save**. The card
+then shows **Posting to** and the URL with part of it hidden. Select **Remove** to stop posting.
+
+The FTA and CSA can share one channel. Point the **CSA and FTAA notifications** webhook at it. A call for the FTAA
+from **Field call** posts to this webhook.
+
+Each card has a **Post to this webhook** list with one checkbox for each kind of notice. All are on to begin with. A
+change takes effect right away. Turning one off stops only the post. People still get the notice in *FIRST* Green
+Light.
+
+.. list-table::
+   :header-rows: 1
+   :widths: 40 60
+
+   * - **CSA and FTAA notifications** checkbox
+     - Posts when
+   * - **Issues for the CSA**
+     - Someone sends an issue to the CSA.
+   * - **Calls for a CSA at the field**
+     - The FTA or FTAA uses **Field call** and chooses **CSA**.
+   * - **Calls for the FTAA at the field**
+     - The FTA or FTAA uses **Field call** and chooses **FTAA**.
+
+.. list-table::
+   :header-rows: 1
+   :widths: 40 60
+
+   * - **Inspector notifications** checkbox
+     - Posts when
+   * - **Issues for the robot inspectors**
+     - Someone sends an issue to the robot inspectors.
+   * - **Issues for the LRI**
+     - Someone sends an issue to the LRI.
+   * - **Reinspection requests from teams**
+     - Someone requests a reinspection because a team modified its robot.
+   * - **Pre-playoff reinspection requests**
+     - Someone requests a pre-playoff reinspection.
+   * - **Checklist items flagged for the LRI**
+     - An inspector flags a checklist item for the LRI.
+   * - **Calls for the LRI at the field**
+     - The FTA or FTAA uses **Field call** and chooses **LRI**.
+   * - **Calls for a robot inspector at the field**
+     - The FTA or FTAA uses **Field call** and chooses **Robot inspector**.
+
 Pit Maps
 --------
 
@@ -94,8 +166,8 @@ so it is ready when *FIRST* Green Light opens.
 
 The toolbar has **Undo**, **Redo**, zoom, **Add**, **Remove**, **Map** and **Save**.
 
-* **Floor**, under **Map**, sets the size of the floor and the units. The map's name is fixed once created.
-  **Print** and **Delete map** are under **Map** too.
+* **Floor**, under **Map**, sets the size of the floor and the units. **Rename**, **Print** and **Delete map** are
+  under **Map** too. A new name is saved with the map, when you select **Save**.
 * **Add** places a pit, a label, an area (pit administration, first aid, inspection, practice field, test area),
   an obstruction (such as bleachers), a line or a marker (door, load-in, power). Select the floor to place it. Drag the empty floor to
   pan. Press and hold a shape, or right-click it, for its menu. The side panel sets address, size and color. The grid

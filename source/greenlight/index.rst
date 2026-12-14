@@ -22,9 +22,9 @@ The Scorekeeper chooses how much of *FIRST* Green Light each event uses, in :ref
 * **All volunteer roles**: everything in this section.
 * **FTA and FTAA only**: besides the Event Admin, who sets the event up and issues links, only the FTA and FTAA sign
   in. They have the **Current Match**, **Issues**, **Schedule** and
-  **Volunteer access** pages. They can call a CSA to the field or send an issue to the CSA. CSAs are told through the
-  CSA Slack channel, which the FTA sets up. Queuing, inspection, test areas, announcements and team notifications
-  are not used.
+  **Volunteer access** pages. They can call a CSA to the field or send an issue to the CSA. CSAs are told through a
+  chat webhook, which the FTA sets up. See :ref:`Chat Notifications (Webhooks) <greenlight-webhooks>`. Queuing,
+  inspection, test areas, announcements and team notifications are not used.
 * **Not used at this event**: nobody signs in.
 
 
@@ -53,7 +53,7 @@ Each user has one role.
      - Current Match (FTA); Schedule (FTAA)
    * - Inspection Manager
      - Everything an Inspector does, plus the inspection status board, the inspection log, pre-playoff
-       reinspections, issues raised to the LRI, flagged items, event settings, the Inspector and CSA Slack channels,
+       reinspections, issues raised to the LRI, flagged items, event settings, the Inspector notifications webhook,
        and granting access to Inspectors.
      - Inspection
    * - Lead Queuer

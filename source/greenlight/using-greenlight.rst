@@ -83,9 +83,13 @@ Schedule
     now in play.
 
 Teams
-    A searchable list of every team, with pit number and **Checked in** and **Inspected** marks. Select a team for
-    its location, rookie status, last and next match, and inspection status. Roles that work issues also see the
-    team's issues there, and the inspection roles see its reinspections. See
+    A searchable list of every team, with its pit and an **Inspected** mark. A **Not checked in** chip marks a team
+    that has not checked in. Roles that can read issues also see an **N open** chip, which counts the open issues
+    they can read. Select a team for its location, rookie status, last and next match, and inspection status.
+
+    Under **Issues and notes**, the team's page lists its issues and notes, with **Open** and **All** to filter them.
+    **Add team issue** is in the heading, and a link opens the team on the Issues page. The inspection roles also see
+    a **Reinspections** section, which opens by itself while a reinspection is waiting. See
     :ref:`Issues and Notes <greenlight-issue-management>`.
 
 Pit map
@@ -194,6 +198,9 @@ can read them, mark one read, or **Mark all read**. Select a notification to ope
 While *FIRST* Green Light is open, the same notification also appears as a notice across the top of the page for everyone it
 is addressed to. The notice fades after a few seconds.
 
+Some roles can also have notices posted to a chat channel. That is separate from the bell and from phone
+notifications. See :ref:`Chat Notifications (Webhooks) <greenlight-webhooks>`.
+
 Notices without a bell entry
     A robot inspector who has a team's checklist open is told when that team is queued for a practice match.
     A save that failed also shows a notice.
@@ -299,9 +306,9 @@ What Creates a Notification
      - Lead Queuer, Queuer
    * - Issue raised
      - Someone files an issue for a team with **Add team issue**, or uses **Ask a CSA** on a
-       checklist item. Pit Administration, the FTA, FTAA and the inspection roles can file them. A reinspection request sends
-       **Reinspection requested** instead.
-     - The group the issue is for: robot inspector issues go to the Robot Inspectors, Inspection Manager and LRI; LRI
+       checklist item. Pit Administration, the FTA, FTAA, CSA, Scorekeeper and the inspection roles can file them. A
+       reinspection request sends **Reinspection requested** instead.
+     - The group the issue is for: robot inspector issues go to the Robot Inspectors and LRI; LRI
        issues to the LRI; CSA issues to the CSA
    * - Reinspection requested
      - Someone files a **Reinspection (robot modified)** issue, or uses **Request reinspection** on the team's
