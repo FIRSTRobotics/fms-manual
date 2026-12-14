@@ -55,7 +55,8 @@ How each role works
      - Field network
      - Their own field
 
-The role guides each end with a **Multi-division events** section that describes what changes for that role.
+The role guides each end with a **Multi-division events** section that describes what changes for that role. Test
+areas are described below.
 
 Locations
 ---------
@@ -82,6 +83,27 @@ division's own page, with the division named at the top. Changes made there go t
 Notifications from a division are labelled with its name, and a pooled volunteer receives only those for the
 divisions in their scope. An announcement posted to several divisions arrives as one notification, not one per
 division.
+
+.. _greenlight-multi-division-test-areas:
+
+Test areas
+----------
+
+At a multi-division event, the divisions in a pit area share one set of test
+areas, so the test areas live on the aggregator rather than on any division. A division has no test areas of its
+own.
+
+* The Test Area Manager signs in on the aggregator with a link from the aggregator's Event Admin, and opens on
+  **Manage Test Areas**. **Test Areas** in the menu shows the board.
+* Each session has a **scope**, one pit area or **All divisions**, set by the Event Admin. You see and run only the
+  areas for your scope.
+* Each area has a **Serves** setting: the location whose divisions share it, or **Every location** for an event
+  with one set of test areas. Only those divisions' teams see the area.
+* Running the queue works as at a single-field event. Teams from every division in the area's location wait in one
+  line.
+* Teams still join from the cloud test-area page.
+
+There are no test areas at finals.
 
 Finals
 ------

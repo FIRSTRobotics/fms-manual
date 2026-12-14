@@ -51,18 +51,6 @@ full-screen 1920x1080 window and says so when the window is smaller.
 Multi-division events
 ---------------------
 
-At a :ref:`multi-division event <greenlight-multi-division>`, the divisions in a pit area share one set of test
-areas, so the test areas live on the aggregator rather than on any division. A division has no test areas of its
-own.
-
-* The Test Area Manager signs in on the aggregator with a link from the aggregator's Event Admin, and opens on
-  **Manage Test Areas**. **Test Areas** in the menu shows the board.
-* Each session has a **scope**, one pit area or **All divisions**, set by the Event Admin. You see and run only the
-  areas for your scope.
-* Each area has a **Serves** setting: the location whose divisions share it, or **Every location** for an event
-  with one set of test areas. Only those divisions' teams see the area.
-* Running the queue works as at a single-field event. Teams from every division in the area's location wait in one
-  line.
-* Teams still join from the cloud test-area page. 
-
-There are no test areas at finals.
+.. note::
+   At a multi-division event the test areas are shared by the divisions and run on the aggregator, and there are no
+   test areas at finals. See :ref:`Test areas <greenlight-multi-division-test-areas>` in Multi-Division Events.
