@@ -67,7 +67,9 @@ uses only these rules, not the full STE standard or its dictionary.
 ## Structure and headings
 
 - Put each page's main heading at the top, underlined with `=`, and sections with `-`. Use `~` for a third level.
-- Page titles use Title Case. Section headings use sentence case.
+- Use Title Case for every heading. Capitalize each word except "a", "an", "the", short conjunctions such as
+  "and" and "or", and short prepositions such as "to", "of" and "with", unless the word comes first or last.
+  Capitalize both parts of a hyphenated word: **Multi-Division Events**.
 - Start a page with a sentence or two on what it covers and who it's for.
 - Give each page and each section that other pages link to a label, in the form `.. _area-topic:`, for example
   `.. _greenlight-event-settings:`. Link with `:ref:`, not a file path.

@@ -6,7 +6,7 @@ Deployment Guide
 This guide is for the person who sets up and runs the aggregator, who is the aggregator's Event Admin. Each
 division's Scorekeeper has one step to do, :ref:`pairing <greenlight-md-pair>`.
 
-What you need
+What You Need
 -------------
 
 * **An aggregator machine.** It must not be one of the divisions' FMS servers. It runs SQL Express and the
@@ -33,7 +33,7 @@ Every truck uses the same field addresses, so the backbone gives each server a s
 On each division's FMS server, set the firewall on the backbone interface to allow inbound traffic only from the
 aggregator's address. Allow it only to the *FIRST* Green Light port (5010 unless configured otherwise).
 
-Hostname and certificate
+Hostname and Certificate
 ------------------------
 
 Volunteers' browsers need HTTPS: *FIRST* Green Light's session cookie and its offline support do not work over plain HTTP.
@@ -79,7 +79,7 @@ Volunteer WLAN
     5. Restart the *FIRST* Green Light service. Browse to the front door from a phone on the WLAN. The browser shows
        the page as secure, with no certificate warning.
 
-Set up the aggregator
+Set Up the Aggregator
 ---------------------
 
 1. Install SQL Express and the *FIRST* Green Light web host on the aggregator, from the same build as the divisions.
@@ -116,7 +116,7 @@ The aggregator's Event Admin finds the pages below under **Settings**: **Members
 
 .. _greenlight-md-pair:
 
-Pair the divisions
+Pair the Divisions
 ------------------
 
 Each division, and the finals event, is a **member**. Pairing a member gives the aggregator a key for that
@@ -147,7 +147,7 @@ Event Manager refuses to pair when:
 After pairing, the Green Light tab says which backbone address the division uses and the front door volunteers use. The
 member appears as **Reachable** on the aggregator's **Members** page within a minute.
 
-Member status
+Member Status
 ~~~~~~~~~~~~~
 
 Each member on the **Members** page shows its status, backbone address, event, build and when it was last seen.
@@ -167,7 +167,7 @@ checked yet**. A member that needs attention is framed in amber, with the reason
 **New pairing code** replaces a member's code, and the member loses pooled access until it is paired again.
 **Unpair**, on either side, stops the aggregator routing volunteers to that member. Both ask for confirmation.
 
-The same championship
+The Same Championship
 ~~~~~~~~~~~~~~~~~~~~~
 
 Each championship division reports which championship it belongs to. The first one to report sets the
@@ -175,7 +175,7 @@ championship for the aggregator. The **Members** page shows it at the top. The a
 different championship. This catches a pairing code scanned at a neighboring event or reused from an earlier one.
 **Reset championship** forgets it, and the next division to answer sets it again.
 
-Define the locations
+Define the Locations
 --------------------
 
 On the **Locations** page, add a location for each pit area and tick the divisions in it, then **Save divisions**.
@@ -183,10 +183,10 @@ An event with one pit area for every division needs no locations: **All division
 
 A location that a session or a test area still uses cannot be deleted. The page lists what to re-scope first.
 
-Issue access
+Issue Access
 ------------
 
-Pooled roles
+Pooled Roles
 ~~~~~~~~~~~~
 
 The aggregator's Event Admin issues pooled links on the **Pooled access** page. Choose the role, and for Pit
@@ -200,14 +200,14 @@ The **Pooled sessions** page lists everyone signed in through a pooled link. For
 Manager, you can change the **Scope** to move the session to another location at once, with no rescan. **Revoke** signs a
 device out.
 
-Division roles
+Division Roles
 ~~~~~~~~~~~~~~
 
 Each division's Scorekeeper issues the per-division links on the Green Light tab as usual (see
 :ref:`Issuing Access <greenlight-access>`). On a paired division those links point at the front door, except the
 FTA and FTAA links, which still use the field address.
 
-Shared test areas
+Shared Test Areas
 -----------------
 
 Test areas are created on the aggregator, on its **Manage Test Areas** page. Set **Serves** on each area to the
@@ -227,7 +227,7 @@ Upgrading
 Pooled views need every member on the same build as the aggregator. Upgrade the aggregator and every truck in the
 same window, between event days. The order does not matter, and members rejoin on their own when the builds match.
 
-When something fails
+When Something Fails
 --------------------
 
 .. list-table::
@@ -247,7 +247,7 @@ When something fails
    * - A member on a different build
      - Left out of pooled views and the shared test areas until the builds match.
 
-Spare aggregator
+Spare Aggregator
 ~~~~~~~~~~~~~~~~
 
 Keep a second machine with the same build, addressing and front-door configuration, powered off so that two

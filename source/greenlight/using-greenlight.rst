@@ -5,7 +5,7 @@ Using *FIRST* Green Light
 
 These pages are common to every role.
 
-The header
+The Header
 ----------
 
 The bar across the top shows the volunteer's display name and role (on a phone, only the role). It also shows a bug
@@ -14,7 +14,7 @@ and access level, with **Log out**.
 
 .. note::
    At a multi-division event, a volunteer who signs in on the aggregator has a different header, showing their
-   scope and each division in it. See :ref:`What pooled volunteers see <greenlight-multi-division-pooled>`.
+   scope and each division in it. See :ref:`What Pooled Volunteers See <greenlight-multi-division-pooled>`.
 
 The bug icon opens **Report a bug or request a feature**. Choose **Bug** or **Feature request**, describe it, and
 select **Send**. The form fills in the page you were on. You can add your email, and a screenshot of the page.
@@ -44,7 +44,7 @@ The **Language** setting at the bottom of the menu switches between English and 
    :align: center
    :alt: The *FIRST* Green Light header and menu as seen by a Lead Queuer
 
-Shared pages
+Shared Pages
 ------------
 
 The **Event** menu contains:
@@ -117,7 +117,7 @@ Notices without a bell entry
 
 .. _greenlight-phone-notifications:
 
-Notifications on this device
+Notifications on This Device
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 A volunteer can also get notifications on their phone or tablet when *FIRST* Green Light is closed or the screen is
@@ -175,7 +175,7 @@ If notifications do not arrive
 
 .. _greenlight-notification-events:
 
-What creates a notification
+What Creates a Notification
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 .. list-table::
@@ -253,7 +253,7 @@ Each issue, reinspection and field call makes its own notification, so sending t
 
 .. _greenlight-notification-roles:
 
-What each role receives
+What Each Role Receives
 ~~~~~~~~~~~~~~~~~~~~~~~
 
 Every role receives the three notifications addressed to everyone: **Announcement**, **Volunteer announcement** and

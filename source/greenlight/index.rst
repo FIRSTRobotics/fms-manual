@@ -14,7 +14,7 @@ page.
 
 .. _greenlight-mode:
 
-How the event uses *FIRST* Green Light
+How the Event Uses *FIRST* Green Light
 --------------------------------------
 
 The Scorekeeper chooses how much of *FIRST* Green Light each event uses, in :ref:`Settings, Green Light <greenlight-access>`:

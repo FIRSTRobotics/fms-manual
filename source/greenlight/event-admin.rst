@@ -3,7 +3,7 @@
 Event Admin
 ===========
 
-Event setup
+Event Setup
 -----------
 
 When the Event Admin signs in to an event that still needs setup, *FIRST* Green Light opens **Event setup**. It keeps
@@ -20,7 +20,7 @@ At an event that uses :ref:`all volunteer roles <greenlight-mode>`, there are th
    near and when to report. Without it, teams are told how many minutes until their match starts.
 3. **Check-in and inspection**: clear **This event checks teams in through Green Light** or **This event inspects
    robots in *FIRST* Green Light** if the event does that without *FIRST* Green Light. Both are on to begin with. See
-   :ref:`Event settings <greenlight-event-settings>`.
+   :ref:`Event Settings <greenlight-event-settings>`.
 
 At an event that uses *FIRST* Green Light for the FTA and FTAA only, there is one step: the **CSA notifications** webhook,
 where issues for the CSA and calls for a CSA are posted. It is optional. Select **Skip** if the event has no channel
@@ -33,7 +33,7 @@ board shows *Event setup in progress*. During setup the Event Admin's menu offer
 
 .. _greenlight-event-settings:
 
-Event settings
+Event Settings
 --------------
 
 **Event settings**, under **Settings**, holds the choices made in Event setup, and can be changed at any time. The
@@ -56,14 +56,14 @@ field (minutes)**, from 0 to 30, 3 to begin with. Teams are called this long plu
 At an event that uses *FIRST* Green Light for the FTA and FTAA only, the page has only the pit to field time, and says that
 *FIRST* Green Light does not check teams in or inspect robots there.
 
-Volunteer access
+Volunteer Access
 ----------------
 
 **Volunteer access**, under **Settings**, issues the links that bring volunteers in, and revokes links and sessions.
 It is also available to the FTA and FTAA. See :ref:`Issuing Access <greenlight-access>`. The Scorekeeper issues the
 first Event Admin link in FMS, and the Event Admin issues everything else here.
 
-Pit maps
+Pit Maps
 --------
 
 The Event Admin makes the event's pit map with **New map** on the Pit map page, and changes it with **Edit**. An
@@ -100,7 +100,7 @@ If two people edit the same map, the second to save is told that someone else sa
 They lose their unsaved changes.
 
 
-View as another role
+View as Another Role
 --------------------
 
 An Event Admin can test what another volunteer sees. Choose a role under **View as** at the bottom of the menu, then
@@ -110,7 +110,7 @@ Admin** ends it.
 
 .. _greenlight-event-admin-multi-division:
 
-Multi-division events
+Multi-Division Events
 ---------------------
 
 .. note::

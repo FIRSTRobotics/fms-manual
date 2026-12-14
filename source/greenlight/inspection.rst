@@ -74,18 +74,18 @@ and LRI have additional pages to review the whole event.
 
 
 
-Before inspections can start
+Before Inspections Can Start
 ----------------------------
 
 Weights and dimensions are recorded in the event's **unit system** (imperial or metric). The Event Admin chooses it
-in :ref:`Event setup <greenlight-event-admin>`. Event setup is finished before any other volunteer can use
+in :ref:`Event Setup <greenlight-event-admin>`. Event setup is finished before any other volunteer can use
 *FIRST* Green Light, so inspectors find it already set. Until the first weight or dimension is recorded, it can be
-changed under :ref:`Event settings <greenlight-event-settings>`.
+changed under :ref:`Event Settings <greenlight-event-settings>`.
 
 When the event :ref:`checks teams in through *FIRST* Green Light <greenlight-event-settings>`, a team has to be checked in
 before its inspection can be completed.
 
-The Inspection page
+The Inspection Page
 -------------------
 
 The Inspection page has three tabs, each with a count of the work waiting in it:
@@ -131,7 +131,7 @@ picked out, so an inspector can find the robot.
    :align: center
    :alt: The Inspection page as seen by the Inspection Manager
 
-Working with a team (all three roles)
+Working with a Team (All Three Roles)
 -------------------------------------
 
 Select a team to open its inspection page. The card at the top shows the state, the pit, the inspector, when the
@@ -214,7 +214,7 @@ Notes
     Robot Inspectors, the Inspection Manager and the LRI can read and write notes about a team, on the **Issues** page
     and on the team's page. Their notes are shared with the technical roles.
 
-The robot inspection checklist
+The Robot Inspection Checklist
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 The checklist shows the inspection items in sections, with how many items are left in total and in each section.
@@ -277,7 +277,7 @@ Besides the notifications addressed to everyone, the inspection roles receive:
 
 The Inspection Manager does not receive **Reinspection requested** or the notifications meant only for the LRI. New
 reinspections and LRI issues still show on the Reinspections tab and the Issues page. See
-:ref:`What each role receives <greenlight-notification-roles>`.
+:ref:`What Each Role Receives <greenlight-notification-roles>`.
 
 
 
@@ -323,7 +323,7 @@ Settings
     Posting is a courtesy on top of the notice in *FIRST* Green Light. If the venue has no internet the request is still
     made and the notice still appears; only the Slack post is missed.
 
-LRI only
+LRI Only
 --------
 
 Inspectors
@@ -350,7 +350,7 @@ Status map
 
 .. _greenlight-inspection-status-board:
 
-Inspection status board
+Inspection Status Board
 -----------------------
 
 The inspection status board is a page for a wall display or monitor in the inspection area. It does not require
@@ -380,7 +380,7 @@ notes. If the server cannot be reached, it shows **Disconnected** and keeps the 
 
 .. _greenlight-inspection-multi-division:
 
-Multi-division events
+Multi-Division Events
 ---------------------
 
 .. note::

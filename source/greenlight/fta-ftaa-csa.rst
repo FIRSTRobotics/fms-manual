@@ -55,7 +55,7 @@ each one means.
 
 .. _greenlight-field-call:
 
-Calling someone to the field
+Calling Someone to the Field
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 The FTA and FTAA use **Field call**, on Current Match, the Issues page, the Teams page and a team's page, to ask a
@@ -80,9 +80,9 @@ Inspectors, Inspection Manager and LRI; the LRI to the LRI; a CSA to the CSA. It
 for a robot inspector: Pit 12", where the reason follows the colon and is left out when none was given. If the request
 has no name, it reads "An FTA".
 
-To see which notifications go to which roles, see :ref:`What each role receives <greenlight-notification-roles>`.
+To see which notifications go to which roles, see :ref:`What Each Role Receives <greenlight-notification-roles>`.
 
-Other FTA and FTAA pages
+Other FTA and FTAA Pages
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
 * **Volunteer access**, under **Settings**, issues access links for every role except Event Admin, and revokes links
@@ -94,13 +94,13 @@ Other FTA and FTAA pages
 
 .. _greenlight-fta-ftaa-csa-multi-division:
 
-Multi-division events
+Multi-Division Events
 ---------------------
 
 .. note::
    This section covers what changes for the FTA, FTAA and CSA at a multi-division event. For how such an event is
    organized, see :ref:`Multi-Division Events <greenlight-multi-division>`. For what pooled volunteers see, see
-   :ref:`What pooled volunteers see <greenlight-multi-division-pooled>`.
+   :ref:`What Pooled Volunteers See <greenlight-multi-division-pooled>`.
 
 At a multi-division event, the FTA and FTAA and the CSA work differently.
 

@@ -7,7 +7,7 @@ A test area is a place where teams wait their turn to verify robot operation wit
 an open layout and sometimes a real field set up for practice. The Test Area Manager
 runs the queue for each area from **Manage Test Areas** in the menu.  Every volunteer can see test area status on **Test Areas** under the Event menu.
 
-Setting up an area
+Setting Up an Area
 ------------------
 
 * **Add area** creates an area with a name, the number of slots, minutes per turn, and an admission mode. The mode is
@@ -28,7 +28,7 @@ Outside its hours an area shows as *Not open yet*, *Closed for the day* or *No h
 The system makes no effort to prevent teams from joining the queue when it's unlikely there will be time
 for them to test.
 
-Running the queue
+Running the Queue
 -----------------
 
 * **Add team** puts a team in the queue.
@@ -42,16 +42,16 @@ on each row wrap onto more lines rather than running off the screen.
 Teams that have signed up for test area notifications get a notification when their estimated turn is within 20
 minutes.
 
-Status page
+Status Page
 -----------
 
 You can show the **Test Area Status** page, which needs no sign-in, on a screen near the area. It lists
 who is up next and shows when the server cannot be reached. The *FIRST* Green Light sign-in pages link to it. It needs a
 full-screen 1920x1080 window and says so when the window is smaller.
 
-Multi-division events
+Multi-Division Events
 ---------------------
 
 .. note::
    At a multi-division event the test areas are shared by the divisions and run on the aggregator, and there are no
-   test areas at finals. See :ref:`Test areas <greenlight-multi-division-test-areas>` in Multi-Division Events.
+   test areas at finals. See :ref:`Test Areas <greenlight-multi-division-test-areas>` in Multi-Division Events.

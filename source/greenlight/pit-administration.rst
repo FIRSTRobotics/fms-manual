@@ -9,7 +9,7 @@ menu. Announcements for volunteers are posted by the :ref:`Volunteer Coordinator
 
 Pit admin can also file issues for a team that needs technical help.
 
-Team check-in
+Team Check-In
 -------------
 
 The **Team check-in** page lists every team with its pit and a button showing **Checked in** or **Not checked in**.
@@ -17,12 +17,12 @@ Select the button as each team arrives. Select it again to undo. The heading cou
 and **Check in all** checks in every team at once.
 
 A team that is not checked in cannot complete its inspection, and by default cannot be marked present in the queue.
-The Event Admin can turn off the queue requirement in :ref:`Event settings <greenlight-event-admin>`.
+The Event Admin can turn off the queue requirement in :ref:`Event Settings <greenlight-event-admin>`.
 
 When teams join or leave the event, Pit Administration gets a notification with the teams' numbers, and any new team left
 without a free pit. The notification opens the pit map.
 
-Filing an issue for a team
+Filing an Issue for a Team
 --------------------------
 
 Pit Administration can file an issue for a team that asks for help. Select **Add team issue** (on the **Teams** page,
@@ -43,7 +43,7 @@ team that wants to start its inspection to the inspection table. Pit Administrat
 issues it files. A team that wants to know where its request stands asks at the inspection table. See
 :ref:`Issues and Notes <greenlight-issue-management>`.
 
-Posting announcements
+Posting Announcements
 ---------------------
 
 .. image:: images/announcements.png
@@ -64,7 +64,7 @@ Scheduled announcements must be in the future, on an event day, between 6:00 AM 
     Posting creates an **Announcement** notification for every volunteer, whatever their role. A scheduled
     announcement creates it when it is released, not when it is saved. Editing, cancelling and withdrawing do not
     create a notification, and withdrawing does not remove one already sent. See
-    :ref:`What creates a notification <greenlight-notification-events>`.
+    :ref:`What Creates a Notification <greenlight-notification-events>`.
 
 Managing
 --------
@@ -79,7 +79,7 @@ announcing**, and the next one due is highlighted.
 Posted team announcements are shown on the event Pit Display and sent to teams that have signed up for
 notifications.
 
-Holding an announcement for manual release
+Holding an Announcement for Manual Release
 ------------------------------------------
 
 Hold an announcement that someone reads over the PA, so it does not reach teams before it is read. If you tick
@@ -102,13 +102,13 @@ Release it, move it to a later time, or cancel it. The posted list shows a late 
 
 .. _greenlight-pit-administration-multi-division:
 
-Multi-division events
+Multi-Division Events
 ---------------------
 
 .. note::
    This section covers what changes for Pit Administration at a multi-division event. For how such an event is
    organized, see :ref:`Multi-Division Events <greenlight-multi-division>`. For what pooled volunteers see, see
-   :ref:`What pooled volunteers see <greenlight-multi-division-pooled>`.
+   :ref:`What Pooled Volunteers See <greenlight-multi-division-pooled>`.
 
 At a multi-division event, Pit Administration signs in on the aggregator with a
 link from the aggregator's Event Admin. Each session has a **scope**: one pit area, such as *Hall A*, or **All
@@ -120,14 +120,14 @@ page and they keep working without a rescan.
 
 The menu has **Home**, which is team check-in, and **Announcements**.
 
-Combined check-in
+Combined Check-In
 ~~~~~~~~~~~~~~~~~
 
 The check-in list combines every division in the scope, with a **Division** column. Each check-in goes to the
 team's own division. Select a team number to open the team's page in its division, where **Add team issue** works as at a single-field
 event.
 
-Announcements to several divisions
+Announcements to Several Divisions
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 The **New announcement** form adds **Post to these divisions**: tick each division that should get it. When you post to

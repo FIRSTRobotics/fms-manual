@@ -34,7 +34,7 @@ the **Alliance Selection** page to check in alliance representatives.
 
 A Lead Queuer's access link works once, so it identifies one person. Queuer links can be shared by the whole crew.
 
-New user
+New User
 --------
 
 The Lead Queuer's menu has a **New user** entry, under **Event**. It shows a QR code that signs a new volunteer in as a Queuer.
@@ -51,7 +51,7 @@ a new one. After access has closed, the page says so and shows no code.
     Show the code only to the people who should join. Anyone who sees it can join as a Queuer until access ends. If
     it ends up somewhere it should not be, ask the Event Admin to revoke it.
 
-The Queue page
+The Queue Page
 --------------
 
 The page title names the tournament level, for example *Queue - Qualification*. Under it are the schedule pace
@@ -73,7 +73,7 @@ Each match is a card. The strip across the top of the card shows the scheduled s
 Cards follow the estimated order, so a replay or a schedule change moves them. Scheduled breaks appear between matches
 with their start time, length or end time, and a **Robots can load** tag when that applies.
 
-Recording teams present
+Recording Teams Present
 -----------------------
 
 Each card shows the blue alliance teams on the left and the red alliance teams on the right. Tap a team to cycle it
@@ -90,7 +90,7 @@ team checks in at the event with Pit Administration.
 Both Lead Queuers and Queuers can record presence. Teams can be marked only while the match is **Queueing soon**
 or **Now queueing**. Before that, and after the match has prestarted, the team buttons are read-only.
 
-Practice matches
+Practice Matches
 ----------------
 
 At the practice level, you can change the lineup while a match is queueing. Press and hold a team to open a team
@@ -158,7 +158,7 @@ bell:
 
 **Schedule updated** opens the Schedule page; the others open the Queue page. Queuers also receive the
 notifications addressed to everyone, such as announcements and a posted practice or qualification schedule; see
-:ref:`What each role receives <greenlight-notification-roles>`.
+:ref:`What Each Role Receives <greenlight-notification-roles>`.
 
 Alliance Selection
 ------------------
@@ -178,24 +178,24 @@ teams were last called.
 
 .. _greenlight-queuer-multi-division:
 
-Multi-division events
+Multi-Division Events
 ---------------------
 
 .. note::
    This section covers what changes for queuing at a multi-division event. For how such an event is
    organized, see :ref:`Multi-Division Events <greenlight-multi-division>`. For what pooled volunteers see, see
-   :ref:`What pooled volunteers see <greenlight-multi-division-pooled>`.
+   :ref:`What Pooled Volunteers See <greenlight-multi-division-pooled>`.
 
 A multi-division event queues in one of two ways, and can use both.
 
-A queuing team per field
+A Queuing Team per Field
 ~~~~~~~~~~~~~~~~~~~~~~~~
 
 The Lead Queuer and Queuers belong to one division and work as at a single-field event. Their links, and the Lead
 Queuer's **New user** code, point at the aggregator's front door, which passes them through to the division.
 Queue control, practice lineups, **Add practice match** and Alliance Selection stay with each division's Lead Queuer.
 
-Entrance queuers
+Entrance Queuers
 ~~~~~~~~~~~~~~~~
 
 An **entrance queuer** works an entrance that serves two or more fields. They sign in on the aggregator with a link
@@ -210,7 +210,7 @@ from the aggregator's Event Admin.
 Entrance queuers receive **Time to queue a match**, **Backup team** and **All teams queued** for their chosen fields,
 each labelled with the field. They cannot change lineups, add practice matches or work Alliance Selection.
 
-Queue display
+Queue Display
 ~~~~~~~~~~~~~
 
 The aggregator also serves a **Queue display** for a wall screen at the entrance. It needs no sign-in. Open

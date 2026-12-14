@@ -17,7 +17,7 @@ separate machine, the **aggregator**, gives the venue a single front door to *FI
 Each division keeps its own data: inspections, issues and notes, check-in, queuing and announcements. The one
 exception is test areas, which the divisions share and the aggregator runs.
 
-How each role works
+How Each Role Works
 -------------------
 
 .. list-table::
@@ -76,7 +76,7 @@ Area Manager works with. A queuing entrance is not a location; an entrance queue
 
 .. _greenlight-multi-division-pooled:
 
-What pooled volunteers see
+What Pooled Volunteers See
 --------------------------
 
 A pooled volunteer's header shows their scope (a location, or **All divisions**) and whether the device is
@@ -97,7 +97,7 @@ division.
 
 .. _greenlight-multi-division-test-areas:
 
-Test areas
+Test Areas
 ----------
 
 At a multi-division event, the divisions in a pit area share one set of test

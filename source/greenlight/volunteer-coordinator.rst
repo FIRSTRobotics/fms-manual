@@ -15,18 +15,18 @@ Posting creates a **Volunteer announcement** notification for every volunteer, w
 announcement creates it when it is released, not when it is saved. Editing, cancelling and withdrawing do not create a
 notification, and withdrawing does not remove one already sent.
 
-See :ref:`What each role receives <greenlight-notification-roles>` for the notifications the Volunteer Coordinator
+See :ref:`What Each Role Receives <greenlight-notification-roles>` for the notifications the Volunteer Coordinator
 receives.
 
 .. _greenlight-volunteer-coordinator-multi-division:
 
-Multi-division events
+Multi-Division Events
 ---------------------
 
 .. note::
    This section covers what changes for the Volunteer Coordinator at a multi-division event. For how such an event is
    organized, see :ref:`Multi-Division Events <greenlight-multi-division>`. For what pooled volunteers see, see
-   :ref:`What pooled volunteers see <greenlight-multi-division-pooled>`.
+   :ref:`What Pooled Volunteers See <greenlight-multi-division-pooled>`.
 
 At a multi-division event, the Volunteer Coordinator covers the whole event and
 is never assigned to a division. They sign in on the aggregator with a link from the aggregator's Event Admin, and

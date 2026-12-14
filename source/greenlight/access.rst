@@ -10,7 +10,7 @@ The Scorekeeper controls how each event uses *FIRST* Green Light and issues the 
 The tab has two parts. **This event** applies to the active event and is set again for each event. **This server**
 applies to every event run on the server.
 
-How this event uses *FIRST* Green Light
+How This Event Uses *FIRST* Green Light
 ---------------------------------------
 
 Under **How this event uses Green Light**, choose one and select **Save mode**:
@@ -31,7 +31,7 @@ at once, and their links work again if you change the mode back. *FIRST* Green L
 Scheduled announcements that fall due when the event is not on **All volunteer roles** are discarded. Open practice
 is run by *FIRST* Green Light's Queuers, so the event wizard offers it only on **All volunteer roles**.
 
-Server address
+Server Address
 --------------
 
 The **Server address** box, under **This server**, holds the address that volunteer devices browse to. It is used to
@@ -41,7 +41,7 @@ old address.
 
 After you change the server address, reissue the access links.
 
-The first link
+The First Link
 --------------
 
 Under **First Event Admin** (or **First FTA**, when the event is on **FTA and FTAA only**), select **Create Event
@@ -53,7 +53,7 @@ brings in the other FTAs and FTAAs the same way, and sets up the CSA Slack chann
 
 Access closes at midnight after the event's last day, and no link can be issued after that.
 
-Issue other links
+Issue Other Links
 -----------------
 
 The Event Admin, FTA and FTAA issue the other links from *FIRST* Green Light, under **Settings**, **Volunteer access**. At a
@@ -73,7 +73,7 @@ After the Lead Queuer, Inspection Manager and LRI have signed in, each can open 
 See
 :ref:`Queuer <greenlight-queuer>` and :ref:`Inspection <greenlight-inspection>`.
 
-Printed access sheets
+Printed Access Sheets
 ---------------------
 
 The **Green Light Reports** group on the Event Manager :ref:`Reports <reports-reports>` screen prints QR pages to
@@ -94,7 +94,7 @@ can sign in in that role. Keep it with the person named on it. Do not post or ph
     Each device holds one role at a time. If a volunteer opens a new link on a device that is already signed in,
     the new role replaces the old one.
 
-What the volunteer sees
+What the Volunteer Sees
 -----------------------
 
 The link opens a **Join the event** page that names the role the link grants, so a volunteer handed the wrong
@@ -121,7 +121,7 @@ use *FIRST* Green Light, or only the FTA and FTAA use it, the page says so. The 
 and **Not authorized** pages also link to the Test Area Status and
 :ref:`Inspection Status <greenlight-inspection-status-board>` boards, which need no sign-in.
 
-Active links and sessions
+Active Links and Sessions
 -------------------------
 
 The **Volunteer access** page in *FIRST* Green Light lists **Links not yet used** (role, status and expiry). It also lists **Signed-in
@@ -133,7 +133,7 @@ than intended.
 
 .. _greenlight-access-multi-division:
 
-Multi-division events
+Multi-Division Events
 ---------------------
 
 .. note::
@@ -143,7 +143,7 @@ Multi-division events
 At a multi-division event, each division's Scorekeeper pairs the division's event
 with the aggregator one time, before it issues links. The aggregator's Event Admin supplies the pairing code. Under
 **Multi-division aggregator** on the Green Light tab, scan or paste the code and select **Pair with aggregator**.
-See :ref:`Pair the divisions <greenlight-md-pair>` for what is checked.
+See :ref:`Pair the Divisions <greenlight-md-pair>` for what is checked.
 
 After the event is paired:
 

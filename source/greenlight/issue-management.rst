@@ -6,7 +6,7 @@ Issues and Notes
 The FTA, FTAA, CSA, and inspection roles use the **Issues** page to manage issues and notes. All of them
 can add and change notes. Pit Administration can file issues but cannot read them.
 
-Issue or note?
+Issue or Note?
 --------------
 
 Issues and notes are both records about a team, a match or the event, and both are listed on the Issues page and on
@@ -25,7 +25,7 @@ File an issue when someone needs to act. Also file an issue when the problem bel
 though it was dealt with on the spot (**Record and close**). File a note for context that needs no follow-up. Whether a record is an
 issue or a note, and an issue's type, cannot be changed after it is filed.
 
-Filing an issue
+Filing an Issue
 ---------------
 
 **Add team issue** is on the Issues, Teams and team pages and on Current Match. It opens a form:
@@ -74,10 +74,10 @@ Who can file which types:
 * The Event Admin cannot file issues.
 
 Each issue sent to a group makes a notification for that group. See
-:ref:`What creates a notification <greenlight-notification-events>`. The FTA and FTAA can also
+:ref:`What Creates a Notification <greenlight-notification-events>`. The FTA and FTAA can also
 :ref:`call someone to the field <greenlight-field-call>`, which is a notice and not an issue.
 
-The Issues page
+The Issues Page
 ---------------
 
 The Issues page is one list of cards. Issues move through a workflow (**New**, **Active**, **Completed** or
@@ -100,7 +100,7 @@ Search
 **Group by** switches between tournament level and team. A worker of one group, such as the CSA, opens on that group's
 outstanding requests. **Export** downloads the list (FTA and FTAA only).
 
-Working an issue
+Working an Issue
 ----------------
 
 Select a card to open the issue. It shows the type, reason, who raised it, who it is assigned to, and its history.
@@ -131,7 +131,7 @@ note, one about the event itself rather than a team or match, which the CSA does
 
 FTAs can record private notes with the **Private note (FTA only)**.
 
-Multi-division events
+Multi-Division Events
 ---------------------
 
 .. note::

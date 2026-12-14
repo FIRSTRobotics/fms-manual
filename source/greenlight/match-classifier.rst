@@ -10,7 +10,7 @@ before it plays again.
 
 Tags are information. They are not issues until someone records one with **Add issue**.
 
-Where tags appear
+Where Tags Appear
 -----------------
 
 **Team badges.** Each station row on Current Match can carry badges under the team number. The badges come from that
@@ -27,7 +27,7 @@ Robot badges are listed first, most serious first. *Field moment* is always last
 **Field-wide notice.** When the classifier tagged the match before this one as a whole, a notice above the alliances
 reads *Field-wide, previous match:* followed by the tags. These point at the field, not at any team.
 
-Team tags
+Team Tags
 ---------
 
 .. list-table::
@@ -88,7 +88,7 @@ Team tags
    * - **Low voltage under load**
      - The robot's battery was below 9 V for more than 20% of the match.
 
-Field-wide tags
+Field-Wide Tags
 ---------------
 
 .. list-table::
@@ -109,7 +109,7 @@ Field-wide tags
    * - **Mass no-show**
      - Two or more teams that were assigned and not bypassed never connected at match start.
 
-When there are no tags
+When There Are No Tags
 ----------------------
 
 A team gets no tags from a match when it was bypassed in that match. It gets *Bypassed in last match* instead.
@@ -118,7 +118,7 @@ Most tags also need enough of the match to judge. When the log is too short, for
 only *Old driver station software* and *E-stopped in last match* can apply. When the robot never connected, the
 driver station tags can also apply.
 
-Other tags
+Other Tags
 ----------
 
 The classifier also records match context, such as several stations having brief dropouts at different times, or a
