@@ -59,7 +59,8 @@ The badges are information for the FTA, FTAA and CSAs. They are not issues until
 :ref:`Match Classifier Tags <greenlight-match-classifier>` for what each one means.
 
 **Team badges.** Each station row on Current Match can carry badges under the team number. The badges come from that
-team's own last match at the event.
+team's own last match at the event, which is not always the last match on the field. The row names that match after
+the badges, such as *From Q12*.
 
 * A badge with a warning triangle points at the robot or driver station.
 * A subdued badge with an info icon (*Field moment*) means the field, not the robot, was the likely cause.
@@ -79,7 +80,8 @@ When the team's last match also has a *Field moment* badge, the sheet adds the n
 anyone*. A badge that is information only has no button.
 
 **Field-wide notice.** When the classifier tagged the match before this one as a whole, a notice above the alliances
-reads *Field-wide, previous match:* followed by the tags. These point at the field, not at any team.
+reads *Field-wide, previous match:* followed by the tags and the match they came from, such as *From Qualification 11*.
+These point at the field, not at any team.
 
 .. _greenlight-field-monitor:
 
