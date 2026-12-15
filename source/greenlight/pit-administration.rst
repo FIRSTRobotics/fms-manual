@@ -4,7 +4,8 @@ Pit Administration
 ==================
 
 The Pit Administration role checks teams in at the event from **Team check-in**, and posts announcements to teams
-from the **Announcements** page. Announcements for volunteers are posted by the :ref:`Volunteer Coordinator <greenlight-volunteer-coordinator>`.
+from the **Announcements** page. The FTA can also post and manage announcements to teams on the same page.
+Announcements for volunteers are posted by the :ref:`Volunteer Coordinator <greenlight-volunteer-coordinator>`.
 
 Pit Administration can file issues for a team that needs technical help.
 
@@ -16,11 +17,12 @@ Select the button as each team arrives. Select it again to undo. The heading cou
 and **Check in all** checks in every team at once.
 
 When a volunteer completes the inspection of a team that is not checked in, or marks it present in the queue,
-*FIRST* Green Light asks the volunteer to confirm. The Event Admin can turn this off in
+*FIRST* Green Light asks the volunteer to confirm. The Event Admin or FTA can turn this off in
 :ref:`Event Settings <greenlight-event-settings>`.
 
-When teams join or leave the event, Pit Administration gets a notification with the teams' numbers, and any new team left
-without a free pit. The notification opens the pit map so that it can be updated.
+When teams join or leave the event, Pit Administration gets a **Team list changed** notification with the teams' numbers.
+It opens the **Teams** page. If the event has a pit map, Pit Administration also gets a **Pit map needs updating**
+notification. It names any new team left without a free pit, and opens the pit map so that it can be updated.
 
 Filing an Issue for a Team
 --------------------------
@@ -94,7 +96,8 @@ release it early. When its time arrives:
 * It moves to a **Ready to announce** section at the top of the page. The section shows how long ago it was due, with
   **Release**, **Edit** and **Cancel announcement**.
 * Pit Administration gets a notice and a **Ready to announce** notification naming the announcement and its
-  scheduled time, which opens the Announcements page.
+  scheduled time, which opens the Announcements page. The FTA does not get it, even for an announcement the FTA
+  posted.
 * After five minutes it is marked **Overdue**, and one more notification, *Still waiting to be announced*, follows.
 
 When an announcement is due, you can no longer change the hold option.

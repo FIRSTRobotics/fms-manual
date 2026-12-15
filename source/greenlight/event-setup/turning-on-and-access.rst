@@ -78,9 +78,15 @@ The Event Admin, FTA and FTAA issue the other links from *FIRST* Green Light, un
 multi-division event the aggregator's Event Admin issues links for the pooled roles instead.
 
 1. Choose the **Role**.
-2. Select **Issue link**.
-3. Have the volunteer scan the QR code with their device. **Copy** copies the link instead. The link is shown only once.
+2. For a wired device, such as the FTA table or the Scorekeeper's station, tick **For a wired device on the field
+   network**.
+3. Select **Issue link**.
+4. Have the volunteer scan the QR code with their device. **Copy** copies the link instead. The link is shown only once.
    **Hide link** removes it.
+
+A wired device on the field network cannot reach the Volunteer network. The checkbox builds the link with the server's
+field-network address instead. It is off to begin with, so leave it off for phones and tablets. The checkbox appears
+only on the event's own server, not on an aggregator.
 
 The FTA and FTAA can issue every role except Event Admin. On **FTA and FTAA only**, they can issue only the FTA and
 FTAA roles.

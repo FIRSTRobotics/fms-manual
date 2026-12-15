@@ -54,8 +54,12 @@ and access level, with **Log out**.
 
 Below the bar, a row of readouts shows:
 
-* The match the field is on, such as Q12, and its state.
+* The match the field is on, such as Q12, and its state. The state is *Starts* and a time, *Queueing*,
+  *Prestarting*, *Prestarted*, *Ready to start*, *Running*, *Waiting for commit* or *Will be replayed*.
 * Whether the device is **Connected** to the field server
+
+Select the match to see who is in it. The FTA and FTAA go to **Current Match**. Everyone else goes to that match on
+the Schedule page. A test match has no link.
 
 If the connection drops, the readout changes to **Disconnected** and a **Some information may be out of date**
 warning appears. A page that fails to load shows what went wrong and a
@@ -129,7 +133,9 @@ Green Light update
     updated. The FTA and Event Admin are also notified when an update is ready, installed, rolled back or blocked.
 
 Posted Announcements
-    Announcements that have been sent to teams and to volunteers.
+    Announcements that have been sent to teams and to volunteers. **Priority announcements** are listed first, in
+    their own section. Pit Administration, the FTA and the Volunteer Coordinator do not have this page. Each one's own
+    announcements page lists and posts.
 
 New user
     For the Lead Queuer, Inspection Manager and LRI only: a QR code that brings in Queuers or Robot Inspectors. See
@@ -274,7 +280,7 @@ What Creates a Notification
      - Created when
      - Sent to
    * - Announcement
-     - Pit Administration posts an announcement to teams, or a scheduled one is released.
+     - Pit Administration or the FTA posts an announcement to teams, or a scheduled one is released.
      - Everyone
    * - Ready to announce
      - An announcement held for manual release reaches its scheduled time. It names the announcement and its time,
@@ -287,12 +293,17 @@ What Creates a Notification
    * - Schedule posted
      - The practice or qualification schedule is posted in Event Manager.
      - Everyone
-   * - Schedule updated
-     - The schedule is edited in Event Manager.
+   * - Queue changed
+     - A match that queues within the next hour is added, replayed or removed, or its queue time moves 10 minutes or
+       more since the last notice. One notification lists the changes at one level.
+     - Lead Queuer, Queuer
+   * - Match is now queueing soon
+     - *FIRST* Green Light moves a match to **Queueing soon** at its queue time, at an event whose queuers use Green
+       Light. This is automatic, once for each match, at the practice, qualification and playoff levels.
      - Lead Queuer, Queuer
    * - Time to queue a match
-     - A match reaches its queue time and is not already queueing. This is automatic, once for each match, at the
-       practice, qualification and playoff levels.
+     - A match reaches its queue time and is not already queueing, at an event whose queuers do not use Green Light.
+       This is automatic, once for each match, at the practice, qualification and playoff levels.
      - Lead Queuer, Queuer
    * - Backup team
      - The Scorekeeper brings a backup team into a playoff match at prestart.
@@ -320,7 +331,7 @@ What Creates a Notification
      - The one inspector who was working the team, whatever role they are signed in as
    * - Asked to come to the field: robot inspector
      - The FTA or FTAA uses **Field call** and chooses **Robot inspector**. The notification shows the reason, if one is given.
-     - Robot Inspector, Inspection Manager, LRI
+     - Robot Inspector, LRI
    * - Asked to come to the field: LRI
      - The FTA or FTAA uses **Field call** and chooses **LRI**.
      - LRI
@@ -333,10 +344,18 @@ What Creates a Notification
    * - Coming for your field call
      - Someone selects **I'm coming** on a field call. It names who is coming.
      - The FTA or FTAA who made the call
+   * - Team list changed
+     - Teams join or leave the event. It names them. This happens at every event, with or without a pit map.
+     - LRI, Inspection Manager, Pit Administration
    * - Pit map needs updating
      - Teams join or leave the event, and the event has a pit map. It names them, and any new team left without a
        free pit, and opens the pit map.
      - Event Admin, Pit Administration
+   * - Flagged for LRI
+     - A checklist item stays flagged for the LRI. The first notification comes when the oldest flag is 15 minutes old.
+       It gives the number of flags and the age of the oldest. It repeats every 30 minutes while the flags change, and
+       every 2 hours if they do not. It opens the flagged list.
+     - LRI
    * - Green Light update
      - An update is ready, installed, rolled back or blocked. It opens the Green Light update page.
      - FTA, Event Admin

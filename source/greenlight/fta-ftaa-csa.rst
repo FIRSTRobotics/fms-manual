@@ -30,14 +30,20 @@ Current Match
 
 FTAs and FTAAs use the Current Match page to log information about the match.
 
-The page opens on the current match. Each station shows its team, a
-count of that team's issues, and the first thing noted against it. A robot that was e-stopped in the match is
-marked. Use the arrows to step to the previous or next match, or **Current match** to return.
+The page opens on the match the field is on.
+
+Each station shows its team, the types of the team's open issues (up to three), and the first thing noted against it.
+Chips show the number of issues, such as **2 issues**, and the number of notes, such as **1 note**. A robot that was
+e-stopped in the match is marked.
+
+Use the arrows to step to the previous or next match. 
+Another button, named for the current match, such as **Q15**, returns to the field's match. 
 
 Select a station to open its team. The sheet lists the team's issues and notes, with **Resolve** or
 **Reopen** for one you track yourself, **Details** for one sent to a group, and **Close** where it applies. The
 sheet also has **Add issue**, which files an issue or note for the team against this match. It opens the form
-described in :ref:`Issues and Notes <greenlight-issue-management>`.
+described in :ref:`Issues and Notes <greenlight-issue-management>`. **Send to CSA**, next to it, opens a short form to
+create an issue for the CSA about the team in this match. 
 
 **Add match issue**, at the top of the page, files an issue or note about the whole match rather than one team. These
 are listed under **Match issues**. An issue or note about the event itself cannot be added on Current Match. Use **Add
@@ -60,6 +66,17 @@ team's own last match at the event.
 * A **First match** badge with a star marks a team that has not yet played a match without being bypassed.
 
 Robot badges are listed first, most serious first. *Field moment* is always last.
+
+**Recording a badge.** Select a station to see the team's badges under *From* and the match they came from, such as
+*From Q12, this team's last match*. Each row names the issue type the badge suggests and has one of these:
+
+* **Send to** and a group, such as **Send to CSA...**, opens the issue form filled in for the match the badge came
+  from. Select its **Send to** button to file it.
+* **File issue...** does the same when the badge does not point to one group. You choose the type.
+* *Sent to CSA*, *CSA working it* or *CSA resolved it* replaces the button after someone files the issue.
+
+When the team's last match also has a *Field moment* badge, the sheet adds the notice *check the field before sending
+anyone*. A badge that is information only has no button.
 
 **Field-wide notice.** When the classifier tagged the match before this one as a whole, a notice above the alliances
 reads *Field-wide, previous match:* followed by the tags. These point at the field, not at any team.
@@ -129,6 +146,10 @@ Other FTA and FTAA Pages
   and sessions. See :ref:`Turning On FIRST Green Light and Access <greenlight-access>`.
 * **Notifications**, under **Settings**, sets the webhook that posts CSA issues and calls for the CSA and FTAA to a
   chat channel. See :ref:`Chat Notifications (Webhooks) <greenlight-webhooks>`.
+* **Announcements**, for the FTA only, posts and manages announcements to teams. See
+  :ref:`Pit Administration <greenlight-pit-administration>`.
+* **Manage Test Areas** and **Event settings**, for the FTA only, work as described in
+  :ref:`Test Area Manager <greenlight-test-area-manager>` and :ref:`Event Settings <greenlight-event-settings>`.
 * **Export**, under **Event**, downloads the issues, notes and schedules. See
   :ref:`Export <greenlight-export>`.
 * **Green Light update**, under **Event**, for the FTA, shows whether an update is waiting. See

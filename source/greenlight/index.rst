@@ -49,7 +49,7 @@ Each user has one role.
    * - FTA, FTAA
      - Records issues and notes on the Current Match page, and files issues for robot inspectors, the LRI or a CSA.
        Issues volunteer access links (except Event Admin). Installs
-       *FIRST* Green Light updates.
+       *FIRST* Green Light updates. Changes event settings.
      - Current Match (FTA); Schedule (FTAA)
    * - Inspection Manager
      - Everything an Inspector does, plus the inspection status board, the inspection log, pre-playoff

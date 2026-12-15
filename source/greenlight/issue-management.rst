@@ -65,8 +65,11 @@ station's sheet has **Add issue**, which opens the same form for that team and m
    * - **Other**
      - None: you choose under **Send it to**
 
-Select **Send to** and the group, such as **Send to CSA**, to file it. The FTA and FTAA also have **Record and
-close**, for an issue that has already been dealt with. It needs a reason only for **Other**.
+Select **Send to** and the group, such as **Send to CSA**, to file it. The FTA, FTAA, CSA, Robot Inspectors,
+Inspection Manager and LRI also have **Record and close**, for an issue they have already dealt with, such as a radio
+the CSA fixed in the pit. It files the issue as closed and notifies nobody, and the issue shows who recorded it. It
+needs a reason only for **Other**, and is not offered for **Reinspection (robot modified)** or **Ask the LRI for help**. The Pit
+Administration does not have it.
 
 Who can file which types:
 
@@ -87,8 +90,9 @@ The Issues Page
 
 The Issues page is one list of cards. Issues move through a workflow (**New**, **Active**, **Completed** or
 **Dismissed**). Notes (see below) do not have a workflow. An issue filed against a match is listed under that match,
-and elsewhere carries a chip naming the match. Issues and notes with no match are under **Not in a match**. Use the
-filters at the top to narrow the list:
+and elsewhere carries a chip naming the match. Under a match, the issues sent to a group come first. **Match issues**
+follow, then notes about a team, each naming the team. Issues and notes with no match are under **Other notes**. Use
+the filters at the top to narrow the list:
 
 Show
     **Issues**, **Notes**, or **All**.
@@ -102,7 +106,7 @@ State
 Search
     A team number, team name or text.
 
-**Group by** switches between tournament level and team. A worker of one group, such as the CSA, opens on that group's
+**Group by** switches between **Match** and **Team**. A worker of one group, such as the CSA, opens on that group's
 outstanding requests.
 
 Working an Issue
@@ -117,6 +121,8 @@ The people who work that group's issues can add an optional note and then:
 * **Restore to New** a dismissed issue
 * **Take over** an active issue someone else started, or **Release** it, which puts it back to **New**
 * **Add note**, which adds the note to the issue's history without changing its state
+
+A note on an issue can hold up to 4000 characters and several lines.
 
 Robot Inspectors, the Inspection Manager and the LRI work the robot inspector group. The LRI and Inspection Manager
 work the LRI group. The CSA works the CSA group. The history records each hand-off.
@@ -134,8 +140,52 @@ team. To record a note, choose **Note** under **Record as**. A note, or an event
 connection is down shows *Not yet sent* and is sent when the connection returns. A team issue is not kept. See
 :ref:`When the Connection Drops <greenlight-offline>`.
 
-A note is visible to the FTA, FTAA, CSA, Robot Inspectors, Inspection Manager and LRI by default. The exception is an
-event note, one about the event itself rather than a team or match, which the CSA does not see.
+Who can see and file a note depends on what it is about, its type, and whether it is private:
+
+.. list-table::
+   :header-rows: 1
+   :widths: 40 12 18 10 20
+
+   * - Note
+     - FTA
+     - FTAA, Scorekeeper
+     - CSA
+     - Robot Inspector, Inspection Manager, LRI
+   * - About a team or a match
+     - Yes
+     - Yes
+     - Yes
+     - Yes
+   * - About the event itself
+     - Yes
+     - Yes
+     - No
+     - Yes
+   * - Type **Venue issue**
+     - Yes
+     - Yes
+     - No
+     - No
+   * - Type **Volunteer issue**
+     - Yes
+     - No
+     - No
+     - No
+   * - **Private note (FTA only)**
+     - Yes
+     - No
+     - No
+     - No
+
+A **Volunteer issue** note is always private to the FTA. The Event Admin, Pit Administration, Queuers, the Volunteer
+Coordinator and the Test Area Manager do not see or file notes. An Event Admin who uses **View as** sees and files
+what that role can.
+
+The types of a note depend on what it is about:
+
+* An event note is **Venue issue**, **Volunteer issue** or **Other**.
+* A match note is **Field electrical**, **Field mechanical**, **Venue issue**, **Volunteer issue** or **Other**.
+* A team note uses the robot types above. A team note that is information only can also be marked **No robot**.
 
 Any of them can add a note, and can resolve or reopen it. Only the person who wrote a note, the FTA and the Event
 Admin can change or delete it. Use the pencil on a note to change it where it sits.

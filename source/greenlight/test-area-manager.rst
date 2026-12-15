@@ -5,7 +5,8 @@ Test Area Manager
 
 A test area is a place where teams wait their turn to verify robot operation with test elements. It is sometimes
 an open layout and sometimes a real field set up for practice. The Test Area Manager
-runs the queue for each area from **Manage Test Areas** in the menu.  Every volunteer can see test area status on **Test Areas** under the Event menu.
+runs the queue for each area from **Manage Test Areas** in the menu. The FTA and Event Admin can also manage test
+areas on that page. Every volunteer can see test area status on **Test Areas** under the Event menu.
 
 Setting Up an Area
 ------------------
@@ -13,7 +14,7 @@ Setting Up an Area
 * **Add area** creates an area with a name, the number of slots, minutes per turn, and an admission mode. The mode is
   either each team on its own clock, or teams admitted as a group. **Edit** changes an area and **Delete** removes it.
 * **Hours** sets when the area is open on each event day, with **Opens** and **Closes** times. **Add day** adds
-  another day.
+  another day. A new area opens its hours editor with a first day filled in.
 * **Add window** adds a second opening window on the same day, such as the afternoon after a lunch break. The
   area admits teams only inside a window, but teams can keep joining the queue through the gaps until the day's
   last window closes.
@@ -22,6 +23,9 @@ Setting Up an Area
   between windows, the area reads *Reservations open, area opens at 9:00*. Wait estimates start from the opening
   time.
 * **Open queue** and **Close queue** switch the area on and off by hand.
+
+An area with no hours admits no teams. Its card shows the notice *No hours set. Teams can't join this area until you
+add its hours.* Select **Set hours** on the notice to open the hours editor.
 
 Outside its hours an area shows as *Not open yet*, *Closed for the day* or *No hours today*.
 

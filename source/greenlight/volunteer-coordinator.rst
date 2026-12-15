@@ -8,8 +8,13 @@ the same way as the Pit Administration's page, but the audience is event volunte
 :ref:`Pit Administration <greenlight-pit-administration>` for posting, scheduling, editing and withdrawing. Volunteer
 announcements cannot be held for manual release.
 
-Volunteer announcements are listed on **Posted Announcements**, marked as volunteer announcements. They are not shown
-to teams.
+**Volunteer Announcements** is the Volunteer Coordinator's only announcements page. It lists the announcements that
+are sent and scheduled, and posts new ones. The Volunteer Coordinator does not have **Posted Announcements**. Other
+volunteers see volunteer announcements on **Posted Announcements**, marked as volunteer announcements, with
+**Priority announcements** listed first. They are not shown to teams.
+
+If someone else cancels, withdraws or releases an announcement while you edit it, the edit closes. An alert says why
+and shows the text that was not saved. This also applies to Pit Administration and the FTA.
 
 Posting creates a **Volunteer announcement** notification for every volunteer, whatever their role. A scheduled
 announcement creates it when it is released, not when it is saved. Editing, cancelling and withdrawing do not create a

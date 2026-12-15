@@ -38,7 +38,8 @@ Until setup is finished, other volunteers are asked to wait.
 Event Settings
 --------------
 
-**Event settings**, under **Settings**, holds the choices made in Event setup.
+**Event settings**, under **Settings**, holds the choices made in Event setup. The Event Admin, FTA, Inspection Manager
+and LRI can change them.
 
 **Unit system** sets the units for robot weights, dimensions and pit maps. It must be chosen before inspections can
 begin. It cannot be changed after a weight or dimension has been recorded.

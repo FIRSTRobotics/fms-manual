@@ -63,6 +63,12 @@ Each match is a card. The strip across the top of the card shows the scheduled s
 * Prestarted, Running, Waiting for commit
 * Played, or Will be replayed
 
+At a match's queue time, *FIRST* Green Light moves it from not queueing to **Queueing soon** by itself, so the Queue
+page matches what teams have been told. It does this once for each match, and only when the Event Admin has said
+queuers use Green Light. It never moves a match that a queuer has already moved, a match that has prestarted, or a
+match whose lineup the Scorekeeper has open. A Lead Queuer can still undo it. A match moved back to not queueing stays
+there.
+
 Cards follow the estimated order, so a replay or a schedule change moves them. Scheduled breaks appear between matches
 with their start time, length or end time, and a **Robots can load** tag when that applies.
 
@@ -107,6 +113,7 @@ Practice Matches
 At the practice level, you can change the lineup while a match is queueing. Press and hold a team to open a team
 picker. Type or tap a team number, then select the check mark. The picker names the match and station. **Remove
 team** leaves the station empty, which a practice match allows. After a change, a confirmation with **Undo** appears.
+A practice replay can be changed the same way, and a team bypassed in the original match can play it.
 
 A team that takes the place of a scheduled team shows *for* and the scheduled team's number on its station. A team
 put into an open station shows *Filler*.
@@ -152,10 +159,15 @@ bell:
 
    * - Notification
      - When
+   * - Match is now queueing soon
+     - *FIRST* Green Light moves a match to **Queueing soon** at its queue time. It is sent once for each match.
    * - Time to queue a match
-     - A match reaches its queue time and is not already queueing. It is sent automatically, once for each match.
-   * - Schedule updated
-     - The Scorekeeper edits the schedule in Event Manager.
+     - A match reaches its queue time and is not already queueing, at an event whose queuers do not use Green Light. It
+       is sent automatically, once for each match.
+   * - Queue changed
+     - A match that queues within the next hour is added, replayed or removed. Its queue time can also move 10 minutes
+       or more since you were last told. One notification lists every change, such as *Qualification queue changed:
+       Q12 about 10 min later; Q15 added; replay of Q9 added; Q20 removed.*
    * - Backup team
      - The Scorekeeper brings a backup team into a playoff match at prestart. The notification names the team and the
        match.
@@ -214,8 +226,8 @@ from the aggregator's Event Admin.
    the strip.
 3. Tap a team to mark it present, as on the Queue page. The mark goes to that field's division.
 
-Entrance queuers receive **Time to queue a match**, **Backup team** and **All teams queued** for their chosen fields,
-each labelled with the field. They cannot change lineups, add practice matches or work Alliance Selection.
+Entrance queuers receive **Match is now queueing soon**, **Time to queue a match**, **Queue changed**, **Backup team** and **All teams queued** for
+their chosen fields, each labelled with the field. They cannot change lineups, add practice matches or work Alliance Selection.
 
 Queue Display
 ~~~~~~~~~~~~~

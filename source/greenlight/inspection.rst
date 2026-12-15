@@ -72,7 +72,7 @@ and LRI have additional pages to review the whole event.
      - No
      - Yes
 
-
+The Event Admin and the FTA can also change event settings.
 
 Before Inspections Can Start
 ----------------------------
@@ -119,6 +119,18 @@ checklist items flagged for the LRI.
 
 The LRI can change the order of teams in 'Not started' state.
 
+The LRI and Inspection Manager can also switch the **Not started** list between **Queue order** and **Least
+complete first**. The second view sorts by checklist progress, such as *40% complete*, and hides the reorder
+controls. It does not change the stored order. Each browser remembers the choice.
+
+A team in the **Not ready** or **Paused** group has an **Asked if ready** button. Select it after you ask the team
+whether it is ready, and enter what the team said under **What did the team say?** if you want to. The row then shows
+*Asked if ready at* a time and the inspector's name. Until then it shows *Not asked if ready yet*. The inspection log
+records each ask.
+
+Once a qualification schedule exists, a team that is in no qualification match does not count as needing inspection.
+It leaves the status board, the Not started list and the inspection counts.
+
 .. image:: images/inspection.png
    :width: 280
    :align: center
@@ -128,8 +140,9 @@ Working with a Team (All Three Roles)
 -------------------------------------
 
 Select a team to open its inspection page. The card at the top shows the state, the pit, the inspector, when the
-inspection was started, and how many items are left. Below it is the history of every change, with who made it and
-when.
+inspection was started, and how many items are left. A **Waiting on CSA** chip shows while a CSA issue for the team
+is open or active. Below it is the history of every change, with who made it and when. The same page has **Asked if
+ready** for a team that is **Not ready** or **Paused**.
 
 Check in
     Enter the robot weight, bumper weight and frame perimeter, then select **Check in**. **Total inspected
@@ -170,6 +183,9 @@ Request reinspection
 
     After the reinspection is done, anyone in the inspection roles completes it with **Approve reinspection** on the
     team's inspection page. If the team has not checked in at the event, *FIRST* Green Light asks you to confirm first.
+    The form has an optional **New robot weight**. A weight replaces the recorded robot weight. If you leave it blank,
+    the log notes that no new weight was collected. A weight above the recorded total inspected weight is refused,
+    and the reinspection stays open. The team's page lists each weight under **Robot weight history**.
 
     A request sends a **Reinspection requested** notification to the LRI and the Robot Inspectors.
 
@@ -180,6 +196,7 @@ Pre-playoff reinspections
     Pre-playoff inspections typically occur as teams exit the field after their final match.
     **Request pre-playoff reinspection for all teams** queues a reinspection request
     for each team, and the requests are shown in match order. These reinspection requests do not send notifications.
+    **Sort by** changes the list to **Final match** or **Team number**.
 
     The Scorekeeper's **Pre-Playoff Inspection** report in Event Manager lists every team with its pre-playoff status,
     who recorded it and when, and the reason for a decline.
@@ -214,6 +231,14 @@ Each item can be in a state of:
 
 Select **Checked** or **Waiting for fix** on an item. **Waiting for fix**
 takes an optional note. It means that the robot failed that checklist item. **Unchecked** puts a finished item back.
+
+On the **Main breaker accessibility** item, **Waiting for fix** also flags the item for the LRI, and its note is
+required. The item says so: *Waiting for fix on this item also flags it for the LRI.*
+
+An item tagged **New** or **Changed** has a rule that is new or different this season. The **Inspection Process** item
+reminds you to tell teams that they can ask for a different inspector, or ask the LRI to take part in their
+inspection. The header shows **Waiting on CSA** while a CSA issue for the team is open or active. Notes on an item,
+and on the inspection, hold up to 4000 characters and several lines.
 
 .. image:: images/checklist.png
    :width: 280
@@ -262,6 +287,13 @@ Besides the notifications addressed to everyone, the inspection roles receive:
    * - Ready to resume
      - The inspector who was working the team
      - Someone else marks a paused team **Ready to resume**.
+   * - Flagged for LRI
+     - LRI
+     - A checklist item stays flagged for the LRI. The first notification comes when the oldest flag is 15 minutes
+       old. It gives the number of flags and the age of the oldest, and opens the flagged items.
+   * - Team list changed
+     - LRI, Inspection Manager
+     - Teams join or leave the event. It names them. This happens at every event.
 
 The Inspection Manager does not receive **Reinspection requested**, **Issue raised**, or the notifications meant only
 for the LRI. New reinspections and issues still show on the Reinspections tab and the Issues page. See
@@ -307,10 +339,11 @@ Inspectors
 Inspection durations
     Under **Reports**. Lists each team's first inspection with when it was checked in and finished. It gives the overall time
     (check-in to certification, waiting and pauses included) and the active time (the stretches it was In progress).
-    It also gives how many times an inspector took it up, and every inspector who took it up, worked its checklist
-    or certified it. Sort by team number, longest overall or longest active. The page also gives how many are finished and under
-    way, and the average times of the finished ones. **Export durations (CSV)** downloads it. Reinspections are not
-    timed.
+    It also gives the checklist time, from the first checklist change to the last. It gives how many times an
+    inspector took it up, and every inspector who took it up, worked its checklist or certified it. Sort by team
+    number, longest overall, longest active or longest checklist. The page also gives how many are finished and
+    under way, and the average times of the finished ones. **Export durations (CSV)** downloads it, with the checklist
+    time after the active time. Reinspections are not timed.
 
 Export all notes (CSV)
     On the **LRI items** page. Downloads every inspection note.
