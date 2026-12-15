@@ -187,6 +187,9 @@ The types of a note depend on what it is about:
 * A match note is **Field electrical**, **Field mechanical**, **Venue issue**, **Volunteer issue** or **Other**.
 * A team note uses the robot types above. A team note that is information only can also be marked **No robot**.
 
+A role is offered only the types it can see: **Venue issue** to the FTA, FTAA and Scorekeeper, and **Volunteer issue**
+to the FTA alone.
+
 Any of them can add a note, and can resolve or reopen it. Only the person who wrote a note, the FTA and the Event
 Admin can change or delete it. Use the pencil on a note to change it where it sits.
 
