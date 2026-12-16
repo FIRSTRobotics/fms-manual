@@ -19,6 +19,9 @@ The left bar of the Settings Page (pink box) contains quick-access information a
 
 Clicking the tabs on the left will change which data is available on the right side of the screen (green box). Information about each tab can be found in its associated documentation step.
 
+The **Green Light** tab sets how the active event uses *FIRST* Green Light, and issues the first access link. See
+:ref:`Turning On FIRST Green Light and Access <greenlight-access>`.
+
 The bottom has buttons for a few operations:
 
 [*Restart FMS Service*] Click to reset the underlying FMS Service on the Server, which requires the FTA password
