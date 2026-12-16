@@ -34,8 +34,8 @@ A fair number of acronyms are used throughout this manual. Below is a list of ma
      - *FIRST* Technical Advisor
      - Volunteer representative of *FIRST* HQ at events, supervises field operations and troubleshooting
    * - 
-     - roboRIO
-     - Control system "brain" manufactured by National Instruments and required on each FRC Robot
+     - Systemcore
+     - Control system "brain" manufactured by Limelight and required on each FRC Robot
    * - 
      - Pit Display
      - A laptop, provided by *FIRST* that displays ranking information at each event to people not in the immediate area of the field

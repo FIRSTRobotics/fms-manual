@@ -37,18 +37,18 @@ Indicator                            Explanation
 .. image:: images/radio-4-bars.png   The radio is connected to the Field Access Point, can be pinged by the Driver Station software, and has excellent connection quality.
 ===================================  ===========
 
-roboRIO
--------
+Robot Controller
+----------------
 
 .. note::
-    For suggestions on resolving issues with the roboRIO, please go to the Robot Troubleshooting section of the :ref:`Connectivity Guide <computer-troubleshooting>`
+    For suggestions on resolving issues with the robot controller, please go to the Robot Troubleshooting section of the :ref:`Connectivity Guide <computer-troubleshooting>`
 
 ========================================  ===========
 Indicator                                 Explanation    
 ========================================  ===========
-.. image:: images/yellow-x.png            roboRIO is not detected.
-.. image:: images/yellow-exclamation.png  roboRIO is detected, but no robot code is observed running.
-.. image:: images/white-check.png         roboRIO is detected, with robot code running.
+.. image:: images/yellow-x.png            Robot controller is not detected.
+.. image:: images/yellow-exclamation.png  Robot controller is detected, but no robot code is observed running.
+.. image:: images/white-check.png         Robot controller is detected, with robot code running.
 ========================================  ===========
 
 
@@ -78,5 +78,5 @@ Indicator                                 Explanation
 .. image:: images/radio.png               The radio currently connected to the Field Access Point has a different MAC address than the one used by this team in their previous match.
 .. image:: images/key.png                 The team has not yet participated in a match (their WPA key has not been used).
 .. image:: images/bypassed.png            The robot has been bypassed by the Scorekeeper and will not run in this match.
-.. image:: images/not-ready.png           The robot is not fully connected and ready for match operation. This indicator is driven by the same data that drives the roboRIO indicators.
+.. image:: images/not-ready.png           The robot is not fully connected and ready for match operation. This indicator is driven by the same data that drives the robot controller indicators.
 ========================================  ===========

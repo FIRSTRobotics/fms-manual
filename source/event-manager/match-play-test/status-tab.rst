@@ -42,10 +42,10 @@ The lower part of the tile has six labelled readings:
    * Laptop icon - the radio is connected to the field, but the Driver Station is not communicating with the robot
    * Yellow square with X - the radio is not connected
 
-**RIO** - Status of the roboRIO on the robot
-   * White circle with Check - the roboRIO is connected and robot code is running
-   * Yellow square with ! - the roboRIO is connected, but no robot code is running
-   * Yellow square with X - the roboRIO is not connected
+**RIO** - Status of the robot controller (Systemcore) on the robot
+   * White circle with Check - the robot controller is connected and robot code is running
+   * Yellow square with ! - the robot controller is connected, but no robot code is running
+   * Yellow square with X - the robot controller is not connected
 
 **Status** - The state and mode of the robot
    * Empty outlined square - no match is running
