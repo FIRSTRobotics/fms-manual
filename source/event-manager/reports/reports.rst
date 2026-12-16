@@ -101,7 +101,7 @@ volunteer roles in :ref:`Settings, Green Light <greenlight-access>`.
 Green Light Reports:
 
 Printed QR sheets for *FIRST* Green Light access. Each sheet is a key to *FIRST* Green Light: hand it only to the person named on it. See
-:ref:`Issuing Access <greenlight-access>`.
+:ref:`Turning On FIRST Green Light and Access <greenlight-access>`.
 
 * *LRI Green Light Access* : QR codes for the Lead Robot Inspector (LRI) and for Robot Inspectors. Creates a new LRI
   access link each time it is run.

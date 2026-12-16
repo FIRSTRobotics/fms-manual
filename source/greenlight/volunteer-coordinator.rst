@@ -3,21 +3,26 @@
 Volunteer Coordinator
 =====================
 
-The Volunteer Coordinator posts announcements to volunteers from the **Volunteer Announcements** page. It works
-the same way as the Pit Administration's page, but the audience is event volunteers instead of teams. See
-:ref:`Pit Administration <greenlight-pit-administration>` for posting, scheduling, editing and withdrawing. Volunteer
-announcements cannot be held for manual release.
+The Volunteer Coordinator posts announcements to volunteers, or to everyone, from the **Volunteer Announcements** page.
+It works the same way as the Pit Administration's page. Under **Send to**, choose **Volunteers** (the default) or
+**Everyone (teams and volunteers)**. See :ref:`Pit Administration <greenlight-pit-administration>` for posting,
+scheduling, editing and withdrawing. The Volunteer Coordinator cannot hold an announcement for manual release.
+
+Announcements to **Everyone** are listed here and on the Pit Administration's page, and either page can edit, cancel or
+withdraw them. One that Pit Administration is holding for manual release is listed here too. You can change its text, time
+and priority, but only Pit Administration can release it, post it immediately or change who it is sent to.
 
 **Volunteer Announcements** is the Volunteer Coordinator's only announcements page. It lists the announcements that
 are sent and scheduled, and posts new ones. The Volunteer Coordinator does not have **Posted Announcements**. Other
 volunteers see volunteer announcements on **Posted Announcements**, marked as volunteer announcements, with
-**Priority announcements** listed first. They are not shown to teams.
+**Priority announcements** listed first. Announcements to volunteers only are not shown to teams.
 
 If someone else cancels, withdraws or releases an announcement while you edit it, the edit closes. An alert says why
 and shows the text that was not saved. This also applies to Pit Administration and the FTA.
 
-Posting creates a **Volunteer announcement** notification for every volunteer, whatever their role. A scheduled
-announcement creates it when it is released, not when it is saved. Editing, cancelling and withdrawing do not create a
+Posting to **Volunteers** creates a **Volunteer announcement** notification, and posting to **Everyone** an
+**Announcement** notification, for every volunteer except whoever posted it. A scheduled announcement creates its
+notification when it is released, not when it is saved. Editing, cancelling and withdrawing do not create a
 notification, and withdrawing does not remove one already sent.
 
 See :ref:`What Creates a Notification <greenlight-notification-events>` for the notifications the Volunteer Coordinator

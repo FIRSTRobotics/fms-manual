@@ -133,7 +133,9 @@ Green Light update
     updated. The FTA and Event Admin are also notified when an update is ready, installed, rolled back or blocked.
 
 Posted Announcements
-    Announcements that have been sent to teams and to volunteers. **Priority announcements** are listed first, in
+    Announcements that have been sent to teams, to volunteers and to everyone, each labelled with who it was sent to.
+    Announcements to teams only are listed here for reference; volunteers are not notified of them. **Priority
+    announcements** are listed first, in
     their own section. Pit Administration, the FTA and the Volunteer Coordinator do not have this page. Each one's own
     announcements page lists and posts.
 
@@ -280,8 +282,9 @@ What Creates a Notification
      - Created when
      - Sent to
    * - Announcement
-     - Pit Administration or the FTA posts an announcement to teams, or a scheduled one is released.
-     - Everyone
+     - Pit Administration, the FTA or the Volunteer Coordinator posts an announcement to **Everyone**, or a scheduled
+       one is released. Announcements to teams only create no notification.
+     - Everyone except the volunteer who posted or released it
    * - Ready to announce
      - An announcement held for manual release reaches its scheduled time. It names the announcement and its time,
        and opens the Announcements page. If it is still not released five minutes later, one more notification,
@@ -289,7 +292,7 @@ What Creates a Notification
      - Pit Administration
    * - Volunteer announcement
      - The Volunteer Coordinator posts an announcement to volunteers, or a scheduled one reaches its time.
-     - Everyone
+     - Everyone except the volunteer who posted or released it
    * - Schedule posted
      - The practice or qualification schedule is posted in Event Manager.
      - Everyone
