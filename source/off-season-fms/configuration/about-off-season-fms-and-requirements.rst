@@ -20,7 +20,7 @@ To run the Off-Season version the following minimum hardware items are required:
 * WiFi Access Point (Linksys WRT610N or equivalent)
 * Ethernet Switch (Unmanaged, 8 port, qty 3 recommended)
 
-Other items, such as speakers or a projector, are recommended to supplement the user experience but not required for basic functionality.
+Other items, such as speakers or a projector, are recommended to supplement the user experience but not required for basic functionality. To show the Audience Display, you will also need a second computer with an Ethernet port to run it, connected to the projector or TV.
 
 Software Requirements
 ---------------------
