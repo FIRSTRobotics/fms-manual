@@ -29,7 +29,7 @@ add its hours.* Select **Set hours** on the notice to open the hours editor.
 
 Outside its hours an area shows as *Not open yet*, *Closed for the day* or *No hours today*.
 
-The system makes no effort to prevent teams from joining the queue when it's unlikely there will be time
+The system makes no effort to prevent teams from joining the queue when it is unlikely there will be time
 for them to test.
 
 Running the Queue

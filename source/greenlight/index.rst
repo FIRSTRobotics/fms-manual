@@ -83,7 +83,7 @@ Each user has one role.
 The guides are organized by role:
 
 * :ref:`Event Admin <greenlight-event-admin>`
-* :ref:`FTA, FTAA and CSA <greenlight-fta-ftaa>`
+* :ref:`FTA / FTAA / CSA <greenlight-fta-ftaa>`
 * :ref:`Inspection <greenlight-inspection>`, covering the Inspection Manager, LRI and Robot Inspector
 * :ref:`Pit Administration <greenlight-pit-administration>`
 * :ref:`Queuer <greenlight-queuer>`, covering the Lead Queuer and Queuer

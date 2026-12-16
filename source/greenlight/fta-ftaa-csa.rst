@@ -94,8 +94,7 @@ The blue alliance is on the left and the red alliance on the right. Each station
 
 * The team number, the station, such as B1 or R3, and the station's state, such as *AUTO*, *TELEOP DISABLED*,
   *E-STOP*, *A-STOP*, *BYPASSED*, *NOT READY* or *NO OP MODE*.
-* **DS**, **Radio** and **Robot** tiles, each marked ✓ good, ⚠ warning or ✗ fault. A warning is yellow and a fault
-  is black.
+* **DS**, **Radio** and **Robot** tiles, each marked good, warning or fault. A warning is yellow and a fault is black.
 * The battery voltage with its lowest value in the match, bandwidth used (**BWU**), trip time and lost packets. The
   battery turns yellow when it is low or the robot browns out.
 
