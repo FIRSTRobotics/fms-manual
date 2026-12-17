@@ -87,3 +87,22 @@ Other Event Reports:
 * *Competing Teams List Report* : A complete list of the teams competing at the currently selected event
 * *District Rankings For Event Report* : District rankings of eligible teams playing at the currently selected event. Not representative of overall district ranking, only position at the selected event. Only available when the active event is a District event or District Championship.
 * *Regional Rankings For Event Report* : Regional rankings and points awarded at the currently selected event for every team. Only available when the active event is a Regional.
+* *Team Event Page Report* : One page per team for the event packets, with a QR code for signing in to the
+  Team Portal to set up notifications
+* *Pre-Playoff Inspection* : Every team in number order with its pre-playoff inspection status from *FIRST* Green Light, who
+  recorded it and when, and the reason for any decline. Shows *Unknown* for every team if *FIRST* Green Light cannot be reached.
+* *Teams Not Checked In Report* : Teams that have not yet checked in at Pit Administration, with their pit address
+
+The *FIRST* Green Light-based reports here and in the Green Light Reports group appear only when the event uses all
+volunteer roles in :ref:`Settings, Green Light <greenlight-access>`.
+
+
+Green Light Reports:
+
+Printed QR sheets for *FIRST* Green Light access. Each sheet is a key to *FIRST* Green Light: hand it only to the person named on it. See
+:ref:`Turning On FIRST Green Light and Access <greenlight-access>`.
+
+* *LRI Green Light Access* : QR codes for the Lead Robot Inspector (LRI) and for Robot Inspectors. Creates a new LRI
+  access link each time it is run.
+* *Lead Queuer Green Light Access* : QR codes for the Lead Queuer and for Queuers. Creates a new single-use Lead Queuer
+  access link each time it is run.

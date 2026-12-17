@@ -22,8 +22,7 @@ This repository contains the source articles for the official
 - **Write from real field experience.** Document FMS as it actually behaves at
   events. If you're unsure whether a behavior is intended, note it in your pull
   request so a reviewer can confirm.
-- **Follow the style guide.** This project uses the same style guide as
-  [frc-docs](https://docs.wpilib.org/en/latest/docs/contributing/frc-docs/style-guide.html).
+- **Follow the style guide.** See [STYLE_GUIDE.md](STYLE_GUIDE.md).
   When in doubt, match the tone and formatting of the article you're editing.
 - **No private or sensitive information.** Do not include real team data,
   passwords, internal FIRST URLs, or anything that isn't appropriate for a
