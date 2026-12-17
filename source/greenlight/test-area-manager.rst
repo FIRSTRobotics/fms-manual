@@ -40,6 +40,11 @@ Running the Queue
 * **Move to front** and **Remove from queue** reorder the line.
 * **Return to queue** undoes an admission.
 
+.. image:: images/test-areas-manage.png
+   :width: 600
+   :align: center
+   :alt: Manage Test Areas with one team in the area and one waiting
+
 Each area shows who is in it with time remaining, and who is waiting with an estimated wait. On a phone the buttons
 on each row wrap onto more lines rather than running off the screen.
 
@@ -52,6 +57,11 @@ Status Page
 You can show the **Test Area Status** page, which needs no sign-in, on a screen near the area. It lists
 who is up next and shows when the server cannot be reached. The *FIRST* Green Light sign-in pages link to it. It needs a
 full-screen 1920x1080 window and says so when the window is smaller.
+
+.. image:: images/test-area-status.png
+   :width: 600
+   :align: center
+   :alt: The Test Area Status page on a 1920x1080 display, with the team in the area, its time left and the team up next
 
 Multi-Division Events
 ---------------------

@@ -90,9 +90,12 @@ FMS Manual
    :caption: FIRST Green Light
 
    greenlight/index
+   greenlight/install
    greenlight/using-greenlight
+   greenlight/notifications
    greenlight/issue-management
    greenlight/fta-ftaa-csa
+   greenlight/current-match
    greenlight/match-classifier
    greenlight/inspection
    greenlight/queuer

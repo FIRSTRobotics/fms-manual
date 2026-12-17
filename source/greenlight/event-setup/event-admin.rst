@@ -14,16 +14,23 @@ At an event that uses :ref:`all volunteer roles <greenlight-mode>`, there are th
 
 1. **Unit system**: **Imperial (feet and inches)** or **Metric (meters and centimeters)**. The suggested choice comes
    from the event's country.
-2. **Queueing**: **Yes, queuers use Green Light** or **No, queueing is handled without Green Light**. Choose whether
+2. **Queuing**: **Yes, queuers use Green Light** or **No, queuing is handled without Green Light**. Choose whether
    the event's queuers use *FIRST* Green Light to call teams to matches. See :ref:`Match Notifications for Teams
    <greenlight-event-admin-match-notifications>`.
 3. **Check-in and inspection**: clear **This event checks teams in through Green Light** or **This event inspects
    robots in *FIRST* Green Light** if the event does that without *FIRST* Green Light. Both are on to begin with. See
    :ref:`Event Settings <greenlight-event-settings>`.
 
+.. image:: ../images/event-setup.png
+   :width: 600
+   :align: center
+   :alt: Event setup, step 1 of 3: Unit system, with Imperial chosen
+
 At an event that uses *FIRST* Green Light for the FTA and FTAA only, there is one step: **CSA and FTAA notifications**.
 It sets the webhook that posts issues for the CSA, and calls for a CSA or the FTAA, to a chat channel. It is optional.
-Select **Skip** if the event has no channel yet.
+Select **Skip** if the event has no channel yet. **Skip** asks you to confirm, because CSAs do not sign in at such an
+event and the webhook is the only way they hear about issues and calls. Until a webhook is set, Current Match shows a
+reminder with **Set the webhook**, and the field call and issue forms say that the CSA will not be notified.
 
 The webhook is optional in every mode. At an event that uses all volunteer roles, Event setup does not ask for it. The
 Event Admin, FTA, FTAA or CSA can set or change it at any time. Without it, CSAs still get their issues and calls in
@@ -33,6 +40,11 @@ and FTAA only, CSAs do not sign in, so the webhook is the only way they hear abo
 
 Until setup is finished, other volunteers are asked to wait.
 
+.. image:: ../images/setup-pending.png
+   :width: 600
+   :align: center
+   :alt: The Event setup in progress page that other volunteers see until setup is finished
+
 .. _greenlight-event-settings:
 
 Event Settings
@@ -40,6 +52,11 @@ Event Settings
 
 **Event settings**, under **Settings**, holds the choices made in Event setup. The Event Admin, FTA, Inspection Manager
 and LRI can change them.
+
+.. image:: ../images/event-settings.png
+   :width: 600
+   :align: center
+   :alt: The Event settings page with the Unit system, Check-in and inspection, and Queuing sections
 
 **Unit system** sets the units for robot weights, dimensions and pit maps. It must be chosen before inspections can
 begin. It cannot be changed after a weight or dimension has been recorded.
@@ -54,7 +71,7 @@ still work, but *FIRST* Green Light stops asking volunteers to confirm over it.
   that has not passed inspection to a practice match as a substitute. The Event Manager flags the team in the
   lineup.
 
-**Queueing** has **Queuers use Green Light to call teams to matches**, as in Event setup, and **Max time from pit to
+**Queuing** has **Queuers use Green Light to call teams to matches**, as in Event setup, and **Max time from pit to
 field (minutes)**, from 0 to 30, 3 to begin with. Teams are called this long plus two match cycles before their match.
 
 At an event that uses *FIRST* Green Light for the FTA and FTAA only, the page has only the pit to field time, and says that
@@ -98,6 +115,11 @@ separate from the :ref:`notifications on a phone <greenlight-phone-notifications
 
 Set the webhooks on the **Notifications** page, under **Settings**. The page has up to two cards. Each role sees only
 the cards it can set.
+
+.. image:: ../images/webhooks.png
+   :width: 600
+   :align: center
+   :alt: The Notifications page as seen by the Event Admin, with the CSA and FTAA and the Inspector webhook cards
 
 .. list-table::
    :header-rows: 1
@@ -167,11 +189,16 @@ so it is ready when *FIRST* Green Light opens.
 
 The toolbar has **Undo**, **Redo**, zoom, **Add**, **Remove**, **Map** and **Save**.
 
+.. image:: ../images/pit-map-editor.png
+   :width: 600
+   :align: center
+   :alt: The pit map editor with the demo pit map, its toolbar and the Selected panel
+
 * **Floor**, under **Map**, sets the size of the floor and the units. **Rename**, **Print** and **Delete map** are
   under **Map** too. A new name is saved with the map, when you select **Save**.
 * **Add** places a pit, a label, an area (pit administration, first aid, inspection, practice field, test area),
   an obstruction (such as bleachers), a line or a marker (door, load-in, power). Select the floor to place it. Drag the empty floor to
-  pan. Press and hold a shape, or right-click it, for its menu. The side panel sets address, size and color. The grid
+  pan. Press and hold a shape, or right-click it, for its menu. The side panel sets address and size, and the color of an area, obstruction or label. The grid
   is always shown.
 * Only areas, obstructions and labels can turn. Pits and markers always stay square to the floor, and a line goes
   wherever you drag its ends. A shape turns in 15° steps, by its turn handle, the **Rotation** list, or **Turn left
@@ -196,13 +223,26 @@ The toolbar has **Undo**, **Redo**, zoom, **Add**, **Remove**, **Map** and **Sav
   pit with no team, or a team with no pit, is a warning, not an error. It names the pits when the
   inspection status board would draw a team number too small to read.
 
-Pit assignments follow the team list. A team that leaves the event frees its pit, and a team that joins takes a free
+Pit assignments follow the team list. A team that leaves the event frees its pit. If it returns, it gets the same pit back, unless another team has taken
+it. A team that joins takes a free
 one. When the team list changes, the Event Admin and Pit Administration get one notification naming the teams, and any
 new team left without a free pit. It opens the pit map.
 
 If two people edit the same map, the second to save is told that someone else saved first and has to **Reload**.
 They lose their unsaved changes.
 
+
+.. _greenlight-update:
+
+Green Light Updates
+-------------------
+
+**Green Light update**, under **Event**, is for the FTA and Event Admin only. It shows whether a new version of
+*FIRST* Green Light is waiting, and when it installs: as soon as no match is running, at the next break, or overnight.
+**Install now** installs it as soon as no match is running. **Defer to tonight** holds it until overnight.
+
+Everyone gets a **Reload** prompt after *FIRST* Green Light has updated. The FTA and Event Admin are also notified
+when an update is ready, installed, rolled back or blocked.
 
 View as Another Role
 --------------------
@@ -211,6 +251,11 @@ An Event Admin can test what another volunteer sees. Choose a role under **View 
 select **Start**. The bar turns dark and states **Viewing as** that role. While it is on, the session acts as that
 role, so changes are made as that role. Select the name in the bar to open **Your Access**, where **Return to Event
 Admin** ends it.
+
+.. image:: ../images/view-as-role.png
+   :width: 600
+   :align: center
+   :alt: The header while an Event Admin views as a Queuer: the bar is dark and reads Viewing as Queuer
 
 .. _greenlight-event-admin-multi-division:
 
