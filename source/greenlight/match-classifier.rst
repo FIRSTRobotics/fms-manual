@@ -16,6 +16,11 @@ Where Tags Appear
 Tags appear on Current Match as team badges and a field-wide notice. See :ref:`Match Classifier Badges
 <greenlight-current-match-badges>`.
 
+.. image:: images/classifier-badges.png
+   :width: 600
+   :align: center
+   :alt: Two red alliance stations on Current Match, one marked Bypassed in last match and one marked Radio fault
+
 Team Tags
 ---------
 

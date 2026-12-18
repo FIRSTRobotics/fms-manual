@@ -25,6 +25,9 @@ the **Alliance Selection** page to check in alliance representatives.
    * - Add a practice match
      - No
      - Yes
+   * - Move a match to **Queuing soon** or **Now queuing**, and undo it
+     - No
+     - Yes
    * - Check in alliance representatives
      - Yes
      - Yes
@@ -32,120 +35,51 @@ the **Alliance Selection** page to check in alliance representatives.
      - No
      - Yes
 
-A Lead Queuer's access link works once, so it identifies one person. Queuer links can be shared by the whole crew.
+A Lead Queuer's access link works once, so it identifies one person. Queuer links are reusable.
+
+.. toctree::
+   :hidden:
+
+   queuing
+
+Queuers record which teams are in the queue for each match on the **Queue** page. See
+:ref:`Queuing <greenlight-queuing>`.
 
 New User
 --------
 
-The Lead Queuer's menu has a **New user** entry, under **Event**. It shows a QR code that signs a new volunteer in as a Queuer.
-Have the volunteer scan it with their phone camera and enter a display name.
+The Lead Queuer brings in Queuers with the **New user** QR code. See :ref:`New User <greenlight-new-user>`.
 
-.. warning::
-    Show the code only to the people who should join. Anyone who sees it can join as a Queuer until access ends. If
-    it ends up somewhere it should not be, ask the Event Admin to revoke it.
+.. _greenlight-queuer-queue-times:
 
-The Queue Page
---------------
+How Queue Times Are Worked Out
+------------------------------
 
-The page title names the tournament level, for example *Queue - Qualification*. Under it are the schedule pace
-(minutes ahead, minutes behind, or **On Time**) and the clock. Tap the title to scroll back to the next
-match.
+Every match has a queue time: when its teams are called to the queue. The Queue page, the pit display and the
+notifications teams receive all use the same queue time, so they never disagree. The queue time follows the
+schedule. When matches run early or late, it moves with them.
 
-.. image:: images/queue.png
-   :width: 280
-   :align: center
-   :alt: The Queue page during qualification matches
+**The standard lead.** The event is configured with a **Max time from pit to field**, which is an estimate of
+the number of minutes it takes for a team and robot to move from the most distant pit to the field.  To determine the lead time
+for queuing, this value is added to the 
+cycle time for two matches. With the default of 3 minutes and 8-minute cycles, that is 19 minutes.
 
-Each match is a card. The strip across the top of the card shows the scheduled start time, and where the match is:
+**Queuing soon** starts five minutes before the queue time, and **Now queuing** at the queue time. When a match
+waits for room (below), **Queuing soon** still starts five minutes before the time it would have queued.
 
-* Queueing soon
-* Now queueing
-* Prestarted, Running, Waiting for commit
-* Played, or Will be replayed
+**Breaks when robots cannot load.** During a break, such as an opening ceremony or speaker, robots cannot be 
+loaded onto the field, so the
+first two matches after it queue together. Their queue time is one cycle plus the pit to field time before the break
+starts, while the last match before the break is being played. When the break opens the day, such as an opening
+ceremony, the day's first two matches queue that long before the break, so the first match is loaded before it
+starts. A break marked **Robots can load** does not change any queue times. A card whose queue time comes from a
+break carries a **Before** tag, for example **Before Lunch**. Tap it to see the arithmetic.
 
-At a match's queue time, *FIRST* Green Light moves it from not queueing to **Queueing soon** by itself, so the Queue
-page matches what teams have been told. It does this once for each match, and only when the Event Admin has said
-queuers use Green Light. It never moves a match that a queuer has already moved, a match that has prestarted, or a
-match whose lineup the Scorekeeper has open. A Lead Queuer can still undo it. A match moved back to not queueing stays
-there.
-
-Cards follow the estimated order, so a replay or a schedule change moves them. Scheduled breaks appear between matches
-with their start time, length or end time, and a **Robots can load** tag when that applies.
-
-Recording Teams Present
------------------------
-
-Each card shows the blue alliance teams on the left and the red alliance teams on the right. **Tapping a team**, above
-the cards, sets what a tap does: **Check in** or **Remind**. The device remembers your choice.
-
-In **Check in** mode, tap a team to cycle it through three states:
-
-1. Not present
-2. Present (check mark)
-3. **Human player only** (person icon), for a team that has only its human player at the queue
-
-A team that has not checked in at the event has a flag. When you mark such a team present, *FIRST* Green Light asks
-*This team has not checked in at the event. Queue it anyway?* Select **Continue anyway** to mark it, or **Cancel**. If
-the Event Admin has turned off the check-in requirement, it does not ask, and the flag stays. A team checks in at the
-event with Pit Administration.
-
-Both Lead Queuers and Queuers can record presence. In **Check in** mode, teams can be marked only while the match is
-**Queueing soon** or **Now queueing**. Before that, and after the match has prestarted, the team buttons are
-read-only.
-
-In **Remind** mode, a queuer who walks the pits taps a team once it has been reminded. It is not a check-in. Tap the
-team again to clear it. A team can be reminded before the match is queueing, until the match starts or the team is
-marked present.
-
-Each team box shows one state:
-
-* Empty: not present and not reminded.
-* Bell: reminded.
-* Check mark: present.
-* Person icon: **Human player only**.
-
-Other queuers see the bell too. Under the lineup, a line such as *Reminded: 254 (Pat, 10:42 AM)* shows who reminded
-each team, and when.
-
-Practice Matches
-----------------
-
-At the practice level, you can change the lineup while a match is queueing. Press and hold a team to open a team
-picker. Type or tap a team number, then select the check mark. The picker names the match and station. **Remove
-team** leaves the station empty, which a practice match allows. After a change, a confirmation with **Undo** appears.
-A practice replay can be changed the same way, and a team bypassed in the original match can play it.
-
-A team that takes the place of a scheduled team shows *for* and the scheduled team's number on its station. A team
-put into an open station shows *Filler*.
-
-The picker marks some teams with the reason on the tile:
-
-* **Already in** a station, such as *Already in Red 2*: a team can hold only one station in a match. The tile is
-  greyed out. Remove the team from that station first.
-* **Not inspected**: a team that has not passed inspection. If you pick it, *FIRST* Green Light asks you to confirm.
-  Select **Continue anyway** to add it, or **Cancel**. It does not ask when the event allows uninspected robots in
-  practice matches. A team already in the match keeps its place. Send the team to inspection first.
-
-A team that has not yet been in a practice match is marked *No practice match yet*.
-
-The Lead Queuer also has **Add practice match**, above the board, which adds open-period matches to the practice
-schedule. It asks **How many matches** (use **Fewer** and **More**) and lists when each **Would start**. It warns when
-any would begin within five minutes of the end of the open period. Select **Add** *n* **matches**, or **Add** *n*
-**matches anyway** after a warning.
-
-When the Scorekeeper prestarts the match, the FMS takes control of
-that match's lineup. The card then shows **Locked: the Scorekeeper is setting up this match**. A long press on a team
-no longer opens the picker. *FIRST* Green Light refuses a lineup change that was already in progress, with the message "The
-Scorekeeper has the lineup open; it can only be changed at the field."
-
-Tell the Scorekeeper in person if a team needs to change. The lock lifts when the Scorekeeper closes the dialog
-without prestarting. After the match has prestarted, the lineup stays locked for good. You can still mark teams present, including as human player only,
-while a lineup is locked; Event Manager reads those marks when it prestarts.
-
-Playoffs
---------
-
-Lineups during playoffs are managed by the Scorekeeper.
+**Room in the queue.** The field and its queue hold three matches at once: one on the field and two waiting. A
+match is not called until the match three places ahead of it has started, even when its queue time
+has passed. While it waits, its card says **Queuing soon – waiting for room**, and its teams are not yet told to
+report. When the field frees up, the match is called then. This also keeps a backlog of overdue matches, such as
+practice matches that were never played, from all showing **Now queuing** at once.
 
 Notifications
 -------------
@@ -159,10 +93,10 @@ bell:
 
    * - Notification
      - When
-   * - Match is now queueing soon
-     - *FIRST* Green Light moves a match to **Queueing soon** at its queue time. It is sent once for each match.
+   * - Match is now queuing soon
+     - *FIRST* Green Light moves a match to **Queuing soon** at its queue time. It is sent once for each match.
    * - Time to queue a match
-     - A match reaches its queue time and is not already queueing, at an event whose queuers do not use Green Light. It
+     - A match reaches its queue time and is not already queuing, at an event whose queuers do not use Green Light. It
        is sent automatically, once for each match.
    * - Queue changed
      - A match that queues within the next hour is added, replayed or removed. Its queue time can also move 10 minutes
@@ -182,17 +116,17 @@ Alliance Selection
 ------------------
 
 .. image:: images/alliance-selection.png
-   :width: 280
+   :width: 600
    :align: center
    :alt: The Alliance Selection page, listing teams with Check in buttons
 
-The page lists every team with a **Check in** button. Tap it as each alliance representative arrives. Tap it again to
-undo. The page opens two hours before the last qualification match was originally scheduled to start, and before
-then it says when it opens. **Who can attend?** shows how many students and adults each team can send.
+This page takes attendance of teams participating in alliance select. Tap each team as each alliance
+representative arrives. Tap it again to
+undo. The page opens two hours before the last qualification match was originally scheduled to start. 
+**Who can attend?** shows how many students and adults each team can send.
 
 The Lead Queuer also has **Send a representative** when the page is open. It posts a priority team announcement
-that asks teams that have not yet checked in for playoffs to send a representative. The page shows when and by whom
-teams were last called.
+that asks teams that have not yet checked in for playoffs to send a representative. 
 
 .. _greenlight-queuer-multi-division:
 
@@ -226,7 +160,7 @@ from the aggregator's Event Admin.
    the strip.
 3. Tap a team to mark it present, as on the Queue page. The mark goes to that field's division.
 
-Entrance queuers receive **Match is now queueing soon**, **Time to queue a match**, **Queue changed**, **Backup team** and **All teams queued** for
+Entrance queuers receive **Match is now queuing soon**, **Time to queue a match**, **Queue changed**, **Backup team** and **All teams queued** for
 their chosen fields, each labelled with the field. They cannot change lineups, add practice matches or work Alliance Selection.
 
 Queue Display

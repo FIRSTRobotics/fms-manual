@@ -5,7 +5,7 @@ Volunteer Coordinator
 
 The Volunteer Coordinator posts announcements to volunteers, or to everyone, from the **Volunteer Announcements** page.
 It works the same way as the Pit Administration's page. Under **Send to**, choose **Volunteers** (the default) or
-**Everyone (teams and volunteers)**. See :ref:`Pit Administration <greenlight-pit-administration>` for posting,
+**Everyone (teams and volunteers)**. See :ref:`Announcements <greenlight-announcements>` for posting,
 scheduling, editing and withdrawing. The Volunteer Coordinator cannot hold an announcement for manual release.
 
 Announcements to **Everyone** are listed here and on the Pit Administration's page, and either page can edit, cancel or
@@ -28,6 +28,21 @@ notification, and withdrawing does not remove one already sent.
 See :ref:`What Creates a Notification <greenlight-notification-events>` for the notifications the Volunteer Coordinator
 receives.
 
+.. _greenlight-event-status:
+
+Event Status
+------------
+
+**Event status** gives the Volunteer Coordinator, and the Event Manager role, a view of how the event is going. It is
+read only. It shows:
+
+* The next match with its estimated start, how far the schedule is ahead or behind, and how many replays there are.
+* How many teams have checked in, with a bar.
+* Each test area and how long its wait is.
+* Inspection progress, with a bar split by state. Tap the bar for a key.
+
+The Event Manager role is a volunteer role for someone who watches the event. It is not the Event Manager app.
+
 .. _greenlight-volunteer-coordinator-multi-division:
 
 Multi-Division Events
@@ -44,7 +59,8 @@ open on **Volunteer Announcements**.
 
 Announcements are still made per division. The form adds **Post to these divisions**, and a post saves one copy in
 each division you tick. Edit, cancel and withdraw act on every copy at once, the same way as for
-:ref:`Pit Administration <greenlight-pit-administration>` at a multi-division event. A volunteer who covers several
+Pit Administration's :ref:`announcements at a multi-division event <greenlight-announcements-multi-division>`. A volunteer who covers several
 of those divisions gets one notification, not one per division.
 
 The Volunteer Coordinator has no access to the finals event.
+

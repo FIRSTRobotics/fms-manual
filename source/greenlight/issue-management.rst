@@ -3,7 +3,7 @@
 Issues and Notes
 ================
 
-The FTA, FTAA, CSA, and inspection roles use the **Issues** page to manage issues and notes. Pit Administration can
+The FTA, FTAA, Scorekeeper, CSA and inspection roles use the **Issues** page to manage issues and notes. Pit Administration can
 file issues but cannot read them.
 
 Issue or Note?
@@ -26,6 +26,11 @@ that needs no follow-up.
 
 Filing an Issue
 ---------------
+
+.. image:: images/file-issue.png
+   :width: 600
+   :align: center
+   :alt: The Add team issue form for team 2352, with the Type of issue choices
 
 **Add team issue** is in the **+** menu on the Issues page, and in the heading of a team's page. On Current Match, a
 station's sheet has **Add issue**, which opens the same form for that team and match. The form has:
@@ -81,12 +86,23 @@ Who can file which types:
 Every role that can file can send an issue to any group, so a CSA can send an issue to the robot inspectors. At an
 event that uses *FIRST* Green Light for the FTA and FTAA only, issues can go only to the CSA.
 
+Who reads each group's issues:
+
+* Issues sent to the robot inspectors: the Robot Inspectors, Inspection Manager, LRI, FTA, FTAA and Scorekeeper.
+* Issues sent to the LRI: the Robot Inspectors, Inspection Manager, LRI and FTA.
+* Issues sent to the CSA: the CSA, FTA, FTAA, Scorekeeper and the inspection roles.
+
 Each issue sent to a group makes a notification for that group. See
 :ref:`What Creates a Notification <greenlight-notification-events>`. The FTA and FTAA can also
 :ref:`call someone to the field <greenlight-field-call>`, which is a notice and not an issue.
 
 The Issues Page
 ---------------
+
+.. image:: images/issues.png
+   :width: 600
+   :align: center
+   :alt: The Issues page as seen by the CSA, with the Show, Group and State filters
 
 The Issues page is one list of cards. Issues move through a workflow (**New**, **Active**, **Completed** or
 **Dismissed**). Notes (see below) do not have a workflow. An issue filed against a match is listed under that match,
@@ -112,6 +128,11 @@ outstanding requests.
 Working an Issue
 ----------------
 
+.. image:: images/issue-detail.png
+   :width: 600
+   :align: center
+   :alt: A New issue for the CSA, with Start, Dismiss and Add note, and its history
+
 Select a card to open the issue. It shows the type, reason, who raised it, who it is assigned to, and its history.
 The people who work that group's issues can add an optional note and then:
 
@@ -136,8 +157,8 @@ Notes
 -----
 
 **Add event issue** and **Add match issue** on the Issues page record an issue or a note that is not about a single
-team. To record a note, choose **Note** under **Record as**. A note, or an event or match issue, filed while the
-connection is down shows *Not yet sent* and is sent when the connection returns. A team issue is not kept. See
+team. To record a note, choose **Note** under **Record as**. A note or an issue filed while the
+connection is down shows *Not yet sent* and is sent when the connection returns. See
 :ref:`When the Connection Drops <greenlight-offline>`.
 
 Who can see and file a note depends on what it is about, its type, and whether it is private:
@@ -193,7 +214,8 @@ to the FTA alone.
 Any of them can add a note, and can resolve or reopen it. Only the person who wrote a note, the FTA and the Event
 Admin can change or delete it. Use the pencil on a note to change it where it sits.
 
-FTAs can record private notes with the **Private note (FTA only)**.
+FTAs can record private notes with the **Private note (FTA only)**. The Scorekeeper can also file one, for example to
+note what the FTA radios in, but cannot read it back.
 
 Replies
 ~~~~~~~
@@ -201,8 +223,8 @@ Replies
 Anyone who can add notes can answer a note with a reply, so the original stays as written. Each note shows its **Replies**, oldest
 first. Enter the text under **Your reply**, then select **Send**. The person who wrote a reply can use **Edit reply**
 or **Delete reply**, but only while it is the last reply. The FTA and the Event Admin can change any reply. A routed
-issue has its own history and takes no replies. A reply made while the connection is down is sent when the
-connection returns. See :ref:`When the Connection Drops <greenlight-offline>`.
+issue has its own history and takes no replies. A reply made while the connection is down shows *Not yet sent* and is sent when the
+connection returns. Working a routed issue needs the connection. See :ref:`When the Connection Drops <greenlight-offline>`.
 
 Multi-Division Events
 ---------------------

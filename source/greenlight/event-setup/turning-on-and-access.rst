@@ -14,9 +14,9 @@ Turning On *FIRST* Green Light and Access
    :ref:`Event Setup <greenlight-event-admin-setup>`.
 
 After that, the Event Admin brings in the other volunteers from *FIRST* Green Light itself. At an event that uses
-*FIRST* Green Light for the FTA and FTAA only, the first link is for an FTA instead, and the FTA brings in the others.
+*FIRST* Green Light for the FTA and FTAA only, the Event Admin brings in the FTA and FTAA.
 
-The Scorekeeper's part is on the **Green Light** tab of the Event Manager **Settings** page. An event must be active
+The Scorekeeper's part is on the *FIRST* Green Light tab of the Event Manager **Settings** page. An event must be active
 before links can be issued.
 
 The tab has two parts. **This event** applies to the active event and is set again for each event. **This server**
@@ -27,14 +27,18 @@ applies to every event run on the server.
 How This Event Uses *FIRST* Green Light
 ---------------------------------------
 
-Under **How this event uses Green Light**, choose one and select **Save mode**:
+With the event active, the Scorekeeper sets the mode in Event Manager:
+
+1. Select the **Settings** tab along the top of the window. See :ref:`Settings Menu <settings-menu>`.
+2. Select the *FIRST* Green Light tab in the left bar.
+3. Under **How this event uses Green Light**, choose one of the options below, and select **Save mode**.
 
 **All volunteer roles**
     Queuing, inspection, pit administration, test areas, the FTA notepad and the team notifications. This is the
     default.
 
 **FTA and FTAA only**
-    Only the FTA and FTAA sign in. CSAs hear about their requests through a chat webhook, which the FTA sets up in
+    Besides the Event Admin, only the FTA, FTAA and Scorekeeper sign in. CSAs hear about their requests through a chat webhook, which the FTA sets up in
     *FIRST* Green Light. See :ref:`Chat Notifications (Webhooks) <greenlight-webhooks>`. There are no team
     notifications.
 
@@ -49,10 +53,14 @@ is run by *FIRST* Green Light's Queuers, so the event wizard offers it only on *
 Server Address
 --------------
 
-The **Server address** box, under **This server**, holds the address that volunteer devices browse to. It is used to
-build every access link and QR code. Leave it blank to use the FMS server's field-network address. If volunteers
-cannot reach the page, check this address first. After you change it, select **Save**. Links issued earlier keep the
-old address.
+The **Server address** box, under **This server**, holds the host name or IP address that volunteer devices browse
+to, such as *10.0.100.5* or *fms.local*. Do not type *http://* or a path. The **Port** box next to it holds the port,
+5011 unless *FIRST* Green Light was set up on another. It is used to build every access link and QR code. Leave the
+address blank to use the FMS server's field-network address, which needs port 5011. If volunteers cannot reach the
+page, check this address first.
+
+Select **Save**. If the address or port is not valid, Event Manager says why and does not save. Links issued earlier
+keep the old address.
 
 After you change the server address, reissue the access links.
 
@@ -61,13 +69,10 @@ After you change the server address, reissue the access links.
 The First Link
 --------------
 
-Under **First Event Admin** (or **First FTA**, when the event is on **FTA and FTAA only**), select **Create Event
-Admin link** (or **Create FTA link**). Have the volunteer scan the QR code with their device. **Copy URL** copies the
+Under **First Event Admin**, select **Create Event Admin link**. Have the volunteer scan the QR code with their device. **Copy URL** copies the
 link instead, to send it by message.
 
-An Event Admin link works once. The first person to open one claims it. That person issues every other link. The FTA
-brings in the other FTAs and FTAAs the same way, and sets up the CSA and FTAA chat webhook. See
-:ref:`Chat Notifications (Webhooks) <greenlight-webhooks>`.
+An Event Admin link works once. The first person to open one claims it. That person issues every other link.
 
 Access closes at midnight after the event's last day, and no link can be issued after that.
 
@@ -84,21 +89,25 @@ multi-division event the aggregator's Event Admin issues links for the pooled ro
 4. Have the volunteer scan the QR code with their device. **Copy** copies the link instead. The link is shown only once.
    **Hide link** removes it.
 
+.. image:: ../images/volunteer-access.png
+   :width: 600
+   :align: center
+   :alt: The Volunteer access page, with Queuer chosen under Role and the Issue link button
+
 A wired device on the field network cannot reach the Volunteer network. The checkbox builds the link with the server's
 field-network address instead. It is off to begin with, so leave it off for phones and tablets. The checkbox appears
 only on the event's own server, not on an aggregator.
 
-The FTA and FTAA can issue every role except Event Admin. On **FTA and FTAA only**, they can issue only the FTA and
-FTAA roles.
+The FTA and FTAA can issue every role except Event Admin. On **FTA and FTAA only**, they can issue the FTA, FTAA and
+Scorekeeper roles, and the FTA can also issue Event Admin.
 
-Event Admin, Lead Queuer and LRI links work once: the first person to open one claims it, and anyone who opens it
+Event Admin and Lead Queuer links work once: the first person to open one claims it, and anyone who opens it
 after that sees that it has already been used. Issue a new link for each of these roles. Links for all other roles
 can be reused, so one QR code can be shown to a whole crew of Queuers or Inspectors.
 
 After the Lead Queuer, Inspection Manager and LRI have signed in, each can open **New user** in their
 *FIRST* Green Light menu. It shows a QR code and link that sign a new volunteer in as a Queuer or a Robot Inspector.
-See
-:ref:`Queuer <greenlight-queuer>` and :ref:`Inspection <greenlight-inspection>`.
+See :ref:`New User <greenlight-new-user>`.
 
 Printed Access Sheets
 ---------------------
@@ -107,7 +116,7 @@ The **Green Light Reports** group on the Event Manager :ref:`Reports <reports-re
 hand to the lead volunteers. It appears only when the event uses **All volunteer roles**:
 
 LRI Green Light Access
-    A single-use code for the LRI, and the event's shared Robot Inspector code for the LRI to show inspectors as they arrive.
+    An access code for the LRI, and the event's shared Robot Inspector code for the LRI to show inspectors as they arrive.
     Each run creates a new LRI access link.
 
 Lead Queuer Green Light Access
@@ -129,7 +138,7 @@ QR code notices before they continue. They enter a display name and tap **Contin
 activity history of anything they change, such as an inspection or a queue update.
 
 .. image:: ../images/redeem.png
-   :width: 280
+   :width: 600
    :align: center
    :alt: The Join the event page, showing the role granted and a display name field
 
@@ -153,7 +162,8 @@ Active Links and Sessions
 
 The **Volunteer access** page in *FIRST* Green Light lists **Links not yet used** (role, status and expiry). It also lists **Signed-in
 volunteers** (display name, role, and when the device was last seen). Select **Revoke** on a row, then confirm, to
-turn off a link or to sign a device out. The FTA and FTAA cannot revoke an Event Admin.
+turn off a link or to sign a device out. The FTA and FTAA cannot revoke an Event Admin, except that the FTA can at an
+**FTA and FTAA only** event.
 
 Revoke a session if a device is lost or a volunteer leaves. Revoke a link if the QR code was shared more widely
 than intended.
