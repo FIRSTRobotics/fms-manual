@@ -41,8 +41,8 @@ Ask the LRI for help
     them), **Complete** or **Dismiss**, each with an optional note, and **Reopen** for a completed issue.
 
 Reinspection
-    When a team modifies its robot after its first inspection, request a reinspection with **Add team issue**.
-    Approve it from the **Reinspections** tab of the **Inspection** page. See
+    After the team's first inspection, the page has a **Reinspection** section. Use it to request a reinspection when
+    the team modifies its robot, and to approve a waiting reinspection. See
     :ref:`Reinspections <greenlight-reinspection>`.
 
 Pre-playoff reinspections
