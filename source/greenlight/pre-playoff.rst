@@ -13,7 +13,8 @@ Requesting Pre-playoff Inspections
 
 The Inspection Manager or LRI selects **Request pre-playoff reinspection for all teams**. This queues a request for
 each team that has completed its first inspection. A team that declined is skipped. A line below the button then
-gives the counts: teams requested, teams already requested, and teams not yet through their first inspection. Select the button again later to pick up teams that finish their first inspection after that.
+gives the counts: teams requested, teams already requested, and teams not yet through their first inspection.
+Select the button again later to pick up teams that finish their first inspection after that.
 
 Working the List
 ----------------
