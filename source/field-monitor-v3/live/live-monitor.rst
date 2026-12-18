@@ -22,7 +22,7 @@ Label   Description
 ======  ===========
 DS      Driver Station connectivity.
 Radio   Robot radio connectivity.
-RIO     indicates whether the Driver Station is communicating with the roboRIO.
+RIO     indicates whether the Driver Station is communicating with the robot controller (Systemcore).
 Robot   indicates the current state of the robot.
 ======  ===========
 
@@ -33,10 +33,10 @@ When a robot is fully connected, the statistics section populates with useful me
 ==============  ===========
 Label           Description
 ==============  ===========
-Trip Time       The round trip time taken by the control/status packets between the driver station and the roboRIO, in milliseconds.
+Trip Time       The round trip time taken by the control/status packets between the driver station and the robot controller, in milliseconds.
 BWU             Network bandwidth consumption between the driver station and robot, in megabits per second.
-Missed Packets  Count of control packets that were not acknowledged by the roboRIO.
-Battery         Current voltage and lowest voltage reported by the roboRIO.
+Missed Packets  Count of control packets that were not acknowledged by the robot controller.
+Battery         Current voltage and lowest voltage reported by the robot controller.
 ==============  ===========
 
 Prior to Prestart

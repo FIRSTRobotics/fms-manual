@@ -63,7 +63,7 @@ It also dispatches messages that drive the video displays at the event. The FMS 
 The FMS server does not communicate directly with the robots. All communication is between the FMS server and the Driver Station, including states (Enabled, Disabled, Teleop, Auto, etc), Emergency Stop 
 status, Match Time, and more. If the Driver Station loses connection with the FMS software, the watchdog function onboard the robot halts control and disables the robot.
 
-The FMS server also collects diagnostic status from Driver Stations, field electronics, robot radios, and the National Instruments roboRIO to diagnose issues and log match play. This data includes, 
+The FMS server also collects diagnostic status from Driver Stations, field electronics, robot radios, and the robot controller (Systemcore) to diagnose issues and log match play. This data includes, 
 but is not limited to, ping status, robot code status, packet trip time, bandwidth utilization and battery voltage. All robot data is first communicated from the robot to the driver station, and then from the driver station to the FMS server.
 
 There is a second FMS server included with the field that can be swapped out as a spare at any time. The configurations for both are identical.
@@ -117,7 +117,7 @@ The Head Referee panel includes controls for the LED light strings on the playin
 Robots
 ~~~~~~
 
-Each robot contains, at minimum, a wireless radio and robot controller (roboRIO). The wireless radio is configured in client (bridge) mode to communicate to the Field AP using an assigned SSID 
+Each robot contains, at minimum, a wireless radio and robot controller (Systemcore). The wireless radio is configured in client (bridge) mode to communicate to the Field AP using an assigned SSID 
 and WPA Key, which then communicates with the robot controller and any other devices on the robot at the discretion of the team. At each event, each team is assigned a unique encryption key.
 The key changes between each team's event.
 
@@ -179,17 +179,21 @@ the FMS Field Network, then to the Robot. These packets include control data for
 
 The following ports are opened for communication between your Robot and Driver Station. All other ports are blocked. All ports are bidirectional unless otherwise stated. Check the Game Manual for the up-to-date list for each season.
 
+* UDP 1115: Driver Station-to-ROBOT control data and ROBOT-to-Driver Station status data
+* TCP 1740: Driver Station and ROBOT data stream
 * UDP/TCP 1180 - 1190: Camera Data
-* TCP 1735: SmartDashboard
 * UDP 1130: Dashboard-to-ROBOT control data
 * UDP 1140: ROBOT-to-Dashboard status data
 * HTTP 80: Camera/web interface
 * HTTP 443: Camera/web interface (secure)
 * UDP/TCP 554: Real-Time Streaming Protocol for h.264 camera streaming
 * UDP/TCP 1250: CTRE Diagnostics Server
-* UDP/TCP 5800-5810: Team Use
+* UDP/TCP 4800-4820: Systemcore Services
+* UDP/TCP 5800-5860: Systemcore/WPILib Utilities (e.g. vision streaming, and NetworkTables on TCP 5810)
+* UDP/TCP 5860-5890: Systemcore Hosted IPKs
+* UDP/TCP 5890-5899: Team Use
 
-Teams are permitted to utilize ports 5800-5810 for their own purposes, or any other open ports (other than 1130 and 1140) if not already allocated.
+Teams are permitted to utilize ports 5890-5899 for their own purposes, or any other open ports (other than 1115, 1130, 1140, and 1740) if not already allocated.
 
 Your robot will report data about itself to the Driver Station, which is then, in turn, forwarded to the FMS. This includes data about your robot including what motors are being used, what language it was 
 programmed in, and other metadata. This is then forwarded to *FIRST* for statistical purposes. This process is known as "Usage Reporting", and is discussed at length later in this whitepaper.
@@ -297,7 +301,7 @@ Match Prestart
 During Prestart, configurations are deployed to the networking systems that comprise the FMS to setup team-specific VLANs, IP addresses, security settings, etc. During this time, the LED signs on each 
 Player Station are updated to reflect the teams configured to play in the upcoming match.
 
-After Prestart, each Driver Station connected to the FMS displays "FMS Connected" on the dashboard software. If a team is located in the wrong Player Station, the dashboard software indicates the correct 
+After Prestart, each Driver Station connected to the FMS displays "FMS Connected" in the Driver Station software. If a team is located in the wrong Player Station, the Driver Station software indicates the correct 
 Player Station to which the team should move.
 
 A match cannot start until the state of all Player Stations is known. The two states which permit a match to start are:

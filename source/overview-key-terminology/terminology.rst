@@ -1,7 +1,6 @@
 .. _overview-terminology:
 
 Terminology
-===========
 
 This manual uses these terms. **The official definitions and descriptions of field components are in the FRC Game
 Manual.**
@@ -80,6 +79,9 @@ Manual.**
    scope
       The divisions a pooled volunteer's session covers: one location, or **All divisions**. The aggregator's Event
       Admin sets it.
+
+   Systemcore
+      Control system "brain" manufactured by Limelight and required on each FRC Robot
 
    Vivid
       The manufacturer of the FRC robot radio that went into service in late 2024.
