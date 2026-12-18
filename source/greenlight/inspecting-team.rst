@@ -40,26 +40,10 @@ Ask the LRI for help
     The Inspection Manager and LRI work these issues from the **Issues** page. They use **Start** (which assigns the issue to
     them), **Complete** or **Dismiss**, each with an optional note, and **Reopen** for a completed issue.
 
-Request reinspection
-    When a team has modified its robot and needs it inspected again, a reinspection recorded in either of two ways.
-    Choose **Add team issue**, then the type **Reinspection (robot modified)**. Or use **Request reinspection** in the
-    **Reinspection** section of the team's inspection page.
-
-    Reinspection is offered only after the team has completed its first inspection. Until then, the form explains why
-    it is unavailable. Only one such request can be open for a team at a time. A reinspection also appears on the
-    **Issues** page as an issue for the robot inspectors.
-
-    After the reinspection is done, anyone in the inspection roles completes it with **Approve reinspection** on the
-    team's inspection page. If the team has not checked in at the event, *FIRST* Green Light asks you to confirm first.
-    The form has an optional **New robot weight**. A weight replaces the recorded robot weight. If you leave it blank,
-    the log notes that no new weight was collected. A weight above the recorded total inspected weight is refused,
-    and the reinspection stays open. The team's page lists each weight under **Robot weight history**.
-
-    A request sends a **Reinspection requested** notification to the LRI and the Robot Inspectors.
-
-    The team's page under **Teams** (in the Event menu) lists every reinspection for that team, open or completed,
-    with who asked, who approved it and when. Open reinspections are also on the **Reinspections** tab of the
-    **Inspection** page.
+Reinspection
+    When a team modifies its robot after its first inspection, request a reinspection with **Add team issue**.
+    Approve it from the **Reinspections** tab of the **Inspection** page. See
+    :ref:`Reinspections <greenlight-reinspection>`.
 
 Pre-playoff reinspections
     Pre-playoff inspections are requested, worked and declined from the **Pre-playoff** tab of the **Inspection**

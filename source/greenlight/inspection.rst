@@ -16,12 +16,16 @@ do, and how each gets into *FIRST* Green Light, see :ref:`Inspection Roles and A
 The **Inspection** page lists every team's inspection, with tabs for reinspections and pre-playoff inspections.
 See :ref:`The Inspection Page <greenlight-inspection-page>`. Selecting a team opens the team's inspection page,
 where you check the team in and work the checklist. See :ref:`Inspecting a Team <greenlight-inspection-team>`.
+For a robot changed after its first inspection, see :ref:`Reinspections <greenlight-reinspection>`. For the
+check of every robot before playoffs, see :ref:`Pre-playoff Inspections <greenlight-pre-playoff>`.
 
 .. toctree::
    :hidden:
 
    inspection-page
    inspecting-team
+   reinspection
+   pre-playoff
    inspection-manager-lri
    inspection-roles
    inspection-before-start

@@ -11,7 +11,8 @@ waiting in it:
     Every team's first inspection, grouped by state. The count and bar across the top show how many teams are
     inspected. Select it to open **Details**, a key to the colors.
 **Reinspections**
-    The open reinspections, whether requested from **Add team issue** or from a team's inspection page.
+    The reinspections teams have asked for and that are still waiting, where you approve them. See
+    :ref:`Reinspections <greenlight-reinspection>`.
 **Pre-playoff**
     The pre-playoff inspection list. See :ref:`Pre-playoff Inspections <greenlight-pre-playoff>`.
 
@@ -56,22 +57,3 @@ It leaves the status board, the Not started list and the inspection counts.
    :width: 600
    :align: center
    :alt: The Inspection page as seen by the Inspection Manager
-
-.. _greenlight-pre-playoff:
-
-Pre-playoff Inspections
------------------------
-
-Pre-playoff inspections typically occur as teams exit the field after their final match.
-The Inspection Manager or LRI selects **Request pre-playoff reinspection for all teams**, which queues a request
-for each team. These requests do not send notifications. The list is in match order; **Sort by** changes it to
-**Final match** or **Team number**.
-
-A team can decline its pre-playoff inspection. Any inspection role records it on the team's behalf with
-**Decline** on the team's card, giving a reason if there is one. Only the Inspection Manager and LRI can take a
-decline back with **Undo decline**. The team returns to the state it would otherwise be in. A request the decline
-cancelled is waiting again. A team that had not yet been asked is requested the next time the request for all
-teams is used. The decline and the undo are both in the inspection log with who, when and why.
-
-The Scorekeeper's **Pre-Playoff Inspection** report in Event Manager lists every team with its pre-playoff status,
-who recorded it and when, and the reason for a decline.
