@@ -18,14 +18,13 @@ can read them, mark one read, or **Mark all read**. Select a notification to ope
    :alt: The notification list with the Notifications on this device card above the unread notifications
 
 While *FIRST* Green Light is open, the same notification also appears as a notice across the top of the page for everyone it
-is addressed to. The notice fades after a few seconds.
+is addressed to.
 
 Some roles can also have notices posted to a chat channel. That is separate from the bell and from phone
 notifications. See :ref:`Chat Notifications (Webhooks) <greenlight-webhooks>`.
 
 Notices without a bell entry
     A robot inspector who has a team's checklist open is told when that team is queued for a practice match.
-    A save that failed also shows a notice.
 
 .. _greenlight-phone-notifications:
 
@@ -36,13 +35,8 @@ A volunteer can also get notifications on their phone or tablet when *FIRST* Gre
 locked. A volunteer turns them on from the **Notifications on this device** card at the top of the Notifications page.
 While *FIRST* Green Light is on screen, the bell shows the notification instead.
 
-To turn them on, select **Turn on**. The device then asks for permission to show notifications. Allow it. The device
-asks only when you select **Turn on**, never on its own. When they are on, the card has:
-
-* **Notify me about**, a checkbox for each kind of notification your role gets: **Announcements**, **Schedule**,
-  **Queue**, **Field calls**, **Issues**, **Inspection**, **Teams and pit map** and **Green Light updates**.
-* **No sound or vibration**, to show notifications quietly.
-* **Turn off**.
+To turn them on, select **Turn on**, and allow the device to show notifications. Use **Notify me about** to choose the
+kinds you get, **No sound or vibration** to show them quietly, and **Turn off** to stop them.
 
 Which devices can get notifications
     * Android phones and tablets in Chrome, and Fire tablets in Silk, work in the browser. You do not have to add *FIRST* Green Light
@@ -58,11 +52,8 @@ Which devices can get notifications
 When they stop
     * When a volunteer signs out, they stop on that device. On a shared tablet, they start off for the next volunteer, who selects
       **Turn on** for themselves.
-    * They end with the event.
     * If the device clears *FIRST* Green Light's data, or the app is removed from the home screen, the card shows
       **Off** the next time *FIRST* Green Light opens. Select **Turn on** again.
-    * Each volunteer gets notifications on up to five devices. When a volunteer turns them on for a sixth device, the device used
-      least recently loses them.
 
 If notifications are blocked
     If permission was refused, the card says notifications are blocked, and *FIRST* Green Light cannot ask again.
@@ -114,13 +105,12 @@ What Creates a Notification
      - A match that queues within the next hour is added, replayed or removed, or its queue time moves 10 minutes or
        more since the last notice. One notification lists the changes at one level.
      - Lead Queuer, Queuer
-   * - Match is now queuing soon
-     - *FIRST* Green Light moves a match to **Queuing soon** at its queue time, at an event whose queuers use Green
-       Light. This is automatic, once for each match, at the practice, qualification and playoff levels.
+   * - Match is queuing soon or now queuing
+     - *FIRST* Green Light moves a match to **Queuing soon** five minutes before its queue time, and to **Now
+       queuing** at its queue time, at an event whose queuers use Green Light. A match sends two.
      - Lead Queuer, Queuer
    * - Time to queue a match
      - A match reaches its queue time and is not already queuing, at an event whose queuers do not use Green Light.
-       This is automatic, once for each match, at the practice, qualification and playoff levels.
      - Lead Queuer, Queuer
    * - Backup team
      - The Scorekeeper brings a backup team into a playoff match at prestart.
@@ -144,7 +134,8 @@ What Creates a Notification
        notification.
      - LRI, Robot Inspector
    * - Ready to resume
-     - Someone marks a paused team **Ready to resume**. Not sent when the inspector marked it themselves.
+     - Someone marks a paused team **Ready to resume**. Not sent when the inspector marked it themselves, or when
+       the team's hold timer ran out.
      - The one inspector who was working the team, whatever role they are signed in as
    * - Asked to come to the field: robot inspector
      - The FTA or FTAA uses **Field call** and chooses **Robot inspector**. The notification shows the reason, if one is given.
@@ -170,15 +161,12 @@ What Creates a Notification
      - Event Admin, Pit Administration
    * - Flagged for LRI
      - A checklist item stays flagged for the LRI. The first notification comes when the oldest flag is 15 minutes old.
-       It gives the number of flags and the age of the oldest. It repeats every 30 minutes while the flags change, and
-       every 2 hours if they do not. It opens the flagged list.
+       It gives the number of flags and opens the flagged list.
      - LRI
    * - Green Light update
      - An update is ready, installed, rolled back or blocked. It opens the Green Light update page.
      - FTA, Event Admin
    * - Event farewell
-     - Access to the event ends. It thanks the volunteer and says that *FIRST* Green Light can be deleted from the
+     - Near the end of the event. It thanks the volunteer and says that *FIRST* Green Light can be deleted from the
        device.
      - Everyone
-
-Each issue, reinspection and field call makes its own notification, so sending twice sends two.

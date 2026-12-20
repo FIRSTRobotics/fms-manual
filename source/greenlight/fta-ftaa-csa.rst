@@ -3,8 +3,8 @@
 FTA / FTAA / CSA
 ================
 
-The FTA and FTAA roles use two pages to track problems on the field: **Current Match** and
-:ref:`Issues <greenlight-issue-management>`. The CSA works the issues that are raised to the CSA with the issue
+The FTA and FTAA roles use two pages to track problems on the field: :ref:`Current Match <greenlight-current-match>` and
+:ref:`Issues and Notes <greenlight-issue-management>`. The CSA works the issues that are raised to the CSA with the issue
 management workflow.
 
 The FTA and FTAA can also call other volunteer roles to the field, and file issues for them.
@@ -23,9 +23,6 @@ The FTAA differs from the FTA in three ways:
 * The FTAA cannot read, close or add a note to LRI issues. The FTA can.
 * The FTAA cannot edit or delete notes and replies written by others. The FTA can.
 
-The FTA and FTAA record what happens in each match on :ref:`Current Match <greenlight-current-match>`, which
-also has the :ref:`field monitor <greenlight-field-monitor>` and :ref:`field calls <greenlight-field-call>`.
-
 Other FTA and FTAA Pages
 ------------------------
 
@@ -35,7 +32,7 @@ Other FTA and FTAA Pages
   chat channel. See :ref:`Chat Notifications (Webhooks) <greenlight-webhooks>`.
 * **Announcements**, for the FTA only, posts and manages announcements to teams. See
   :ref:`Announcements <greenlight-announcements>`.
-* **Manage Test Areas** and **Event settings** (FTA only), work as described in
+* **Manage Test Areas** and **Event settings**, work as described in
   :ref:`Test Area Manager <greenlight-test-area-manager>` and :ref:`Event Settings <greenlight-event-settings>`.
 * **Export**, under **Event**, downloads the issues, notes and schedules. See
   :ref:`Export <greenlight-export>`.
@@ -69,8 +66,7 @@ home page, **Field calls and issues**, combines all the divisions:
 
 * **Field calls** lists each FTA or FTAA waiting for a CSA, with the division it came from, and who is on the way.
   **I'm coming** answers a call, as in the bell. **Mark seen** clears a
-  call from your list only; other CSAs still see it until they mark it too. A call that nobody marks leaves the list
-  after 30 minutes, and an FTA still waiting then calls again.
+  call from your list only; other CSAs still see it until they mark it too. 
 * **CSA issues** lists the outstanding issues raised to the CSA in every division. Opening one shows it in its own
   division, and changes go to that division.
 

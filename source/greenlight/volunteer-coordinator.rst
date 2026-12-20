@@ -6,42 +6,20 @@ Volunteer Coordinator
 The Volunteer Coordinator posts announcements to volunteers, or to everyone, from the **Volunteer Announcements** page.
 It works the same way as the Pit Administration's page. Under **Send to**, choose **Volunteers** (the default) or
 **Everyone (teams and volunteers)**. See :ref:`Announcements <greenlight-announcements>` for posting,
-scheduling, editing and withdrawing. The Volunteer Coordinator cannot hold an announcement for manual release.
+scheduling, editing and withdrawing.
 
 Announcements to **Everyone** are listed here and on the Pit Administration's page, and either page can edit, cancel or
 withdraw them. One that Pit Administration is holding for manual release is listed here too. You can change its text, time
-and priority, but only Pit Administration can release it, post it immediately or change who it is sent to.
+and priority. Pit Administration releases it, posts it immediately or changes who it is sent to.
 
-**Volunteer Announcements** is the Volunteer Coordinator's only announcements page. It lists the announcements that
-are sent and scheduled, and posts new ones. The Volunteer Coordinator does not have **Posted Announcements**. Other
-volunteers see volunteer announcements on **Posted Announcements**, marked as volunteer announcements, with
-**Priority announcements** listed first. Announcements to volunteers only are not shown to teams.
+Other volunteers read volunteer announcements on **Posted Announcements**. Teams do not see announcements to
+**Volunteers**.
 
-If someone else cancels, withdraws or releases an announcement while you edit it, the edit closes. An alert says why
-and shows the text that was not saved. This also applies to Pit Administration and the FTA.
+Posting to **Volunteers** or **Everyone** notifies every volunteer. A scheduled announcement
+notifies when it is released, not when it is saved. See
+:ref:`What Creates a Notification <greenlight-notification-events>`.
 
-Posting to **Volunteers** creates a **Volunteer announcement** notification, and posting to **Everyone** an
-**Announcement** notification, for every volunteer except whoever posted it. A scheduled announcement creates its
-notification when it is released, not when it is saved. Editing, cancelling and withdrawing do not create a
-notification, and withdrawing does not remove one already sent.
-
-See :ref:`What Creates a Notification <greenlight-notification-events>` for the notifications the Volunteer Coordinator
-receives.
-
-.. _greenlight-event-status:
-
-Event Status
-------------
-
-**Event status** gives the Volunteer Coordinator, and the Event Manager role, a view of how the event is going. It is
-read only. It shows:
-
-* The next match with its estimated start, how far the schedule is ahead or behind, and how many replays there are.
-* How many teams have checked in, with a bar.
-* Each test area and how long its wait is.
-* Inspection progress, with a bar split by state. Tap the bar for a key.
-
-The Event Manager role is a volunteer role for someone who watches the event. It is not the Event Manager app.
+The Volunteer Coordinator also has **Event status**. See :ref:`Event Status <greenlight-event-status>`.
 
 .. _greenlight-volunteer-coordinator-multi-division:
 

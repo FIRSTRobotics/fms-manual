@@ -12,15 +12,11 @@ Requesting Pre-playoff Inspections
 ----------------------------------
 
 The Inspection Manager or LRI selects **Request pre-playoff reinspection for all teams**. This queues a request for
-each team that has completed its first inspection. A team that declined is skipped. A line below the button then
-gives the counts: teams requested, teams already requested, and teams not yet through their first inspection.
-Select the button again later to pick up teams that finish their first inspection after that.
+each team that has completed its initial inspection, except teams that declined. The requests do not send
+notifications. Select the button again later to pick up teams that finish their initial inspection after that.
 
 Working the List
 ----------------
-
-The count at the top of the tab shows how many teams are done, such as *12 of 40 complete*. The list can be sorted in
-**Final match** or **Team number** order.
 
 Any inspection role can work the list:
 
@@ -28,8 +24,8 @@ Any inspection role can work the list:
 2. Optionally, enter **Inspector notes**.
 3. Select **Mark completed**.
 
-A completed card shows its notes and who completed it. Select **Reopen** to put it back on the list. You can also
-approve a waiting pre-playoff inspection from the **Reinspection** section of the team's inspection page.
+Select **Reopen** to put a completed card back on the list. You can also approve a waiting pre-playoff inspection
+from the **Reinspection** section of the team's inspection page.
 
 Declining
 ---------
@@ -40,10 +36,7 @@ A team can decline its pre-playoff inspection. Any inspection role records it on
 2. Optionally, give a **Reason (optional)**.
 3. Select **Record decline**.
 
-Declined teams move to the **Declined** list, with who recorded it, when, and the reason.
-
-Only the Inspection Manager and LRI can take a decline back, with **Undo decline**. The team returns to the state it
-would otherwise be in.
+The Inspection Manager and LRI can take a decline back with **Undo decline**.
 
 History
 -------

@@ -25,11 +25,9 @@ Android phone or tablet, or Fire tablet
     Tap **Install**. If the card has no **Install** button, open the browser menu, then tap **Install app** or
     **Add to Home screen**.
 
-**Remind me later** hides the card for an hour. **Don't show again** hides it on that device for good. You can
-still install from the browser menu, or from **Share** on an iPhone or iPad.
+If you hide the card, you can still install from the browser menu, or from **Share** on an iPhone or iPad.
 
-The installed app is named for the event, with the event code first, such as *MNDU - FIRST Green Light*, so the
-icons from different events can be told apart.
+The installed app is named for the event, such as *GL MNDU*.
 
 *FIRST* Green Light works only for the event you installed it at. After the event, delete it from your device like
 any other app. At your next event, install it again from that event's link.

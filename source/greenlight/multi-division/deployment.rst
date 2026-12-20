@@ -10,10 +10,11 @@ What You Need
 -------------
 
 * **An aggregator machine.** It must not be one of the divisions' FMS servers. It runs SQL Express and the
-  *FIRST* Green Light web host from the same FMS build as the divisions.
+  *FIRST* Green Light web host from an FMS build compatible with the divisions' (see :ref:`Upgrading
+  <greenlight-md-upgrading>`).
 * **A backbone.** A switch that links the aggregator to every division's FMS server, cabled separately from the
   venue network and the field networks.
-* **A way for volunteers to reach the aggregator.** Either a volunteer WLAN that *FIRST* provides, on which the
+* **A way for volunteers to reach the aggregator.** Either a volunteer WLAN that the event provides, on which the
   aggregator is the only host, or the *FIRST* Green Light remote-access gateway over the venue internet. An event uses one or
   the other.
 * **A front-door hostname** for the event, such as ``gl.example.org``, with a certificate for it. Every volunteer
@@ -31,7 +32,7 @@ Every truck uses the same field addresses, so the backbone gives each server a s
   network.
 
 On each division's FMS server, set the firewall on the backbone interface to allow inbound traffic only from the
-aggregator's address. Allow it only to the *FIRST* Green Light port (5010 unless configured otherwise).
+aggregator's address. Allow it only to the *FIRST* Green Light port (5010).
 
 Hostname and Certificate
 ------------------------
@@ -72,8 +73,7 @@ Volunteer WLAN
             }
           }
 
-       This replaces the web host's default listener. The aggregator does not need one on 5010, because it only
-       makes outgoing connections to the divisions.
+       This replaces the web host's default listener.
     4. Have the WLAN's DNS answer the name with the aggregator's WLAN address. Also publish the same record in
        public DNS: phones that use encrypted DNS skip the WLAN's resolver.
     5. Restart the *FIRST* Green Light service. Browse to the front door from a phone on the WLAN. The browser shows
@@ -82,13 +82,22 @@ Volunteer WLAN
 Set Up the Aggregator
 ---------------------
 
-1. Install SQL Express and the *FIRST* Green Light web host on the aggregator, from the same build as the divisions.
-2. In the web host's ``appsettings.json``, turn on aggregator mode and set the front door:
+1. Install SQL Express and the *FIRST* Green Light web host on the aggregator, from a build compatible with the
+   divisions'.
+2. In the web host's ``appsettings.json``, select the aggregator host, turn on aggregator mode and set the front
+   door and the connection strings:
 
    .. code-block:: json
 
       {
-        "*FIRST* Green Light": {
+        "ConnectionStrings": {
+          "FRCDbEventContext": "<event database connection string, with {0} for the event code>",
+          "GreenLightSystemContext": "<system database connection string>"
+        },
+        "GreenLightHost": {
+          "Adapter": "Aggregator"
+        },
+        "GreenLight": {
           "Aggregator": {
             "Enabled": true,
             "FrontDoorUrl": "https://gl.example.org/",
@@ -98,18 +107,17 @@ Set Up the Aggregator
         }
       }
 
+   ``GreenLightHost:Adapter`` must be ``Aggregator``: without it the web host looks for an FMS on the same machine.
    ``FrontDoorUrl`` is a scheme and hostname only, with no path. ``BackboneAddress`` and ``MemberPort`` can be left
-   out when they are the defaults shown. ``ConnectionStrings`` point at the aggregator's own SQL Express.
-3. Give **Green Light Aggregator Setup** (``FMS.GreenLight.AggregatorSetup``) the same two connection strings and
-   front door in its own ``appsettings.json``. It refuses to start until they are set.
+   out when they are the defaults shown. Both connection strings point at the aggregator's own SQL Express.
+3. Give **Green Light Aggregator Setup** (``FMS.GreenLight.AggregatorSetup``) the same two connection strings,
+   ``GreenLightHost:Adapter`` and ``GreenLight:Aggregator:FrontDoorUrl`` in its own ``appsettings.json``. It refuses
+   to start until they are set.
 4. Run **Green Light Aggregator Setup**. If no event is active, enter the parent event: the District Championship
    or Championship the divisions belong to. Enter its event code, name, city, state or province, country, and start
    and end dates. Select **Create parent event**.
 5. Select **Create Event Admin link** and scan the QR code. That device is now the aggregator's Event Admin.
    Do everything else from *FIRST* Green Light on that device.
-
-The aggregator's event never syncs to the cloud. Each division syncs its own data, as it does at a single-field
-event.
 
 The aggregator's Event Admin finds the pages below under **Settings**: **Members**,
 **Locations**, **Pooled access** and **Pooled sessions**.
@@ -119,8 +127,7 @@ The aggregator's Event Admin finds the pages below under **Settings**: **Members
 Pair the Divisions
 ------------------
 
-Each division, and the finals event, is a **member**. Pairing a member gives the aggregator a key for that
-member's event and tells the member where the front door is.
+Each division, and the finals event, is a **member**. Pair each member with the aggregator.
 
 On the aggregator's **Members** page:
 
@@ -135,24 +142,18 @@ On that division's Event Manager:
 2. Open **Settings**, then the **Green Light** tab. Under **Multi-division aggregator**, scan or paste the pairing
    code (it starts with ``glpair1.``). Select **Pair with aggregator**.
 
-Event Manager refuses to pair when:
+Event Manager refuses to pair in these cases:
 
-* no event is active;
-* the event already has test areas of its own, because test areas are run from the aggregator. Delete them on the
-  division's **Manage Test Areas** page, then pair again;
-* the event is already paired with an aggregator;
-* this server does not have the code's backbone address on any network interface. Check the cabling and the
+* The event has test areas of its own. Delete them on the division's **Manage Test Areas** page, then pair again.
+* This server does not have the code's backbone address on any network interface. Check the cabling and the
   address set at truck setup, and that the code is for this truck's slot.
 
-After pairing, the Green Light tab says which backbone address the division uses and the front door volunteers use. The
-member appears as **Reachable** on the aggregator's **Members** page within a minute.
+The member appears as **Reachable** on the aggregator's **Members** page within a minute.
 
 Member Status
 ~~~~~~~~~~~~~
 
-Each member on the **Members** page shows its status, backbone address, event, build and when it was last seen.
-The status is **Reachable**, **Stale since** a time, **Offline**, **Different build**, **Not paired** or **Not
-checked yet**. A member that needs attention is framed in amber, with the reason under its name. The reasons are:
+The **Members** page shows a reason under a member that needs attention. The reasons are:
 
 * Waiting for the Scorekeeper to enter the pairing code.
 * No answer at the backbone address: check the cabling and that the division's server is running.
@@ -161,8 +162,8 @@ checked yet**. A member that needs attention is framed in amber, with the reason
 * The member is paired as a different kind, or another slot is already paired with this event.
 * The member belongs to a different parent event (see below).
 * Team conflict: some of its teams are already in another division. A team can belong to only one division.
-* The member runs a different build, with the aggregator's build shown. Its own volunteers keep working, but it is
-  left out of every pooled view and the shared test areas until the builds match.
+* The member runs an incompatible build, with the aggregator's pooled contract shown. Its own volunteers keep
+  working, but it is left out of every pooled view and the shared test areas until its build is compatible.
 
 **New pairing code** replaces a member's code, and the member loses pooled access until it is paired again.
 **Unpair**, on either side, stops the aggregator routing volunteers to that member. Both ask for confirmation.
@@ -171,17 +172,15 @@ The Same Championship
 ~~~~~~~~~~~~~~~~~~~~~
 
 Each championship division reports which championship it belongs to. The first one to report sets the
-championship for the aggregator. The **Members** page shows it at the top. The aggregator refuses a member from a
-different championship. This catches a pairing code scanned at a neighboring event or reused from an earlier one.
-**Reset championship** forgets it, and the next division to answer sets it again.
+championship for the aggregator, and the aggregator refuses a member from a different championship. This catches a
+pairing code scanned at a neighboring event or reused from an earlier one. **Reset championship** forgets it, and the
+next division to answer sets it again.
 
 Define the Locations
 --------------------
 
 On the **Locations** page, add a location for each pit area and tick the divisions in it, then **Save divisions**.
 An event with one pit area for every division needs no locations: **All divisions** is always available.
-
-A location that a session or a test area still uses cannot be deleted. The page lists what to re-scope first.
 
 Issue Access
 ------------
@@ -191,8 +190,8 @@ Pooled Roles
 
 The aggregator's Event Admin issues pooled links on the **Pooled access** page. Choose the role, and for Pit
 Administration and Test Area Manager the starting scope. Then select **Issue link**. The page shows the link once.
-Scan it, or copy it and send it. Like a division's links, pooled links can be reused by a whole crew. The list below the
-form shows each link's scope and when it expires, with **Revoke**.
+Scan it, or copy it and send it. Like a division's links, pooled links can be reused by a whole crew. Use **Revoke** in
+the list below the form to turn a link off.
 
 The roles are CSA, Pit Administration, Test Area Manager, Volunteer Coordinator and **Entrance queuer**.
 
@@ -221,11 +220,17 @@ Add the finals as a member of kind **Finals**. Pair it on its field's FMS server
 uses two fields. When the finals run on a truck that already hosted a division, enter that truck's existing
 backbone index under **Backbone index**. Do not take a new one.
 
+.. _greenlight-md-upgrading:
+
 Upgrading
 ---------
 
-Pooled views need every member on the same build as the aggregator. Upgrade the aggregator and every truck in the
-same window, between event days. The order does not matter, and members rejoin on their own when the builds match.
+Members do not need the aggregator's exact build. A member is compatible when its build has the same pooled contract
+and the same build configuration as the aggregator's. A hotfix does not change the pooled contract, so one truck can
+take a hotfix on its own.
+
+An upgrade that changes the pooled contract needs the aggregator and every truck upgraded in the same window,
+between event days. The order does not matter, and members rejoin on their own once their builds are compatible.
 
 When Something Fails
 --------------------
@@ -244,8 +249,8 @@ When Something Fails
      - Every volunteer except field staff loses access. Matches are not affected. Swap in the spare.
    * - Venue internet down (remote-access gateway only)
      - Every remote volunteer loses access. Field staff, divisions and the aggregator keep running.
-   * - A member on a different build
-     - Left out of pooled views and the shared test areas until the builds match.
+   * - A member on an incompatible build
+     - Left out of pooled views and the shared test areas until its build is compatible.
 
 Spare Aggregator
 ~~~~~~~~~~~~~~~~

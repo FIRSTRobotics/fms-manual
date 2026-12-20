@@ -102,6 +102,7 @@ FMS Manual
    greenlight/pit-administration
    greenlight/test-area-manager
    greenlight/volunteer-coordinator
+   greenlight/event-status
    greenlight/event-setup/index
    greenlight/multi-division/index
 

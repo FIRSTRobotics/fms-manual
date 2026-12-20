@@ -72,24 +72,22 @@ Locations
 
 A **location** is a pit area: a named group of divisions, such as *Hall A* with four divisions in it. The
 aggregator's Event Admin defines locations. They decide which divisions a CSA, Pit Administration desk or Test
-Area Manager works with. A queuing entrance is not a location; an entrance queuer picks fields instead.
+Area Manager works with. An entrance queuer picks fields instead.
 
 .. _greenlight-multi-division-pooled:
 
 What Pooled Volunteers See
 --------------------------
 
-A pooled volunteer's header shows their scope (a location, or **All divisions**) and whether the device is
-connected. Under it, a strip lists each division in the scope. A division that is working shows its name alone.
-One that is not shows why:
+A pooled volunteer sees a strip that lists each division in their scope (a location, or **All divisions**). A
+division that is not working shows why:
 
 * **stale since** a time: the division did not answer just now, and the page is showing what it last sent
 * **offline**: the division cannot be reached
 * **different version**: the division runs a different FMS build from the aggregator
 * **unpaired**: the division is no longer paired with the aggregator
 
-The menu holds **Home**, the role's own pages, and **Your Access**. A team or an issue that you open shows that
-division's own page, with the division named at the top. Changes made there go to that division.
+A team or an issue that you open shows that division's own page. Changes made there go to that division.
 
 Notifications from a division are labelled with its name, and a pooled volunteer receives only those for the
 divisions in their scope. An announcement posted to several divisions arrives as one notification, not one per
@@ -113,8 +111,6 @@ own.
 * The queue runs as at a single-field event. Teams from every division in the area's location wait in one
   line.
 * Teams still join from the cloud test-area page.
-
-There are no test areas at finals.
 
 Finals
 ------

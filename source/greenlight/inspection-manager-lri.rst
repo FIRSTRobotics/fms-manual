@@ -3,11 +3,11 @@
 Inspection Manager and LRI
 ==========================
 
-These two roles also have:
+In addition to the access that the Robot Inspectors have, the Inspection Manager and LRI roles also have:
 
 LRI items
     A link on the **Inspection** page. Lists the checklist items flagged for the LRI, with the inspector's note.
-    Open an item to read it and clear the flag.
+    Open an item to read it. Only the LRI can clear a flag, with **Clear LRI flag** on the item in the team's checklist.
 
     .. image:: images/inspection-flagged.png
        :width: 600
@@ -35,18 +35,11 @@ LRI Only
 --------
 
 Inspectors
-    Lists every volunteer signed in as a Robot Inspector, and anyone else who has inspected a team. Each row gives the
-    team and pit the person is inspecting now, and how many teams they have finished that are still Inspected. An inspector who
-    has not started yet still has a row. Inspectors are listed by display name.
+    Shows which team each Robot Inspector is inspecting now, and how many teams they have finished.
 
 Inspection durations
-    Under **Reports**. Lists each team's first inspection with when it was checked in and finished. It gives the overall time
-    (check-in to certification, waiting and pauses included) and the active time (the stretches it was In progress).
-    It also gives the checklist time, from the first checklist change to the last. It gives how many times an
-    inspector took it up, and every inspector who took it up, worked its checklist or certified it. Sort by team
-    number, longest overall, longest active or longest checklist. The page also gives how many are finished and
-    under way, and the average times of the finished ones. **Export durations (CSV)** downloads it, with the checklist
-    time after the active time. Reinspections are not timed.
+    Under **Reports**. Shows how long each team's initial inspection took. **Export durations (CSV)** downloads it.
+    Reinspections are not timed.
 
 Export all notes (CSV)
     On the **LRI items** page. Downloads every inspection note.
@@ -60,8 +53,8 @@ Event export
 Inspection Status Board
 -----------------------
 
-The inspection status board is a page for a wall display or monitor in the inspection area. It does not require
-a sign-in. Open ``/inspection-status`` on the *FIRST* Green Light address, or follow the **Inspection Status** link on the
+The inspection status board is a page for a wall display or monitor in the inspection area.
+Open ``/inspection-status`` on the *FIRST* Green Light address, or follow the **Inspection Status** link on the
 *FIRST* Green Light sign-in pages.
 
 .. image:: images/inspection-status-board.png
@@ -69,22 +62,7 @@ a sign-in. Open ``/inspection-status`` on the *FIRST* Green Light address, or fo
    :align: center
    :alt: The inspection status board on a 1920x1080 display: the pit map colored by inspection state, and two lists
 
-The board shows:
-
-* Across the top, how many checklist items are checked, and the number of teams inspected out of the total with a
-  bar split by state. After every team has had its first inspection and pre-playoff inspections have been requested,
-  the count becomes playoff inspections done out of those requested.
-* The pit map, cropped to the pits, with each pit colored and badged by its team's inspection status. A bar
-  along the bottom of each pit shows how much of its checklist is checked. A corner triangle shows that a group
-  has work waiting on the team. It is lower left for the LRI, lower right for a CSA and upper right for the Robot
-  Inspectors. A key below the map lists only what is in use. A team with a reinspection waiting is marked on its
-  pit.
-* Beside the map, the **Ready to resume** (when there are any), **Not started** and **Paused** lists, each with the
-  team number, name, pit and how long the team has waited. Not started teams are in the order set on the
-  Inspection page, including any reordering by the LRI. Long lists show the first teams and a count of the rest.
-* **Pre-playoff inspections**, once any are requested: the teams still waiting, under a heading for each final
-  qualification match.
-* **Reinspection requests** that teams asked for, while any are waiting.
-
-After every team is inspected, the map is colored by reinspection instead and the first three lists give way to the
-reinspection requests.
+The board colors each team's pit by its inspection state, and lists the teams that are waiting to start, paused or
+ready to resume. A small **LRI**, **RI** or **CSA** tag on a pit shows that the LRI, the Robot Inspectors or a CSA has
+work waiting on the team. After every team has had its initial inspection, the board shows pre-playoff inspections and
+reinspection requests instead.
