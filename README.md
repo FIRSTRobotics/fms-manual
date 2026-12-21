@@ -40,6 +40,6 @@ Then build by running ``make html``.
 
 ## Styleguide
 
-Styleguide is duplicate of [frc-docs](https://docs.wpilib.org/en/latest/docs/contributing/frc-docs/style-guide.html)
+See [STYLE_GUIDE.md](STYLE_GUIDE.md).
 
 In case of conflict with the official FRC Game Manual- the Game Manual is the official source.
