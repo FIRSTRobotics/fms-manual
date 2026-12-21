@@ -127,3 +127,8 @@
 	    white-space: normal !important;
 	}
 }
+
+/* Leave a blank line between a screenshot and the text after it. */
+.rst-content img.align-center {
+	margin-bottom: 24px;
+}

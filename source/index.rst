@@ -13,10 +13,20 @@ FMS Manual
    overview-key-terminology/index
 
 .. toctree::
+   :maxdepth: 2
+   :caption: Scorekeeper Reference
+
+   scorekeeper-reference/overview/overview
+   scorekeeper-reference/step-by-step/index
+   scorekeeper-reference/software-updates/index
+   scorekeeper-reference/non-standard-playoffs/index
+
+.. toctree::
    :maxdepth: 3
    :titlesonly:
    :caption: Event Manager (FMS)
 
+   event-manager/system-requirements/index
    event-manager/navigation-and-indicators/index
    event-manager/event-wizard/index
    event-manager/match-play-test/index
@@ -69,11 +79,31 @@ FMS Manual
    :maxdepth: 2
    :caption: Audience Display
 
-   audience-display/about/index
+   audience-display/system-requirements/index
    audience-display/about-web/index
    audience-display/configuration/index
    audience-display/displays/index
    audience-display/automation/index
+
+.. toctree::
+   :maxdepth: 2
+   :caption: FIRST Green Light
+
+   greenlight/index
+   greenlight/install
+   greenlight/using-greenlight
+   greenlight/notifications
+   greenlight/issue-management
+   greenlight/fta-ftaa-csa
+   greenlight/current-match
+   greenlight/match-classifier
+   greenlight/inspection
+   greenlight/queuer
+   greenlight/pit-administration
+   greenlight/test-area-manager
+   greenlight/volunteer-coordinator
+   greenlight/event-setup/index
+   greenlight/multi-division/index
 
 .. toctree::
    :maxdepth: 2
@@ -89,15 +119,6 @@ FMS Manual
    off-season-events/index
 
 .. toctree::
-   :maxdepth: 2
-   :caption: Scorekeeper Reference
-
-   scorekeeper-reference/overview/overview
-   scorekeeper-reference/step-by-step/index
-   scorekeeper-reference/software-updates/index
-   scorekeeper-reference/non-standard-playoffs/index
-
-.. toctree::
    :maxdepth: 1
    :caption: FMS Whitepaper
 
@@ -109,4 +130,4 @@ FMS Manual
 
    wpa-kiosk/setup/index
    wpa-kiosk/operation/index
-   
+
