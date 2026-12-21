@@ -6,8 +6,8 @@ Overview
 *FIRST* Green Light is the web app that event volunteers use to share information at an event. It runs on the FMS server.
 Volunteers reach it through the volunteer network, so it keeps working when the venue internet does not. Each volunteer
 signs in with a link and sees only the pages for their role. The Scorekeeper issues the first link, and the Event
-Admin or FTA issues the rest. Lead Queuers, Inspection Managers and Lead Robot Inspectors can also open a page that
-shows a QR code for their crews.
+Admin or FTA issues the rest. Lead Queuers, Inspection Managers and Lead Robot Inspectors can also show a QR code for
+their crews. See :ref:`New User <greenlight-new-user>`.
 
 *FIRST* Green Light is updated separately from FMS. The FTA and Event Admin see when an update is waiting. See
 :ref:`Green Light Updates <greenlight-update>`.
@@ -22,11 +22,11 @@ The Scorekeeper chooses how much of *FIRST* Green Light each event uses, in :ref
 * **All volunteer roles**: everything in this section.
 * **FTA and FTAA only**: besides the Event Admin, who sets the event up and issues links, only the FTA, FTAA and
   Scorekeeper sign in. They have the **Current Match**, **Issues**, **Schedule** and **Export** pages, and the FTA
-  and FTAA have **Volunteer access**. The FTA also has **Event settings** and **Green Light update**. They can call a CSA to the field or send an issue to the CSA. CSAs are told through a
-  chat webhook, which the FTA sets up. See :ref:`Chat Notifications (Webhooks) <greenlight-webhooks>`. Queuing,
-  inspection, test areas, announcements and team notifications are not used.
-* **Not used at this event**: nobody signs in.
-
+  and FTAA have **Volunteer access**. The FTA also has **Event settings** and **Green Light update**. They can call a
+  CSA to the field or send an issue to the CSA. CSAs are told through a chat webhook, which the FTA sets up. See
+  :ref:`Chat Notifications <greenlight-webhooks>`. Teams get one notification for each match, saying how many minutes
+  until it starts.
+* **Not used at this event**: nobody signs in. Teams still get the same match notifications.
 
 Roles
 -----
@@ -41,7 +41,7 @@ Each user has one role.
      - What it does
      - Opens to
    * - CSA
-     - Records notes, and works the issues raised to the CSA. Has **Current Match**, and sets the CSA chat webhook.
+     - Records issues and notes, and works the issues raised to the CSA.
      - Issues
    * - Event Admin
      - Event setup and settings, the pit map, volunteer access links, chat webhooks, test areas, *FIRST* Green Light

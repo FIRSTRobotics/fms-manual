@@ -25,9 +25,6 @@ the **Alliance Selection** page to check in alliance representatives.
    * - Add a practice match
      - No
      - Yes
-   * - Move a match to **Queuing soon** or **Now queuing**, and undo it
-     - No
-     - Yes
    * - Check in alliance representatives
      - Yes
      - Yes
@@ -35,7 +32,7 @@ the **Alliance Selection** page to check in alliance representatives.
      - No
      - Yes
 
-A Lead Queuer's access link works once, so it identifies one person. Queuer links are reusable.
+A Lead Queuer's access link works once. Queuer links are reusable.
 
 .. toctree::
    :hidden:
@@ -55,14 +52,12 @@ The Lead Queuer brings in Queuers with the **New user** QR code. See :ref:`New U
 How Queue Times Are Worked Out
 ------------------------------
 
-Every match has a queue time: when its teams are called to the queue. The Queue page, the pit display and the
-notifications teams receive all use the same queue time, so they never disagree. The queue time follows the
-schedule. When matches run early or late, it moves with them.
+Every match has a queue time: when its teams are called to the queue. The queue time follows the schedule. When
+matches run early or late, it moves with them.
 
 **The standard lead.** The event is configured with a **Max time from pit to field**, which is an estimate of
-the number of minutes it takes for a team and robot to move from the most distant pit to the field.  To determine the lead time
-for queuing, this value is added to the 
-cycle time for two matches. With the default of 3 minutes and 8-minute cycles, that is 19 minutes.
+the number of minutes it takes for a team and robot to move from the most distant pit to the field. The lead time
+for queuing is this value plus the cycle time for two matches.
 
 **Queuing soon** starts five minutes before the queue time, and **Now queuing** at the queue time. When a match
 waits for room (below), **Queuing soon** still starts five minutes before the time it would have queued.
@@ -78,8 +73,7 @@ break carries a **Before** tag, for example **Before Lunch**. Tap it to see the 
 **Room in the queue.** The field and its queue hold three matches at once: one on the field and two waiting. A
 match is not called until the match three places ahead of it has started, even when its queue time
 has passed. While it waits, its card says **Queuing soon – waiting for room**, and its teams are not yet told to
-report. When the field frees up, the match is called then. This also keeps a backlog of overdue matches, such as
-practice matches that were never played, from all showing **Now queuing** at once.
+report. When the field frees up, the match is called then.
 
 Notifications
 -------------
@@ -93,8 +87,9 @@ bell:
 
    * - Notification
      - When
-   * - Match is now queuing soon
-     - *FIRST* Green Light moves a match to **Queuing soon** at its queue time. It is sent once for each match.
+   * - Match is queuing soon or now queuing
+     - *FIRST* Green Light moves a match to **Queuing soon** five minutes before its queue time, and to **Now
+       queuing** at its queue time. One is sent for each step.
    * - Time to queue a match
      - A match reaches its queue time and is not already queuing, at an event whose queuers do not use Green Light. It
        is sent automatically, once for each match.
@@ -109,8 +104,7 @@ bell:
      - The Scorekeeper puts a backup robot into a playoff alliance, or takes it back out, in Alliance Selection. It
        names the team and the alliance.
    * - All teams queued
-     - A Queuer marks the last team of a match present, and the match is due to start within five minutes. Marking
-       teams present is the action that creates it.
+     - A Queuer marks the last team of a match present, and the match is due to start within five minutes.
 
 Alliance Selection
 ------------------
@@ -120,10 +114,9 @@ Alliance Selection
    :align: center
    :alt: The Alliance Selection page, listing teams with Check in buttons
 
-This page takes attendance of teams participating in alliance select. Tap each team as each alliance
-representative arrives. Tap it again to
-undo. The page opens two hours before the last qualification match was originally scheduled to start. 
-**Who can attend?** shows how many students and adults each team can send.
+Use this page to take attendance of teams participating in alliance selection. Tap each team as its alliance
+representative arrives. Tap it again to undo. Use **Who can attend?** to see how many students and adults each team can
+send. The page opens two hours before the last qualification match was originally scheduled to start.
 
 The Lead Queuer also has **Send a representative** when the page is open. It posts a priority team announcement
 that asks teams that have not yet checked in for playoffs to send a representative. 
@@ -146,7 +139,7 @@ A Queuing Team per Field
 
 The Lead Queuer and Queuers belong to one division and work as at a single-field event. Their links, and the Lead
 Queuer's **New user** code, point at the aggregator's front door, which passes them through to the division.
-Queue control, practice lineups, **Add practice match** and Alliance Selection stay with each division's Lead Queuer.
+Practice lineups, **Add practice match** and Alliance Selection stay with each division's Lead Queuer.
 
 Entrance Queuers
 ~~~~~~~~~~~~~~~~
@@ -154,23 +147,21 @@ Entrance Queuers
 An **entrance queuer** works an entrance that serves two or more fields. They sign in on the aggregator with a link
 from the aggregator's Event Admin.
 
-1. On first sign-in, choose the fields you are working and select **Save fields**. Nothing shows until at least one
-   field is chosen. Select **Change fields** at the top of the page to change them when you move.
-2. The **Entrance queue** page combines the chosen fields' queues in queue-time order. Each card names its field in
-   the strip.
+1. On first sign-in, choose the fields you are working and select **Save fields**. Select **Change fields** at the
+   top of the page to change them when you move.
+2. The **Entrance queue** page combines the chosen fields' queues in queue-time order.
 3. Tap a team to mark it present, as on the Queue page. The mark goes to that field's division.
 
-Entrance queuers receive **Match is now queuing soon**, **Time to queue a match**, **Queue changed**, **Backup team** and **All teams queued** for
-their chosen fields, each labelled with the field. They cannot change lineups, add practice matches or work Alliance Selection.
+Entrance queuers receive **Match is queuing soon or now queuing**, **Time to queue a match**, **Queue changed**,
+**Backup team** and **All teams queued** for their chosen fields, each labelled with the field.
 
 Queue Display
 ~~~~~~~~~~~~~
 
-The aggregator also serves a **Queue display** for a wall screen at the entrance. It needs no sign-in. Open
+The aggregator also serves a **Queue display** for a wall screen at the entrance. Open
 ``/queue-display`` on the aggregator's address. Pick the fields the entrance queues (up to four), and select **Show
 display**. The address remembers the choice, so bookmark it or make it the screen's start page.
 
-Each field is a column
-showing its next three matches to queue, with each team's check-in state. The screen needs a full-screen 1920x1080 window.
+The screen needs a full-screen 1920x1080 window.
 
 Finals queuers use new links from the finals event.

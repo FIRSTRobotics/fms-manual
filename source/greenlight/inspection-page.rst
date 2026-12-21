@@ -3,16 +3,13 @@
 The Inspection Page
 ===================
 
-The **Inspection** page lists every team's inspection. Select a team to open the team's inspection page, described
-in :ref:`Working with a Team <greenlight-inspection-team>`. The page has three tabs, each with a count of the work
-waiting in it:
+The **Inspection** page lists every team's initial inspection. Select a team to open the team's inspection page, described
+in :ref:`Working with a Team <greenlight-inspection-team>`. The page has three tabs:
 
 **Inspections**
-    Every team's first inspection, grouped by state. The count and bar across the top show how many teams are
-    inspected. Select it to open **Details**, a key to the colors.
+    Every team's initial inspection, grouped by state.
 **Reinspections**
-    The reinspections teams have asked for and that are still waiting, where you approve them. See
-    :ref:`Reinspections <greenlight-reinspection>`.
+    The open reinspections, where you approve them. See :ref:`Reinspections <greenlight-reinspection>`.
 **Pre-playoff**
     The pre-playoff inspection list. See :ref:`Pre-playoff Inspections <greenlight-pre-playoff>`.
 
@@ -22,7 +19,8 @@ On the **Inspections** tab, teams are listed in groups, in this order:
    :widths: 25 75
 
    * - Ready to resume
-     - A paused team that has come back and is ready to continue. Listed in the order the teams came back.
+     - A paused inspection that has come back and is ready to continue, or whose hold timer has run out. Listed in the
+       order the teams became ready.
    * - Not started
      - Checked in and waiting. Teams are listed in the order they became ready, unless the LRI has reordered the list.
    * - In progress
@@ -34,21 +32,13 @@ On the **Inspections** tab, teams are listed in groups, in this order:
    * - Not ready
      - The team has not yet been checked in for inspection.
 
-Each row shows how long the team has been in its state, the inspector, and how many checklist items are left and
-waiting for a fix. A banner links to the checklist
-items that are **waiting for a fix**. The Inspection Manager and LRI also see an **LRI items** link, to the
-checklist items flagged for the LRI.
+Use the banner to open the checklist items that are **waiting for a fix**.
 
-The LRI can change the order of teams in the **Not started** group.
+The LRI can change the order of teams in the **Not started** group. The LRI and Inspection Manager can also switch
+that list between **Queue order** and **Least complete first**.
 
-The LRI and Inspection Manager can also switch the **Not started** list between **Queue order** and **Least
-complete first**. The second view sorts by checklist progress, such as *40% complete*, and hides the reorder
-controls. It does not change the stored order. Each browser remembers the choice.
-
-A team in the **Not ready** or **Paused** group has an **Asked if ready** button. Select it after you ask the team
-whether it is ready, and enter what the team said under **What did the team say?** if you want to. The row then shows
-*Asked if ready at* a time and the inspector's name. Until then it shows *Not asked if ready yet*. The inspection log
-records each ask.
+Use **Asked if ready**, on a team in the **Not ready** or **Paused** group, to record that you asked the team whether it
+is ready. You can add what the team said. The inspection log records each ask.
 
 Once a qualification schedule exists, a team that is in no qualification match does not count as needing inspection.
 It leaves the status board, the Not started list and the inspection counts.

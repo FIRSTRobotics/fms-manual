@@ -3,10 +3,9 @@
 Match Classifier Tags
 =====================
 
-After each match, when the driver station logs are saved, FMS runs the match classifier over each station's log. The
-classifier tags what it sees, such as a link loss and its likely cause, and stores the tags with the match. The
-**Current Match** page shows a subset of those tags as badges. This lets the FTA, FTAA and CSA know what happened to a team
-before it plays again.
+After each match, the match classifier tags what it sees in each station's driver station log, such as a link loss and
+its likely cause. The **Current Match** page shows a subset of those tags as badges. This lets the FTA, FTAA and CSA
+know what happened to a team before it plays again.
 
 Tags are information. They are not issues until someone records one with **Add issue**.
 
@@ -54,8 +53,17 @@ Team Tags
    * - **E-stopped in last match**
      - The robot was emergency stopped during its last match. A stop from the team's own E-Stop button and one from
        the field look the same in the log, so the badge does not say which.
+   * - **Did not drive in last match**
+     - The robot was linked but barely drew current for most of teleop: in at least 60% of it, the battery voltage
+       hardly moved.
+   * - **Stopped driving in last match**
+     - The robot drew current, then stopped for the last 30 seconds or more of teleop. A robot hanging still after
+       an endgame climb is too short a stop to count.
    * - **Field moment**
      - The station was caught up in a field-wide event (see below).
+
+The two driving badges are inferred from how much the battery voltage moves. A robot parked on purpose looks the
+same as one whose drivetrain failed, so check with the team before acting on either.
 
 .. list-table::
    :header-rows: 1
@@ -70,10 +78,9 @@ Team Tags
    * - **Driver station high CPU**
      - The driver station laptop's median CPU use was above 75% during the match.
    * - **Driver station link lost**
-     - The driver station stopped reporting to FMS for 5 seconds or more. This tag is not raised when most of the
-       field stopped reporting at the same time (*FMS link gap*).
-   * - **Brownout observed**
-     - The robot browned out for more than 1% of the match without losing its link.
+     - The driver station stopped reporting to FMS for 5 seconds or more.
+   * - **Brownout**
+     - The robot browned out for more than 1% of the match, with no link loss of 10 seconds or more.
    * - **Low voltage under load**
      - The robot's battery was below 9 V for more than 20% of the match.
 
@@ -91,7 +98,7 @@ Field-Wide Tags
    * - **Synchronized dropout**
      - Three or more stations lost their radio link at the same moment, however briefly.
    * - **FMS link gap**
-     - Four or more driver stations stopped reporting to FMS at the same moment.
+     - Three or more driver stations stopped reporting to FMS at the same moment. 
    * - **Shared degradation**
      - Five or more stations had worse trip times than their usual at this event, without dropping out.
    * - **Mass no-show**

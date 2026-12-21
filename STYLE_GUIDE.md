@@ -10,11 +10,38 @@ Manual, the Game Manual wins.
 
 - Write for the volunteer doing the job at an event: the Scorekeeper, FTA, FTAA, CSA, inspectors, queuers and
   other event staff. Assume they know FRC events, not FMS internals.
-- Describe what the software does now. Don't describe its history, what it used to do, or how it is built
-  inside, unless a reader needs that to do the job.
+- Describe what the software does now, as far as the reader acts on it. Don't describe its history, what it used
+  to do, or how it is built inside, unless a reader needs that to do the job. See [What to leave out](#what-to-leave-out).
 - Use plain, direct sentences. Prefer "Select **Save**" to "The user should then click the Save button".
-- Address the reader as "you" in instructions. Name the role ("the Event Admin") when a page covers several.
+- Address the reader as "you" in instructions. Name the role ("the Event Admin") when a page covers several. Name
+  the roles that can do something, not the ones that can't.
 - Don't pad. Make a page or section as long as its subject needs, and no longer.
+
+## What to leave out
+
+A reader at an event has the app in front of them. The manual tells them what the app can't: what a feature is
+for, who uses it, and what to do. Leave out:
+
+- **What the screen shows.** Don't list a page's tiles, columns, sort options, counts or layout, or walk through
+  a form the reader can see. Name a control only to say what to do with it.
+- **Rationale and mechanism.** Say what happens, not why it was designed that way or how it works inside. Write
+  "Teams are told when their match is queuing", not where the message is sent from or how the time is worked out.
+- **Guardrails the app explains at the time.** Confirmation prompts, refused values, validation errors, save
+  conflicts and length limits need no description.
+- **Edge cases and automatic behavior that need nothing from the reader,** such as a preference the browser
+  remembers, or a team that gets its old pit back.
+- **Who can't.** Don't write "The FTA does not get it" or "It does not require a sign-in". A list of who can is
+  enough.
+- **Defaults and settings the reader won't change,** such as a port number that only changes if the server was
+  set up differently.
+- **What a feature is not,** such as "A field call is not an issue". Say what it is.
+
+Keep a detail the reader can't see that would change what they do. "Notifications to teams are sent when the
+announcement is sent, and there's no way to withdraw them" stays, because it tells the reader to check before
+posting.
+
+Say a thing once. On other pages, link to it instead of describing it again. Put multi-division detail in the
+multi-division pages, not in the single-field pages it differs from.
 
 ## Sentences
 
@@ -70,10 +97,17 @@ uses only these rules, not the full STE standard or its dictionary.
 - Use Title Case for every heading. Capitalize each word except "a", "an", "the", short conjunctions such as
   "and" and "or", and short prepositions such as "to", "of" and "with", unless the word comes first or last.
   Capitalize both parts of a hyphenated word: **Multi-Division Events**.
-- Start a page with a sentence or two on what it covers and who it's for.
+- Start a page with a sentence or two on what it covers and who it's for. Start a section that introduces a
+  feature with what the feature is for, before how to use it. If a page needs something set up first, say so
+  at the top.
+- When roles can do different things with one feature, give one sentence that sums up who can do what, then a
+  section for each group of roles.
+- Treat roles that behave the same as one group: "The FTA, FTAA, CSA and the Scorekeeper", not a bullet for each.
+- Put a condition on when a feature is available at the end of its section, not between the steps.
 - Give each page and each section that other pages link to a label, in the form `.. _area-topic:`, for example
   `.. _greenlight-event-settings:`. Link with `:ref:`, not a file path.
 - Write link text that reads naturally in the sentence: see :ref:`Event settings <greenlight-event-settings>`.
+- When a page or section named in the text has its own page, link to it rather than only bolding its name.
 - Add every new page to a toctree.
 
 ## Source formatting
@@ -114,7 +148,13 @@ uses only these rules, not the full STE standard or its dictionary.
 - Use numerals for numbers and measurements: 3 minutes, 12 V, 20%.
 - Don't use "simply", "just" or "easy". They don't help a reader who is stuck.
 - Use one word for one meaning, and use the same word for it every time. If a page calls something a "link",
-  don't also call it a "URL" or an "invitation".
+  don't also call it a "URL" or an "invitation". Use the domain's term for the thing itself: a team's *initial*
+  inspection, not its first; a paused *inspection*, not a paused team.
+- Lead with the action, not the control: "Use **Add issue** to file an issue", not "The sheet also has **Add
+  issue**, which files an issue". Name what the reader does: "Making an issue from a badge", not "Recording a
+  badge".
+- Say where to go when it is outside the page, such as "through the FRC Events team portal".
+- Prefer the reader's word to the technical one: "Chat Notifications", not "Webhooks"; "someone", not "a person".
 - Use terms as the [Terminology](source/overview-key-terminology/terminology.rst) glossary defines them. Link a
   term to it with `:term:` where a reader might not know it, for example :term:`pooled volunteer`. Add a new term
   to the glossary when you introduce one.

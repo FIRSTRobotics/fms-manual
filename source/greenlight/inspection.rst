@@ -16,7 +16,7 @@ do, and how each gets into *FIRST* Green Light, see :ref:`Inspection Roles and A
 The **Inspection** page lists every team's inspection, with tabs for reinspections and pre-playoff inspections.
 See :ref:`The Inspection Page <greenlight-inspection-page>`. Selecting a team opens the team's inspection page,
 where you check the team in and work the checklist. See :ref:`Inspecting a Team <greenlight-inspection-team>`.
-For a robot changed after its first inspection, see :ref:`Reinspections <greenlight-reinspection>`. For the
+For a robot changed after its initial inspection, see :ref:`Reinspections <greenlight-reinspection>`. For the
 check of every robot before playoffs, see :ref:`Pre-playoff Inspections <greenlight-pre-playoff>`.
 
 .. toctree::
@@ -53,18 +53,17 @@ Besides the notifications addressed to everyone, the inspection roles receive:
      - The FTA or FTAA uses **Field call**.
    * - Ready to resume
      - The inspector who was working the team
-     - Someone else marks a paused team **Ready to resume**.
+     - Someone else marks a paused team **Ready to resume**. A team whose hold timer runs out moves to Ready to
+       resume without a notification.
    * - Flagged for LRI
      - LRI
      - A checklist item stays flagged for the LRI. The first notification comes when the oldest flag is 15 minutes
-       old. It gives the number of flags and the age of the oldest, and opens the flagged items.
+       old.
    * - Team list changed
-     - LRI, Inspection Manager
+     - LRI, Inspection Manager, Pit Administration
      - Teams join or leave the event.
 
-The Inspection Manager does not receive **Reinspection requested**, **Issue raised**, a field call for a robot
-inspector, or the notifications meant only for the LRI. New reinspections and issues still show on the Reinspections tab and the Issues page. See
-:ref:`What Creates a Notification <greenlight-notification-events>`.
+See :ref:`What Creates a Notification <greenlight-notification-events>`.
 
 .. _greenlight-inspection-multi-division:
 
@@ -77,7 +76,7 @@ Multi-Division Events
 
 At a multi-division event, inspection is per division and works as at a
 single-field event. The only change is the address. The division's links and the **New user** code point at the
-aggregator's front door, which passes the device through to the division.
+aggregator's front door.
 
 * An Inspection Manager, LRI or Robot Inspector belongs to one division. Someone asked to help in another division
   needs a link from that division, and signs in there as a new person.

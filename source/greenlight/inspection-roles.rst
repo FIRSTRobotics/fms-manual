@@ -72,19 +72,16 @@ and LRI have additional pages to review the whole event.
      - No
      - Yes
 
-The Event Admin and the FTA can also change event settings.
 
 Access
 ------
 
 The inspection roles are available only when the event uses **All volunteer roles**.
 
-Inspection Manager
+Inspection Manager and LRI
     The Event Admin, FTA or FTAA issues a link under **Settings**, **Volunteer access**. See
-    :ref:`Turning On FIRST Green Light and Access <greenlight-access>`.
-
-LRI
-    The same way as the Inspection Manager, or from the **LRI Green Light Access** sheet printed from the Event
+    :ref:`Turning On FIRST Green Light and Access <greenlight-access>`, or from the 
+    **LRI Green Light Access** sheet printed from the Event
     Manager. Each printing creates a new LRI link.
 
 Robot Inspector

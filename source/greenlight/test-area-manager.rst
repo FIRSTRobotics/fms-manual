@@ -13,8 +13,7 @@ Setting Up an Area
 
 * **Add area** creates an area with a name, the number of slots, minutes per turn, and an admission mode. The mode is
   either each team on its own clock, or teams admitted as a group. **Edit** changes an area and **Delete** removes it.
-* **Hours** sets when the area is open on each event day, with **Opens** and **Closes** times. **Add day** adds
-  another day. A new area opens its hours editor with a first day filled in.
+* **Hours** sets when the area is open on each event day. **Add day** adds another day.
 * **Add window** adds a second opening window on the same day, such as the afternoon after a lunch break. The
   area admits teams only inside a window, but teams can keep joining the queue through the gaps until the day's
   last window closes.
@@ -24,13 +23,9 @@ Setting Up an Area
   time.
 * **Open queue** and **Close queue** switch the area on and off by hand.
 
-An area with no hours admits no teams. Its card shows the notice *No hours set. Teams can't join this area until you
-add its hours.* Select **Set hours** on the notice to open the hours editor.
+Set an area's hours first. An area with no hours admits no teams.
 
-Outside its hours an area shows as *Not open yet*, *Closed for the day* or *No hours today*.
-
-The system makes no effort to prevent teams from joining the queue when it is unlikely there will be time
-for them to test.
+Teams can join the queue even when there is unlikely to be time for them to test.
 
 Running the Queue
 -----------------
@@ -45,18 +40,14 @@ Running the Queue
    :align: center
    :alt: Manage Test Areas with one team in the area and one waiting
 
-Each area shows who is in it with time remaining, and who is waiting with an estimated wait. On a phone the buttons
-on each row wrap onto more lines rather than running off the screen.
-
 Teams that have signed up for test area notifications get a notification when their estimated turn is within 20
 minutes.
 
 Status Page
 -----------
 
-You can show the **Test Area Status** page, which needs no sign-in, on a screen near the area. It lists
-who is up next and shows when the server cannot be reached. The *FIRST* Green Light sign-in pages link to it. It needs a
-full-screen 1920x1080 window and says so when the window is smaller.
+Show the **Test Area Status** page on a screen near the area, so teams can see who is up next. The *FIRST* Green
+Light sign-in pages link to it. It needs a full-screen 1920x1080 window.
 
 .. image:: images/test-area-status.png
    :width: 600
