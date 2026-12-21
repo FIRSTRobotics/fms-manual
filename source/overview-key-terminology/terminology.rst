@@ -1,6 +1,7 @@
 .. _overview-terminology:
 
 Terminology
+===========
 
 This manual uses these terms. **The official definitions and descriptions of field components are in the FRC Game
 Manual.**
@@ -81,7 +82,7 @@ Manual.**
       Admin sets it.
 
    Systemcore
-      Control system "brain" manufactured by Limelight and required on each FRC Robot
+      The :term:`robot controller` required on each FRC robot. It is manufactured by Limelight.
 
    Vivid
       The manufacturer of the FRC robot radio that went into service in late 2024.
