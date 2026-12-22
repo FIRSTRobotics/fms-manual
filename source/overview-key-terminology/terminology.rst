@@ -81,5 +81,8 @@ Manual.**
       The divisions a pooled volunteer's session covers: one location, or **All divisions**. The aggregator's Event
       Admin sets it.
 
+   Systemcore
+      The :term:`robot controller` required on each FRC robot. It is manufactured by Limelight.
+
    Vivid
       The manufacturer of the FRC robot radio that went into service in late 2024.

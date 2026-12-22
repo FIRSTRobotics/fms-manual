@@ -37,18 +37,18 @@ Indicator                            Explanation
 .. image:: images/radio-4-bars.png   The radio is connected to the Robot Access Point, can be pinged by the Driver Station software, and has excellent connection quality.
 ===================================  ===========
 
-roboRIO
--------
+Robot Controller
+----------------
 
 .. note::
-    For suggestions on resolving issues with the roboRIO, please go to the Robot Troubleshooting section of the :ref:`Connectivity Guide <field-monitor-v3-connectivity-guide>`
+    For suggestions on resolving issues with the robot controller, please go to the Robot Troubleshooting section of the :ref:`Connectivity Guide <field-monitor-v3-connectivity-guide>`
 
 ========================================  ===========
 Indicator                                 Explanation    
 ========================================  ===========
-.. image:: images/rio-bad.png             roboRIO is not detected.
-.. image:: images/rio-partially-ok.png    roboRIO is detected, but no robot code is observed running.
-.. image:: images/rio-ok.png              roboRIO is detected, with robot code running.
+.. image:: images/rio-bad.png             Robot controller is not detected.
+.. image:: images/rio-partially-ok.png    Robot controller is detected, but no robot code is observed running.
+.. image:: images/rio-ok.png              Robot controller is detected, with robot code running.
 ========================================  ===========
 
 
@@ -67,7 +67,7 @@ Indicator                                 Explanation
 .. image:: images/auto-enabled.png        Robot is enabled in Auto mode.
 .. image:: images/teleop-enabled.png      Robot is enabled in Teleoperated mode.
 .. image:: images/bypassed.png            Robot has been bypassed by the Scorekeeper and will not run in this match.
-.. image:: images/not-ready.png           Robot is not fully connected and ready for match operation. This indicator is driven by the same data that drives the roboRIO indicators. This will only show after Pre-Start and before Match Start.
+.. image:: images/not-ready.png           Robot is not fully connected and ready for match operation. This indicator is driven by the same data that drives the robot controller indicators. This will only show after Pre-Start and before Match Start.
 ========================================  ===========
 
 
