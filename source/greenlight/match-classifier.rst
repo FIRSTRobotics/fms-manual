@@ -35,13 +35,18 @@ Team Tags
    * - **Radio fault**
      - The robot lost its link for 10 seconds or more with healthy battery voltage (11 V or more) and then came back.
    * - **Abrupt total loss**
-     - The robot lost its link with healthy battery voltage and did not come back for the rest of the match.
+     - The robot lost its link with healthy battery voltage and at least 1 minute of the match left. It did not come
+       back.
    * - **Link loss**
      - The robot lost its link for 10 seconds or more, but the log does not say enough to name a cause.
    * - **Controller-only loss**
      - The radio stayed linked, but the robot controller stopped responding for 10 seconds or more.
    * - **Intermittent link**
-     - The robot had one or more brief dropouts (under 3 seconds) that the rest of the field did not share.
+     - The robot lost its link one or more times, for 3 seconds or less each time. These brief dropouts often come
+       from the match, not the robot.
+   * - **Short link loss**
+     - The robot lost its link one or more times, for more than 3 seconds but less than 10 each time. A robot that
+       does this is more likely to do it again.
    * - **Repeat power risk**
      - The team has had at least one *Power fault* earlier at this event. More earlier faults rank it higher.
    * - **Repeat radio risk**
@@ -61,6 +66,9 @@ Team Tags
        an endgame climb is too short a stop to count.
    * - **Field moment**
      - The station was caught up in a field-wide event (see below).
+
+*Intermittent link* and *Short link loss* leave out a loss that three or more stations had at the same moment. Those
+stations get *Field moment* instead.
 
 The two driving badges are inferred from how much the battery voltage moves. A robot parked on purpose looks the
 same as one whose drivetrain failed, so check with the team before acting on either.
